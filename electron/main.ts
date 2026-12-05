@@ -1,0 +1,319 @@
+import {
+  app,
+  BrowserWindow,
+  ipcMain,
+  session,
+  safeStorage,
+  dialog,
+  systemPreferences,
+  shell,
+  Menu,
+} from "electron";
+import { spawn, type ChildProcess } from "node:child_process";
+import { join } from "node:path";
+import { writeFile } from "node:fs/promises";
+import { z } from "zod";
+import { Store } from "./store";
+import { assessAzure } from "./assessment";
+import {
+  sessionSchema,
+  settingsInputSchema,
+  validEndpoint,
+} from "../src/lib/schema";
+
+if (process.env.SAYDAY_DATA_DIR)
+  app.setPath("userData", process.env.SAYDAY_DATA_DIR);
+app.setName("Sayday");
+const devUrl =
+  !app.isPackaged && process.env.SAYDAY_DEV_URL === "http://127.0.0.1:5173"
+    ? process.env.SAYDAY_DEV_URL
+    : undefined;
+let window: BrowserWindow | null;
+let speech: ChildProcess | null = null;
+let assessing = false;
+const hasInstanceLock = app.requestSingleInstanceLock();
+if (!hasInstanceLock) app.quit();
+app.on("second-instance", () => {
+  if (window) {
+    if (window.isMinimized()) window.restore();
+    window.show();
+    window.focus();
+  }
+});
+const store = new Store(app.getPath("userData"));
+function trusted(url: string) {
+  return devUrl
+    ? url.startsWith(`${devUrl}/`)
+    : url === new URL(`file://${join(__dirname, "../dist/index.html")}`).href;
+}
+function handle(channel: string, callback: (...args: any[]) => unknown) {
+  ipcMain.handle(channel, async (event, ...args) => {
+    if (
+      !window ||
+      event.sender !== window.webContents ||
+      event.senderFrame !== window.webContents.mainFrame ||
+      !trusted(event.senderFrame.url)
+    )
+      throw new Error("Untrusted request");
+    try {
+      return await callback(...args);
+    } catch (error) {
+      if (error instanceof z.ZodError)
+        throw new Error("입력값을 확인해 주세요.");
+      throw error;
+    }
+  });
+}
+async function createWindow() {
+  window = new BrowserWindow({
+    width: 1380,
+    height: 920,
+    minWidth: 760,
+    minHeight: 620,
+    title: "Sayday",
+    titleBarStyle: "hiddenInset",
+    trafficLightPosition: { x: 22, y: 20 },
+    backgroundColor: "#fbf9f3",
+    webPreferences: {
+      preload: join(__dirname, "preload.cjs"),
+      contextIsolation: true,
+      nodeIntegration: false,
+      sandbox: true,
+      webSecurity: true,
+    },
+  });
+  window.webContents.setWindowOpenHandler(() => ({ action: "deny" }));
+  window.webContents.on("will-navigate", (event, url) => {
+    if (!trusted(url)) event.preventDefault();
+  });
+  window.on("closed", () => {
+    speech?.kill();
+    window = null;
+  });
+  if (devUrl) await window.loadURL(devUrl);
+  else await window.loadFile(join(__dirname, "../dist/index.html"));
+}
+if (hasInstanceLock)
+  app
+    .whenReady()
+    .then(async () => {
+      await store.load();
+      session.defaultSession.setPermissionRequestHandler(
+        (contents, permission, callback, details) =>
+          callback(
+            contents === window?.webContents &&
+              trusted(details.requestingUrl) &&
+              permission === "media" &&
+              "mediaTypes" in details &&
+              details.mediaTypes?.every((t) => t === "audio") === true,
+          ),
+      );
+      session.defaultSession.setPermissionCheckHandler(
+        (contents, permission, _origin, details) =>
+          contents === window?.webContents &&
+          permission === "media" &&
+          trusted(details.requestingUrl ?? "") &&
+          details.mediaType === "audio",
+      );
+      handle("state:load", () => store.state);
+      handle("settings:save", async (input) => {
+        const { apiKey, ...settings } = settingsInputSchema.parse(input);
+        const oldSettings = { ...store.state.settings };
+        const oldKey = store.encryptedKey;
+        if (apiKey !== undefined) {
+          if (apiKey) {
+            if (!(await safeStorage.isAsyncEncryptionAvailable()))
+              throw new Error(
+                "macOS 키체인을 사용할 수 없어요. 키를 저장하지 않았어요.",
+              );
+            store.encryptedKey = (
+              await safeStorage.encryptStringAsync(apiKey)
+            ).toString("base64");
+          } else store.encryptedKey = "";
+        }
+        store.state.settings = {
+          ...oldSettings,
+          ...settings,
+          hasKey: Boolean(store.encryptedKey),
+        };
+        if (
+          store.state.settings.cloudConsent &&
+          (!store.state.settings.hasKey ||
+            !validEndpoint(store.state.settings.endpoint))
+        ) {
+          store.state.settings = oldSettings;
+          store.encryptedKey = oldKey;
+          throw new Error(
+            "클라우드 피드백을 켜려면 Speech 키와 엔드포인트가 필요해요.",
+          );
+        }
+        try {
+          await store.persist();
+        } catch {
+          store.state.settings = oldSettings;
+          store.encryptedKey = oldKey;
+          throw new Error(
+            "설정을 저장하지 못했어요. 디스크 공간을 확인해 주세요.",
+          );
+        }
+        return store.state.settings;
+      });
+      handle("session:save", async (input) => {
+        const value = sessionSchema.parse(input);
+        const previous = store.state.sessions;
+        store.state.sessions = [
+          ...previous.filter((s) => s.id !== value.id),
+          value,
+        ].slice(-1000);
+        try {
+          await store.persist();
+        } catch {
+          store.state.sessions = previous;
+          throw new Error("연습을 저장하지 못했어요. 다시 시도해 주세요.");
+        }
+        return store.state.sessions;
+      });
+      handle("sessions:delete", async () => {
+        const old = store.state.sessions;
+        store.state.sessions = [];
+        try {
+          await store.persist();
+        } catch {
+          store.state.sessions = old;
+          throw new Error("기록을 삭제하지 못했어요.");
+        }
+      });
+      handle("sessions:export", async () => {
+        const result = await dialog.showSaveDialog(window!, {
+          defaultPath: `sayday-practice-${new Date().toISOString().slice(0, 10)}.json`,
+          filters: [{ name: "JSON", extensions: ["json"] }],
+        });
+        if (result.canceled || !result.filePath) return false;
+        await writeFile(
+          result.filePath,
+          JSON.stringify(
+            {
+              version: 1,
+              exportedAt: new Date().toISOString(),
+              sessions: store.state.sessions,
+            },
+            null,
+            2,
+          ),
+          { mode: 0o600 },
+        );
+        return true;
+      });
+      handle("voice:speak", async (text, rate) => {
+        const value = z.string().min(1).max(500).parse(text);
+        const speed = z.number().min(0.5).max(1.2).parse(rate);
+        speech?.kill();
+        if (process.platform !== "darwin")
+          throw new Error("이 데스크톱 버전의 예문 음성은 macOS에서 지원해요.");
+        await new Promise<void>((resolve, reject) => {
+          const child = spawn(
+            "/usr/bin/say",
+            [
+              "-v",
+              "Samantha",
+              "-r",
+              String(Math.round(speed * 185)),
+              "--",
+              value,
+            ],
+            { stdio: "ignore" },
+          );
+          speech = child;
+          child.on("error", () =>
+            reject(
+              new Error(
+                "예문 음성을 재생하지 못했어요. macOS 음성 설정을 확인해 주세요.",
+              ),
+            ),
+          );
+          child.on("exit", (code) => {
+            if (speech === child) speech = null;
+            code === 0 || code === null
+              ? resolve()
+              : reject(
+                  new Error(
+                    "Samantha 음성을 사용할 수 없어요. macOS 접근성의 읽어주기 음성을 설치해 주세요.",
+                  ),
+                );
+          });
+        });
+      });
+      handle("voice:stop", () => {
+        speech?.kill();
+        speech = null;
+      });
+      handle("voice:assess", async (input) => {
+        if (assessing)
+          throw new Error("현재 평가가 끝난 후 다시 시도해 주세요.");
+        const parsed = z
+          .object({
+            audio: z.array(z.number().int().min(0).max(255)).max(960044),
+            text: z.string().trim().min(1).max(500),
+          })
+          .strict()
+          .parse(input);
+        if (
+          !store.state.settings.cloudConsent ||
+          !store.encryptedKey ||
+          !validEndpoint(store.state.settings.endpoint)
+        )
+          throw new Error(
+            "설정에서 음성 전송에 동의하고 Speech 키를 연결해 주세요.",
+          );
+        assessing = true;
+        try {
+          const key = await safeStorage.decryptStringAsync(
+            Buffer.from(store.encryptedKey, "base64"),
+          );
+          return await assessAzure(
+            store.state.settings.endpoint,
+            key.result,
+            new Uint8Array(parsed.audio),
+            parsed.text,
+          );
+        } finally {
+          assessing = false;
+        }
+      });
+      handle("mic:status", () =>
+        process.platform === "darwin"
+          ? systemPreferences.getMediaAccessStatus("microphone")
+          : "unknown",
+      );
+      handle("mic:settings", () =>
+        shell.openExternal(
+          "x-apple.systempreferences:com.apple.preference.security?Privacy_Microphone",
+        ),
+      );
+      Menu.setApplicationMenu(
+        Menu.buildFromTemplate([
+          {
+            label: "Sayday",
+            submenu: [
+              { role: "about" },
+              { type: "separator" },
+              { role: "hide" },
+              { role: "quit" },
+            ],
+          },
+          { role: "editMenu" },
+          { role: "viewMenu" },
+          { role: "windowMenu" },
+        ]),
+      );
+      await createWindow();
+      app.on("activate", () => {
+        if (!window) void createWindow();
+      });
+    })
+    .catch((error) => {
+      dialog.showErrorBox("Sayday를 시작하지 못했어요", String(error));
+      app.quit();
+    });
+app.on("window-all-closed", () => app.quit());
+app.on("before-quit", () => speech?.kill());

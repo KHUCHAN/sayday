@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "platform": "darwin",
+  "architecture": "arm64",
+  "checks": [
+    "packaged ASAR startup",
+    "sandbox and IPC bridge",
+    "native example TTS",
+    "real speech import",
+    "audio playback",
+    "session persistence",
+    "full process restart"
+  ]
+}

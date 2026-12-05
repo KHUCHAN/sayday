@@ -1,0 +1,75 @@
+{
+  "name": "sayday",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A friendly, local-first American English pronunciation studio for Mac.",
+  "author": "KHUCHAN",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/build-electron.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:integration": "pnpm build && playwright test",
+    "package:mac": "pnpm build && electron-builder --mac dir --publish never",
+    "dist:mac": "pnpm build && electron-builder --mac dmg zip --publish never",
+    "start": "electron .",
+    "setup:desktop": "node scripts/install-electron.mjs"
+  },
+  "build": {
+    "appId": "com.sayday.studio",
+    "productName": "Sayday",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.education",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "Sayday records your voice only when you start a pronunciation practice recording."
+      },
+      "icon": "build/sayday.icns",
+      "identity": null
+    }
+  },
+  "packageManager": "pnpm@11.25.0",
+  "dependencies": {
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@fontsource/noto-sans-kr": "^5.3.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24 <27"
+  }
+}
