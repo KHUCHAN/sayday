@@ -32,6 +32,13 @@ The real-inference flow and word mismatch are recorded in [real-model-integratio
 
 ## Packaged app — passed
 
+The final supported runtime is Python 3.12.14. A clean pip environment passed
+dependency checks, and the full 250/90 reference rerun retained the exact reported
+quality metrics: [release-interpreter evidence](../benchmarks/model-selection-2026-12-05/python312-release-rerun.json).
+Packaged tests also interrupt cold voice-worker initialization and verify cache
+recovery. The UI cancellation test verifies that an in-flight real pronunciation
+assessment survives voice cancellation.
+
 `pnpm test:packaged` starts the actual `release/mac-arm64/Sayday.app`, without Vite or system Python. It verifies sandbox/context isolation, native example speech, actual speech import and playback, **bundled pronunciation and accent inference, word/phoneme rendering, actual US/UK accent results**, accent accessibility, zero HTTP requests, save, complete process restart and restored journal.
 
 Evidence: [packaged-smoke.json](../output/playwright/packaged-smoke.json), `09-packaged-app.png`. The standalone runtime also passes [direct stdio model verification](../benchmarks/local-1.1.7/standalone-worker.json).

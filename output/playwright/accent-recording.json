@@ -1,6 +1,6 @@
 {
   "actualModel": true,
-  "capturedSeconds": 29.1,
-  "captureWallMs": 29581,
+  "capturedSeconds": 29.16,
+  "captureWallMs": 29548,
   "captureSource": "Injected Web Audio stream from real public speech through actual MediaRecorder; physical microphone unverified"
 }

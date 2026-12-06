@@ -63,6 +63,28 @@ try {
     contextIsolation: true,
     nodeIntegration: false,
   });
+  await page.evaluate(() => {
+    globalThis.__coldVoiceStopped = false;
+    globalThis.__coldVoiceError = "";
+    void window.sayday
+      .speak("A little practice every day.", 1, "heart")
+      .then(() => {
+        globalThis.__coldVoiceStopped = true;
+      })
+      .catch((error) => {
+        globalThis.__coldVoiceError = String(error);
+        globalThis.__coldVoiceStopped = true;
+      });
+  });
+  // Interrupt real cold worker initialization, including a possible partial cache copy.
+  await page.waitForTimeout(50);
+  await page.evaluate(() => window.sayday.stopSpeaking());
+  await expect
+    .poll(() => page.evaluate(() => globalThis.__coldVoiceStopped), {
+      timeout: 3_000,
+    })
+    .toBe(true);
+  expect(await page.evaluate(() => globalThis.__coldVoiceError)).toBe("");
   await page.getByRole("button", { name: "오늘의 연습 시작하기" }).click();
   await page.getByRole("button", { name: "예문 듣기", exact: true }).click();
   await expect(
@@ -186,6 +208,7 @@ try {
           "sandbox and IPC bridge",
           "native example TTS",
           "bundled Kokoro Heart and Kitten Nano Serena",
+          "cold voice initialization cancellation and cache recovery",
           "voice selection and restart persistence",
           "real speech import",
           "audio playback",

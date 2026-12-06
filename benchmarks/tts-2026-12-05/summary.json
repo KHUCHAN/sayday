@@ -76,13 +76,15 @@
       "asrSucceeded": 24,
       "requested": 24,
       "coreLessonAsrWordEdits": 1,
-      "coreLessonAsrReferenceWords": 124
+      "coreLessonAsrReferenceWords": 124,
+      "runtimePython": "3.12.14"
     },
     "production-serena": {
       "asrSucceeded": 23,
       "requested": 23,
       "coreLessonAsrWordEdits": 0,
-      "coreLessonAsrReferenceWords": 124
+      "coreLessonAsrReferenceWords": 124,
+      "runtimePython": "3.12.14"
     }
   }
 }

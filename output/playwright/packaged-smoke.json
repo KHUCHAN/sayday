@@ -3,7 +3,7 @@
   "platform": "darwin",
   "architecture": "arm64",
   "version": "1.2.0",
-  "accentTwoFixturesElapsedMs": 710,
+  "accentTwoFixturesElapsedMs": 811,
   "httpRequests": 0,
   "physicalMicrophoneTested": false,
   "checks": [
@@ -11,6 +11,7 @@
     "sandbox and IPC bridge",
     "native example TTS",
     "bundled Kokoro Heart and Kitten Nano Serena",
+    "cold voice initialization cancellation and cache recovery",
     "voice selection and restart persistence",
     "real speech import",
     "audio playback",

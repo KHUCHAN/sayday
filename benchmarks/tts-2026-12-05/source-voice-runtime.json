@@ -21,5 +21,6 @@
   ],
   "recoveredAfterErrors": true,
   "torchRequired": false,
-  "runtime": "source"
+  "runtime": "source",
+  "workerRole": "voice"
 }

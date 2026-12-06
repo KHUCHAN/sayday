@@ -5,8 +5,8 @@
   "assets": [
     {
       "name": "Sayday-1.2.0-arm64-mac.zip",
-      "bytes": 457460419,
-      "sha256": "d9bd5a8beba256339b485178f52b3bcfd3f73b0717c7a099a50bcf11c37fb56b"
+      "bytes": 458459061,
+      "sha256": "70f465f4bf4092e5c9fb572fbd319d8d6c60b6819b7b9ecc0a345b7ac78aa8d5"
     },
     {
       "name": "sayday-voices-v1.tar.gz",
@@ -34,5 +34,6 @@
     "No physical microphone/speaker audibility certification.",
     "Accent families are not nationality; Korean/unknown classes absent.",
     "ASR word differences are not human naturalness or scoring accuracy."
-  ]
+  ],
+  "runtimePython": "3.12.14"
 }

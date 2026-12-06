@@ -7,7 +7,7 @@
       "speed": 1,
       "text": "Could I get a small coffee, please?",
       "audio": "benchmarks/private/tts/production-serena/00.wav",
-      "sha256": "9b930417094a5344d78ea2ff639416049eaaf5fff074537760624b3b2a817d66",
+      "sha256": "1ca6f3943c722e56d8747472e7af8565a7a1188596535093568d4ca65b957aef",
       "durationSeconds": 2.25
     },
     {
@@ -15,7 +15,7 @@
       "speed": 1,
       "text": "I would like it with oat milk.",
       "audio": "benchmarks/private/tts/production-serena/01.wav",
-      "sha256": "5c22bcf2bac0914c601183cbbd477842218ab409d095b556eacfc32a92b053dc",
+      "sha256": "3b71a497a8898fa01d795170854e7440f39f0f775c1f36cc959cc951bfa02f57",
       "durationSeconds": 2.2
     },
     {
@@ -23,7 +23,7 @@
       "speed": 1,
       "text": "Thank you. Have a lovely day!",
       "audio": "benchmarks/private/tts/production-serena/02.wav",
-      "sha256": "17eccb62a6c0d4c7e6b1f8aa8c1f9424368af6be71d4c419dbe5759f34e1fc0b",
+      "sha256": "37700b6a2d38704d119a82c2618106e7ea5a647ab2275037790bc962ec7fe31f",
       "durationSeconds": 2.725
     },
     {
@@ -31,7 +31,7 @@
       "speed": 1,
       "text": "Hi, I recently moved to the area.",
       "audio": "benchmarks/private/tts/production-serena/03.wav",
-      "sha256": "292a0778629c09a349d8089577130584ac7b7b7a9fd522b4073b6b50c1500e2c",
+      "sha256": "c2f4e2e572c0d7ed8075545bc81d5c461438f26df9aa573c18f27da778bda242",
       "durationSeconds": 2.6
     },
     {
@@ -39,7 +39,7 @@
       "speed": 1,
       "text": "It is really nice to meet you.",
       "audio": "benchmarks/private/tts/production-serena/04.wav",
-      "sha256": "f3e952e652aa9b45ec81a71d7779dbc5dff24ddc2b67a41ca8bb70975b072e08",
+      "sha256": "76422648cb4d202e7b44339b1ad26bd413ef1c0863bb1215ae0c438065100017",
       "durationSeconds": 2.2
     },
     {
@@ -47,7 +47,7 @@
       "speed": 1,
       "text": "Would you like to grab lunch sometime?",
       "audio": "benchmarks/private/tts/production-serena/05.wav",
-      "sha256": "a5e3eb63dc5d47af374743c65a99312cf646ba1f51dd94f41511463ae06d2776",
+      "sha256": "d6a95f1097a5782b51aae08ff67b15cabc00316382084c65b6bbbc8792119b35",
       "durationSeconds": 2.55
     },
     {
@@ -55,7 +55,7 @@
       "speed": 1,
       "text": "I think there is another way to approach this.",
       "audio": "benchmarks/private/tts/production-serena/06.wav",
-      "sha256": "105132710a70a512e92ac16528bd2f44f55b5197b6eb03a45e64858de8bda545",
+      "sha256": "0845b29d6af1f62b3fdaf4909bacb9ca9b9f415291cdc5bd23e4081ccc515a59",
       "durationSeconds": 3.025
     },
     {
@@ -63,7 +63,7 @@
       "speed": 1,
       "text": "Could you explain the third example again?",
       "audio": "benchmarks/private/tts/production-serena/07.wav",
-      "sha256": "86a78a633e0d354057b333f2c89bf270d418ee20f131201bb10cdc573d44267a",
+      "sha256": "bff52e44b8d24e834d81c1ca7ad9b4be0314111f5e37486bdc3c9eee28ce24ea",
       "durationSeconds": 2.875
     },
     {
@@ -71,7 +71,7 @@
       "speed": 1,
       "text": "Thanks for sharing your thoughts.",
       "audio": "benchmarks/private/tts/production-serena/08.wav",
-      "sha256": "6fd27cdb6c50d38edca32a714662a42267e0cdba41ced32c4014b2e9c8700cd7",
+      "sha256": "0187e23fdf71d007e7befbe497e01b552ab0d64c66be63a0df3fa3802a648462",
       "durationSeconds": 2.025
     },
     {
@@ -79,7 +79,7 @@
       "speed": 1,
       "text": "I am very excited about this opportunity.",
       "audio": "benchmarks/private/tts/production-serena/09.wav",
-      "sha256": "0d08b8d2ccd7d72e6de6e80200376214b89b518179bb09f381c4ae2d4dd10f15",
+      "sha256": "e7715cab42153807c0c81d00f1a8c2dc9d20f7ec9d91960239c3d7ac565ebce4",
       "durationSeconds": 3.25
     },
     {
@@ -87,7 +87,7 @@
       "speed": 1,
       "text": "I love solving problems with a team.",
       "audio": "benchmarks/private/tts/production-serena/10.wav",
-      "sha256": "058baf31446eccf5dd9c60df1428a2d0e4a5843fa85f785c61ef0f8b313d23e8",
+      "sha256": "88fd59fa8ada6ff86268ad5acd87602e3a98825b0eeaf0013392c4585da7fc83",
       "durationSeconds": 2.675
     },
     {
@@ -95,7 +95,7 @@
       "speed": 1,
       "text": "I am available for a conversation next week.",
       "audio": "benchmarks/private/tts/production-serena/11.wav",
-      "sha256": "8762a496d44ea8bdcdd085073b652e3fd0e627f201e19d0429d90887289e04f3",
+      "sha256": "6ce57c89ead22bcbfc655710065e54d2b647a223141a3eef2f9a6872927653d8",
       "durationSeconds": 3.3
     },
     {
@@ -103,7 +103,7 @@
       "speed": 1,
       "text": "Where can I find the green tea?",
       "audio": "benchmarks/private/tts/production-serena/12.wav",
-      "sha256": "acec6a554f682b501a1462a1ec408aeafe2a3c2a3b146d8086201e66add9c031",
+      "sha256": "beaf84b186b84ccfd7557af1e2beebadd20232d01791ecf13ae43b0fa3f6a175",
       "durationSeconds": 2.2
     },
     {
@@ -111,7 +111,7 @@
       "speed": 1,
       "text": "Is this seat taken?",
       "audio": "benchmarks/private/tts/production-serena/13.wav",
-      "sha256": "de03eb59d8b8cab1ee7af2ca44694fa88b6fb861c018453743e475636f2e3d92",
+      "sha256": "715a3e19c979618e076e505717fb62aba024ae532ddc9d6ae5412f27a65a6753",
       "durationSeconds": 1.65
     },
     {
@@ -119,7 +119,7 @@
       "speed": 1,
       "text": "Could I get a receipt, please?",
       "audio": "benchmarks/private/tts/production-serena/14.wav",
-      "sha256": "f8550a86f5e227b49924c28f49d1f8a0a10adb7e95a329c58e7e1eac89839789",
+      "sha256": "570dc9196ad00749c25500a8f310395d2f0616432a12d2635e07920931092921",
       "durationSeconds": 1.975
     },
     {
@@ -127,7 +127,7 @@
       "speed": 1,
       "text": "It is a beautiful morning for a walk.",
       "audio": "benchmarks/private/tts/production-serena/15.wav",
-      "sha256": "b8c192b58a594dfc53c42695667435c82eb2cfe7f24628a9e2f61cf0b7cb785e",
+      "sha256": "6a514e46bbe95625da63049396f58e4d23204aa37cccef2fc1d54ea3c9871ccf",
       "durationSeconds": 2.6
     },
     {
@@ -135,7 +135,7 @@
       "speed": 1,
       "text": "Do you have a favorite place around here?",
       "audio": "benchmarks/private/tts/production-serena/16.wav",
-      "sha256": "85e1551e05714fab6bc65b55d3067114795ebf1a81b78667c874b59c4de1d943",
+      "sha256": "d9eccbb709339b6d689241fa335a256d7867ee3021d81d2f18558c4770100c55",
       "durationSeconds": 2.675
     },
     {
@@ -143,7 +143,7 @@
       "speed": 1,
       "text": "I will see you around. Take care!",
       "audio": "benchmarks/private/tts/production-serena/17.wav",
-      "sha256": "4fe45fb5244bb69ad74f68f6c4275749410cad7f3b85f10f1748d1f0a0382185",
+      "sha256": "dd310e1530f7b4e008e6b9508f1982e3cb8e362ef90cc4d77b81b18803005d91",
       "durationSeconds": 3.075
     },
     {
@@ -151,7 +151,7 @@
       "speed": 1,
       "text": "Kevin works with Paul at the university.",
       "audio": "benchmarks/private/tts/production-serena/18.wav",
-      "sha256": "72797ab77bd89f76bf85906ef7c18d9feced59635eb8094d205f8989a93232ed",
+      "sha256": "327c10b86af796efac67be2edf9ff12b03e646d3076677c488a3bb9edb24c349",
       "durationSeconds": 2.925
     },
     {
@@ -159,7 +159,7 @@
       "speed": 1,
       "text": "The meeting is at 3:45 p.m. on December fifth.",
       "audio": "benchmarks/private/tts/production-serena/19.wav",
-      "sha256": "457c1fa3a1dcd31ff7db8e95f4afc9305cf4d3b7f851d415da479b504a96375c",
+      "sha256": "eccdecc20274f40d69cfa758b076c128e56906df93ed93b013de322497c59cbc",
       "durationSeconds": 3.875
     },
     {
@@ -167,7 +167,7 @@
       "speed": 1,
       "text": "Could I pay three dollars and fifty cents by card?",
       "audio": "benchmarks/private/tts/production-serena/20.wav",
-      "sha256": "9bd98896fe189937b785790882b818250e85b24edca023b9f7656929dca1cc22",
+      "sha256": "f542b27a191e4ff503aba0b3f3ce61f3ad88520c25bcfc9668c2b950bf5defaa",
       "durationSeconds": 3.325
     },
     {
@@ -175,7 +175,7 @@
       "speed": 1,
       "text": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
       "audio": "benchmarks/private/tts/production-serena/21.wav",
-      "sha256": "e1ac2b1f89dfa6b360254e24b46cbad2bb76d256b55e52beb6d9e821b5dd7836",
+      "sha256": "caa34d51915235fb17f534f67c1c3914568499e2084ecc1df23e61aac8a3a4d9",
       "durationSeconds": 9.2
     },
     {
@@ -183,7 +183,7 @@
       "speed": 0.72,
       "text": "Could I get a small coffee, please?",
       "audio": "benchmarks/private/tts/production-serena/22.wav",
-      "sha256": "89c141b70f3f2677aa1aadb03daab71dbc207cd2767d55d965fe38972259cdb9",
+      "sha256": "900245341731bc58007c0fede884cbef6c9a2142ad73ae8557147b8282095f95",
       "durationSeconds": 3.25
     }
   ]
