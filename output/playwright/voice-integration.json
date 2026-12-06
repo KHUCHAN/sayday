@@ -1,0 +1,12 @@
+{
+  "actualLocalModels": [
+    "Kokoro Heart",
+    "Kitten Nano Serena"
+  ],
+  "bothPreviewsPassed": true,
+  "selectionSurvivesRestart": true,
+  "invalidInputRejected": true,
+  "cancellationAndRecoveryPassed": true,
+  "httpRequests": 0,
+  "physicalSpeakerAudibilityVerified": false
+}

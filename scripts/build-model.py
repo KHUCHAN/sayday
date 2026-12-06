@@ -29,15 +29,25 @@ subprocess.run(
         "kaldi_native_fbank",
         "--collect-all",
         "soundfile",
+        "--collect-all",
+        "misaki",
+        "--collect-all",
+        "spacy",
+        "--collect-all",
+        "en_core_web_sm",
+        "--collect-all",
+        "num2words",
         "--add-data",
         str(ROOT / "model-cache") + ":model-cache",
         "--add-data",
         str(ROOT / "model/accent-manifest.json") + ":.",
+        "--add-data",
+        str(ROOT / "model/tts-manifest.json") + ":.",
         str(ROOT / "model/worker.py"),
     ],
     check=True,
 )
-from importlib.metadata import distribution
+from importlib.metadata import distribution, distributions
 
 licenses = ROOT / "model/licenses"
 licenses.mkdir(exist_ok=True)
@@ -51,18 +61,8 @@ for item in distribution("pronunciada").files:
 runtime_licenses = ROOT / "model-runtime/sayday-model/_internal/third-party-licenses"
 runtime_licenses.mkdir(exist_ok=True)
 shutil.copytree(licenses, runtime_licenses / "model-notices", dirs_exist_ok=True)
-for name in [
-    "pronunciada",
-    "numpy",
-    "onnxruntime",
-    "kaldi-native-fbank",
-    "soundfile",
-    "cffi",
-    "protobuf",
-    "flatbuffers",
-    "typing-extensions",
-]:
-    dist = distribution(name)
+for dist in distributions():
+    name = dist.metadata["Name"]
     for item in dist.files:
         if ".dist-info/" in str(item).lower() and any(
             key in item.name.lower()

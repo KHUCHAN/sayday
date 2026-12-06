@@ -1,0 +1,190 @@
+{
+  "voice": "serena",
+  "runtime": "source",
+  "records": [
+    {
+      "index": 0,
+      "speed": 1,
+      "text": "Could I get a small coffee, please?",
+      "audio": "benchmarks/private/tts/production-serena/00.wav",
+      "sha256": "9b930417094a5344d78ea2ff639416049eaaf5fff074537760624b3b2a817d66",
+      "durationSeconds": 2.25
+    },
+    {
+      "index": 1,
+      "speed": 1,
+      "text": "I would like it with oat milk.",
+      "audio": "benchmarks/private/tts/production-serena/01.wav",
+      "sha256": "5c22bcf2bac0914c601183cbbd477842218ab409d095b556eacfc32a92b053dc",
+      "durationSeconds": 2.2
+    },
+    {
+      "index": 2,
+      "speed": 1,
+      "text": "Thank you. Have a lovely day!",
+      "audio": "benchmarks/private/tts/production-serena/02.wav",
+      "sha256": "17eccb62a6c0d4c7e6b1f8aa8c1f9424368af6be71d4c419dbe5759f34e1fc0b",
+      "durationSeconds": 2.725
+    },
+    {
+      "index": 3,
+      "speed": 1,
+      "text": "Hi, I recently moved to the area.",
+      "audio": "benchmarks/private/tts/production-serena/03.wav",
+      "sha256": "292a0778629c09a349d8089577130584ac7b7b7a9fd522b4073b6b50c1500e2c",
+      "durationSeconds": 2.6
+    },
+    {
+      "index": 4,
+      "speed": 1,
+      "text": "It is really nice to meet you.",
+      "audio": "benchmarks/private/tts/production-serena/04.wav",
+      "sha256": "f3e952e652aa9b45ec81a71d7779dbc5dff24ddc2b67a41ca8bb70975b072e08",
+      "durationSeconds": 2.2
+    },
+    {
+      "index": 5,
+      "speed": 1,
+      "text": "Would you like to grab lunch sometime?",
+      "audio": "benchmarks/private/tts/production-serena/05.wav",
+      "sha256": "a5e3eb63dc5d47af374743c65a99312cf646ba1f51dd94f41511463ae06d2776",
+      "durationSeconds": 2.55
+    },
+    {
+      "index": 6,
+      "speed": 1,
+      "text": "I think there is another way to approach this.",
+      "audio": "benchmarks/private/tts/production-serena/06.wav",
+      "sha256": "105132710a70a512e92ac16528bd2f44f55b5197b6eb03a45e64858de8bda545",
+      "durationSeconds": 3.025
+    },
+    {
+      "index": 7,
+      "speed": 1,
+      "text": "Could you explain the third example again?",
+      "audio": "benchmarks/private/tts/production-serena/07.wav",
+      "sha256": "86a78a633e0d354057b333f2c89bf270d418ee20f131201bb10cdc573d44267a",
+      "durationSeconds": 2.875
+    },
+    {
+      "index": 8,
+      "speed": 1,
+      "text": "Thanks for sharing your thoughts.",
+      "audio": "benchmarks/private/tts/production-serena/08.wav",
+      "sha256": "6fd27cdb6c50d38edca32a714662a42267e0cdba41ced32c4014b2e9c8700cd7",
+      "durationSeconds": 2.025
+    },
+    {
+      "index": 9,
+      "speed": 1,
+      "text": "I am very excited about this opportunity.",
+      "audio": "benchmarks/private/tts/production-serena/09.wav",
+      "sha256": "0d08b8d2ccd7d72e6de6e80200376214b89b518179bb09f381c4ae2d4dd10f15",
+      "durationSeconds": 3.25
+    },
+    {
+      "index": 10,
+      "speed": 1,
+      "text": "I love solving problems with a team.",
+      "audio": "benchmarks/private/tts/production-serena/10.wav",
+      "sha256": "058baf31446eccf5dd9c60df1428a2d0e4a5843fa85f785c61ef0f8b313d23e8",
+      "durationSeconds": 2.675
+    },
+    {
+      "index": 11,
+      "speed": 1,
+      "text": "I am available for a conversation next week.",
+      "audio": "benchmarks/private/tts/production-serena/11.wav",
+      "sha256": "8762a496d44ea8bdcdd085073b652e3fd0e627f201e19d0429d90887289e04f3",
+      "durationSeconds": 3.3
+    },
+    {
+      "index": 12,
+      "speed": 1,
+      "text": "Where can I find the green tea?",
+      "audio": "benchmarks/private/tts/production-serena/12.wav",
+      "sha256": "acec6a554f682b501a1462a1ec408aeafe2a3c2a3b146d8086201e66add9c031",
+      "durationSeconds": 2.2
+    },
+    {
+      "index": 13,
+      "speed": 1,
+      "text": "Is this seat taken?",
+      "audio": "benchmarks/private/tts/production-serena/13.wav",
+      "sha256": "de03eb59d8b8cab1ee7af2ca44694fa88b6fb861c018453743e475636f2e3d92",
+      "durationSeconds": 1.65
+    },
+    {
+      "index": 14,
+      "speed": 1,
+      "text": "Could I get a receipt, please?",
+      "audio": "benchmarks/private/tts/production-serena/14.wav",
+      "sha256": "f8550a86f5e227b49924c28f49d1f8a0a10adb7e95a329c58e7e1eac89839789",
+      "durationSeconds": 1.975
+    },
+    {
+      "index": 15,
+      "speed": 1,
+      "text": "It is a beautiful morning for a walk.",
+      "audio": "benchmarks/private/tts/production-serena/15.wav",
+      "sha256": "b8c192b58a594dfc53c42695667435c82eb2cfe7f24628a9e2f61cf0b7cb785e",
+      "durationSeconds": 2.6
+    },
+    {
+      "index": 16,
+      "speed": 1,
+      "text": "Do you have a favorite place around here?",
+      "audio": "benchmarks/private/tts/production-serena/16.wav",
+      "sha256": "85e1551e05714fab6bc65b55d3067114795ebf1a81b78667c874b59c4de1d943",
+      "durationSeconds": 2.675
+    },
+    {
+      "index": 17,
+      "speed": 1,
+      "text": "I will see you around. Take care!",
+      "audio": "benchmarks/private/tts/production-serena/17.wav",
+      "sha256": "4fe45fb5244bb69ad74f68f6c4275749410cad7f3b85f10f1748d1f0a0382185",
+      "durationSeconds": 3.075
+    },
+    {
+      "index": 18,
+      "speed": 1,
+      "text": "Kevin works with Paul at the university.",
+      "audio": "benchmarks/private/tts/production-serena/18.wav",
+      "sha256": "72797ab77bd89f76bf85906ef7c18d9feced59635eb8094d205f8989a93232ed",
+      "durationSeconds": 2.925
+    },
+    {
+      "index": 19,
+      "speed": 1,
+      "text": "The meeting is at 3:45 p.m. on December fifth.",
+      "audio": "benchmarks/private/tts/production-serena/19.wav",
+      "sha256": "457c1fa3a1dcd31ff7db8e95f4afc9305cf4d3b7f851d415da479b504a96375c",
+      "durationSeconds": 3.875
+    },
+    {
+      "index": 20,
+      "speed": 1,
+      "text": "Could I pay three dollars and fifty cents by card?",
+      "audio": "benchmarks/private/tts/production-serena/20.wav",
+      "sha256": "9bd98896fe189937b785790882b818250e85b24edca023b9f7656929dca1cc22",
+      "durationSeconds": 3.325
+    },
+    {
+      "index": 21,
+      "speed": 1,
+      "text": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "audio": "benchmarks/private/tts/production-serena/21.wav",
+      "sha256": "e1ac2b1f89dfa6b360254e24b46cbad2bb76d256b55e52beb6d9e821b5dd7836",
+      "durationSeconds": 9.2
+    },
+    {
+      "index": 22,
+      "speed": 0.72,
+      "text": "Could I get a small coffee, please?",
+      "audio": "benchmarks/private/tts/production-serena/22.wav",
+      "sha256": "89c141b70f3f2677aa1aadb03daab71dbc207cd2767d55d965fe38972259cdb9",
+      "durationSeconds": 3.25
+    }
+  ]
+}

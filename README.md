@@ -8,9 +8,15 @@ Sayday helps Korean-speaking learners practice everyday American English: listen
 
 ## Install and practice
 
-[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.2.0 adds offline Accent explorer** to the free pronunciation studio. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.2.0 adds offline Accent explorer and two neural example voices** to the free pronunciation studio. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
 Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
+
+Choose **Heart (Kokoro)** or **Serena (Kitten Nano)** in Settings → 예문 목소리,
+preview and save. Both generate English locally, including custom sentences;
+Samantha is no longer the app's example voice. The selected weights are 92.4 MB
+and 17.4 MB, with a shared English frontend; model size excludes the rest of the
+installer. [Actual 115-output TTS comparison, listening samples and limits](docs/tts-comparison.md).
 
 Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
 

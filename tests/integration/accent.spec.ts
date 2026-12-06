@@ -161,6 +161,7 @@ test("accent recording auto-stops within 30 seconds using an injected real speec
       },
       Array.from(await readFile(fixture("english173"))),
     );
+    const captureStarted = Date.now();
     await page
       .getByRole("button", { name: "영어 녹음하기", exact: true })
       .click();
@@ -173,7 +174,12 @@ test("accent recording auto-stops within 30 seconds using an injected real speec
     const duration = await page
       .getByLabel("악센트 녹음 재생")
       .evaluate((element: HTMLAudioElement) => element.duration);
-    expect(duration).toBeGreaterThan(28);
+    // Encoded audio can omit initial frames on hosted macOS. Check the actual
+    // wall-clock auto-stop plus enough decoded speech for section comparison.
+    const captureWallMs = Date.now() - captureStarted;
+    expect(captureWallMs).toBeGreaterThanOrEqual(28_000);
+    expect(captureWallMs).toBeLessThan(38_000);
+    expect(duration).toBeGreaterThanOrEqual(20);
     expect(duration).toBeLessThanOrEqual(30);
     await page
       .getByRole("button", { name: "악센트 살펴보기", exact: true })
@@ -188,6 +194,7 @@ test("accent recording auto-stops within 30 seconds using an injected real speec
         {
           actualModel: true,
           capturedSeconds: duration,
+          captureWallMs,
           captureSource:
             "Injected Web Audio stream from real public speech through actual MediaRecorder; physical microphone unverified",
         },

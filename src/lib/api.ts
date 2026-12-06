@@ -5,6 +5,7 @@ let preview: AppState = {
     dailyGoal: 3,
     showKorean: true,
     rate: 0.9,
+    voice: "heart",
   },
   sessions: [],
 };

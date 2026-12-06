@@ -5,11 +5,13 @@ import json
 import subprocess
 import tarfile
 import tempfile
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-manifest = json.loads((ROOT / "model/accent-manifest.json").read_text())
-folder = ROOT / "model-cache/accent"
+namespace = "tts" if "--tts" in sys.argv else "accent"
+manifest = json.loads((ROOT / f"model/{namespace}-manifest.json").read_text())
+folder = ROOT / f"model-cache/{namespace}"
 
 
 def valid():
@@ -59,4 +61,4 @@ if not valid():
                 temporary_target.replace(target)
     if not valid():
         raise RuntimeError("Accent model verification failed")
-print("Verified offline accent model:", manifest["version"])
+print("Verified offline model:", manifest["version"])

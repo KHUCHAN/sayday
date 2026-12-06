@@ -69,3 +69,7 @@ print(json.dumps({**manifest, "loadSeconds": load_seconds}, indent=2))
 subprocess.run(
     [os.sys.executable, str(ROOT / "scripts/setup-accent-model.py")], check=True
 )
+subprocess.run(
+    [os.sys.executable, str(ROOT / "scripts/setup-accent-model.py"), "--tts"],
+    check=True,
+)

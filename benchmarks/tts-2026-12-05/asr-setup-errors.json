@@ -1,0 +1,650 @@
+{
+  "model": "openai/whisper-tiny.en",
+  "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+  "records": [
+    {
+      "model": "kitten-nano",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kitten-nano",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "kokoro",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "samantha",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    },
+    {
+      "model": "supertonic",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "error": "AttributeError('WhisperTokenizer has no attribute _normalize')"
+    }
+  ]
+}

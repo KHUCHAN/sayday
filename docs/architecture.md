@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-    A[Listen to macOS example] --> B[Record or import]
+    A[Listen to local neural example] --> B[Record or import]
     B --> C[Local 16 kHz PCM WAV]
     C --> D[Validated Electron IPC]
     D --> E[Bundled worker: stdin and stdout]
@@ -27,6 +27,14 @@ candidate labels, finite cosine scores and segment results. Accent assets and
 licenses are checked against a trusted bundled manifest. Separate cache versioning
 avoids reusing an older app's incomplete model cache. Accent audio and results are
 transient; they are not added to the pronunciation journal or progress averages.
+
+Example speech uses the same private worker with lazy Kokoro/Kitten sessions and
+a shared English frontend. A small verified BART ONNX fallback avoids Torch at
+runtime. The main process validates bounded PCM WAV output, writes a private
+temporary file, plays it with macOS `afplay`, and removes it on completion or
+cancellation. Generation tokens prevent stopped or superseded requests from
+starting playback later. Voice choice is stored with other settings. No system
+speech voice or runtime model download is used as a fallback.
 
 Storage version 2 retains up to 1,000 journal entries, never audio. Version 1 journals migrate without loss, while old endpoint/key/consent fields are removed. Historical provider labels remain readable. Atomic writes, a single-instance lock and recovery copies protect records.
 

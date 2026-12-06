@@ -6,7 +6,8 @@ const api: DesktopApi = {
   saveSession: (input) => ipcRenderer.invoke("session:save", input),
   deleteSessions: () => ipcRenderer.invoke("sessions:delete"),
   exportSessions: () => ipcRenderer.invoke("sessions:export"),
-  speak: (text, rate) => ipcRenderer.invoke("voice:speak", text, rate),
+  speak: (text, rate, voice) =>
+    ipcRenderer.invoke("voice:speak", text, rate, voice),
   stopSpeaking: () => ipcRenderer.invoke("voice:stop"),
   assess: (input) => ipcRenderer.invoke("voice:assess", input),
   detectAccent: (input) => ipcRenderer.invoke("voice:accent", input),

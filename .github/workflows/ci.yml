@@ -39,6 +39,7 @@ jobs:
       - run: pnpm build:model
       - run: .venv-model/bin/python scripts/prepare-accent-test-data.py
       - run: .venv-model/bin/python scripts/check-accent-runtime.py --runtime model-runtime/sayday-model/sayday-model
+      - run: .venv-model/bin/python scripts/check-voice-runtime.py --runtime model-runtime/sayday-model/sayday-model
       - run: pnpm test:integration
       - run: pnpm package:mac
       - run: pnpm test:packaged

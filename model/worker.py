@@ -21,23 +21,25 @@ if getattr(sys, "frozen", False):
         shutil.copytree(source / "models", cache / "models", dirs_exist_ok=True)
     # Repair interrupted/modified cache copies from the trusted bundle. Replacing
     # each file atomically prevents a partial first launch from breaking retries.
-    accent_files = json.loads(
-        (Path(sys._MEIPASS) / "accent-manifest.json").read_text()
-    )["files"]
-    (cache / "accent").mkdir(exist_ok=True)
-    for name, digest in accent_files.items():
-        target = cache / "accent" / name
-        if (
-            target.is_file()
-            and hashlib.file_digest(target.open("rb"), "sha256").hexdigest() == digest
-        ):
-            continue
-        original = source / "accent" / name
-        if hashlib.file_digest(original.open("rb"), "sha256").hexdigest() != digest:
-            raise RuntimeError("Bundled accent model checksum mismatch")
-        temporary = target.with_name(name + ".part")
-        shutil.copyfile(original, temporary)
-        os.replace(temporary, target)
+    for namespace in ["accent", "tts"]:
+        files = json.loads(
+            (Path(sys._MEIPASS) / f"{namespace}-manifest.json").read_text()
+        )["files"]
+        (cache / namespace).mkdir(exist_ok=True)
+        for name, digest in files.items():
+            target = cache / namespace / name
+            if (
+                target.is_file()
+                and hashlib.file_digest(target.open("rb"), "sha256").hexdigest()
+                == digest
+            ):
+                continue
+            original = source / namespace / name
+            if hashlib.file_digest(original.open("rb"), "sha256").hexdigest() != digest:
+                raise RuntimeError("Bundled model checksum mismatch")
+            temporary = target.with_name(name + ".part")
+            shutil.copyfile(original, temporary)
+            os.replace(temporary, target)
 os.environ.setdefault("PRONUNCIADA_NATIVENESS", "0")
 os.environ.setdefault("OMP_NUM_THREADS", "4")
 
@@ -57,6 +59,7 @@ def emit(value):
 def main():
     from pronunciada import Scorer, __version__
     from accent import AccentModel, AccentInputError
+    from tts import VoiceModel, TTSInputError
 
     start = time.perf_counter()
     scorer = Scorer("en", threads=4, cache_size=1)
@@ -68,12 +71,31 @@ def main():
         }
     )
     accent_model = None
+    voice_model = None
     for line in sys.stdin:
         request = None
         try:
             if len(line) > 1_400_000:
                 raise ValueError("Audio request is too large")
             request = json.loads(line)
+            if request.get("kind") == "tts":
+                if voice_model is None:
+                    voice_model = VoiceModel(
+                        Path(os.environ["PRONUNCIADA_CACHE"]) / "tts"
+                    )
+                wav = voice_model.synthesize(
+                    request["text"], request["voice"], request["speed"]
+                )
+                emit(
+                    {
+                        "id": request["id"],
+                        "result": {
+                            "audio": base64.b64encode(wav).decode(),
+                            "sampleRate": 24000,
+                        },
+                    }
+                )
+                continue
             audio = base64.b64decode(request["audio"], validate=True)
             if not 16_044 <= len(audio) <= 960_044:
                 raise ValueError("Expected 0.5–30 seconds of mono PCM WAV")
@@ -136,7 +158,7 @@ def main():
                 {
                     "id": request.get("id") if isinstance(request, dict) else None,
                     "error": str(error)
-                    if isinstance(error, AccentInputError)
+                    if isinstance(error, (AccentInputError, TTSInputError))
                     else "분석을 완료하지 못했어요. 최신 앱에서 30초 이내의 또렷한 영어 음성으로 다시 시도해 주세요.",
                     "errorType": type(error).__name__,
                 }

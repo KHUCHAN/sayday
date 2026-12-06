@@ -4,7 +4,7 @@
 
 Canonical PCM encoding and bounds, model-response normalization, missing/invalid probability rejection, quality-warning retention, local provider/session consistency, rejection of former cloud credential inputs, absent-runtime recovery, atomic Unicode journal persistence, corruption backups, version-1 migration without retaining credentials, local calendar activity/streaks, and honest score averages.
 
-## Actual Electron UI integration — 11 passed
+## Actual Electron UI integration — 12 passed
 
 The tests launch and operate the real app, not component mocks:
 
@@ -19,6 +19,7 @@ The tests launch and operate the real app, not component mocks:
 9. **Actual MediaRecorder auto-stop:** a real human recording injected as a Web Audio stream → actual encoding/decoding → 29-second capture → bundled-model-compatible accent output with section comparison. This tests the digital capture pipeline, not the physical microphone.
 10. Accent-specific permission denial → real speech-file import → successful UK result.
 11. Accent IPC rejects malformed, short and silent WAV, then recovers on actual US speech.
+12. Both actual local neural voices preview successfully; choice saves and survives full restart. Invalid/non-English input is rejected; cancellation during generation and a subsequent real name-containing request recover. HTTP is blocked. [Voice flow evidence](../output/playwright/voice-integration.json).
 
 The export dialog's file selection and one permission-denial scenario are replaced at the OS boundary. These do not replace the inference engine. Physical microphone acoustics remain unverified: this environment's synthetic device produced silence and the app recovered through actual speech-file import. See [capture-mode.txt](../output/playwright/capture-mode.txt).
 
@@ -42,6 +43,13 @@ The frozen check starts with an interrupted model-cache copy and verifies repair
 from the checksum-verified bundle. The portable model matches all 270 original top
 labels; the [frozen benchmark](model-selection.md) retains all 250/90 production
 rerun records and coverage, separately from functional UI tests.
+
+The source and frozen worker also pass 50 actual TTS requests each, including both
+voices, all lesson/custom inputs, slow speed, invalid input and recovery. The
+packaged app verifies Heart and Serena playback and persisted voice selection.
+The separate [TTS comparison](tts-comparison.md) preserves 115 generated outputs,
+independent ASR proxies and 210-word frontend export equivalence. No human
+naturalness/MOS or physical speaker-audibility test is claimed.
 
 ## Human-rated evaluation — 250 actual recordings
 

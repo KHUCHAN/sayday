@@ -10,7 +10,7 @@ import {
 } from "electron";
 import { spawn, type ChildProcess } from "node:child_process";
 import { join } from "node:path";
-import { writeFile } from "node:fs/promises";
+import { writeFile, mkdtemp, rm } from "node:fs/promises";
 import { z } from "zod";
 import { Store } from "./store";
 import { LocalModel } from "./local-model";
@@ -25,6 +25,8 @@ const devUrl =
     : undefined;
 let window: BrowserWindow | null;
 let speech: ChildProcess | null = null;
+let speechGeneration = 0;
+let voicePending = 0;
 let assessing = false;
 const hasInstanceLock = app.requestSingleInstanceLock();
 if (!hasInstanceLock) app.quit();
@@ -87,6 +89,7 @@ async function createWindow() {
     if (!trusted(url)) event.preventDefault();
   });
   window.on("closed", () => {
+    speechGeneration++;
     speech?.kill();
     window = null;
   });
@@ -176,46 +179,55 @@ if (hasInstanceLock)
         );
         return true;
       });
-      handle("voice:speak", async (text, rate) => {
+      handle("voice:speak", async (text, rate, requestedVoice) => {
         const value = z.string().min(1).max(500).parse(text);
         const speed = z.number().min(0.5).max(1.2).parse(rate);
+        const voice = z
+          .enum(["heart", "serena"])
+          .parse(requestedVoice ?? store.state.settings.voice);
+        if (voicePending >= 3)
+          throw new Error(
+            "목소리를 준비하고 있어요. 잠시 후 다시 눌러 주세요.",
+          );
+        const generation = ++speechGeneration;
         speech?.kill();
         if (process.platform !== "darwin")
           throw new Error("이 데스크톱 버전의 예문 음성은 macOS에서 지원해요.");
-        await new Promise<void>((resolve, reject) => {
-          const child = spawn(
-            "/usr/bin/say",
-            [
-              "-v",
-              "Samantha",
-              "-r",
-              String(Math.round(speed * 185)),
-              "--",
-              value,
-            ],
-            { stdio: "ignore" },
-          );
-          speech = child;
-          child.on("error", () =>
-            reject(
-              new Error(
-                "예문 음성을 재생하지 못했어요. macOS 음성 설정을 확인해 주세요.",
+        voicePending++;
+        let directory: string | undefined;
+        try {
+          const bytes = await localModel.generateVoice(value, speed, voice);
+          if (generation !== speechGeneration) return;
+          directory = await mkdtemp(join(app.getPath("temp"), "sayday-voice-"));
+          const path = join(directory, "example.wav");
+          await writeFile(path, bytes, { mode: 0o600 });
+          if (generation !== speechGeneration) return;
+          await new Promise<void>((resolve, reject) => {
+            const child = spawn("/usr/bin/afplay", [path], { stdio: "ignore" });
+            speech = child;
+            child.once("error", () =>
+              reject(
+                new Error(
+                  "예문을 재생하지 못했어요. 맥의 소리 출력을 확인해 주세요.",
+                ),
               ),
-            ),
-          );
-          child.on("exit", (code) => {
-            if (speech === child) speech = null;
-            code === 0 || code === null
-              ? resolve()
-              : reject(
-                  new Error(
-                    "Samantha 음성을 사용할 수 없어요. macOS 접근성의 읽어주기 음성을 설치해 주세요.",
-                  ),
-                );
+            );
+            child.once("exit", (code) => {
+              if (speech === child) speech = null;
+              code === 0 || code === null
+                ? resolve()
+                : reject(
+                    new Error("예문 재생이 중단됐어요. 다시 눌러 주세요."),
+                  );
+            });
           });
-        });
+        } finally {
+          voicePending--;
+          if (directory) await rm(directory, { recursive: true, force: true });
+        }
       });
       handle("voice:stop", () => {
+        speechGeneration++;
         speech?.kill();
         speech = null;
       });
@@ -292,6 +304,7 @@ if (hasInstanceLock)
     });
 app.on("window-all-closed", () => app.quit());
 app.on("before-quit", () => {
+  speechGeneration++;
   speech?.kill();
   localModel.stop();
 });

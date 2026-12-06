@@ -9,7 +9,7 @@
         "provider": "local",
         "modelVersion": "commonaccent-ecapa-onnx-v1",
         "durationSeconds": 10.0,
-        "runtimeMs": 393.8,
+        "runtimeMs": 443.1,
         "candidates": [
           {
             "label": "us",
@@ -35,7 +35,7 @@
         "provider": "local",
         "modelVersion": "commonaccent-ecapa-onnx-v1",
         "durationSeconds": 10.0,
-        "runtimeMs": 71.0,
+        "runtimeMs": 73.3,
         "candidates": [
           {
             "label": "england",
@@ -85,7 +85,7 @@
         "provider": "local",
         "modelVersion": "commonaccent-ecapa-onnx-v1",
         "durationSeconds": 10.0,
-        "runtimeMs": 63.1,
+        "runtimeMs": 57.3,
         "candidates": [
           {
             "label": "us",

@@ -1,0 +1,88 @@
+{
+  "scope": "Same 22 texts plus first sentence at 0.72 speed, one specified English voice per engine; 4 CPU threads on development M5 Pro. ASR differences are a fallible intelligibility proxy, not a human naturalness/MOS score.",
+  "models": {
+    "kokoro": {
+      "succeeded": 23,
+      "requested": 23,
+      "voice": "af_heart",
+      "warmSynthesisP50Ms": 206.8365829763934,
+      "warmRealTimeFactorP50": 0.08021154908952538,
+      "firstCallMs": 183.42079198919237,
+      "acousticOnnxBytes": 92361116,
+      "coreLessonAsrWordEdits": 1,
+      "coreLessonAsrReferenceWords": 124,
+      "all23AsrWordEdits": 5,
+      "initializationPlusFirstSynthesisMs": 2102.8055420028977
+    },
+    "supertonic": {
+      "succeeded": 23,
+      "requested": 23,
+      "voice": "F1",
+      "warmSynthesisP50Ms": 395.16604199889116,
+      "warmRealTimeFactorP50": 0.13403783067460023,
+      "firstCallMs": 389.3556249968242,
+      "acousticOnnxBytes": 398075273,
+      "coreLessonAsrWordEdits": 0,
+      "coreLessonAsrReferenceWords": 124,
+      "all23AsrWordEdits": 4,
+      "initializationPlusFirstSynthesisMs": 584.8090840154327
+    },
+    "kitten-pico": {
+      "succeeded": 23,
+      "requested": 23,
+      "voice": "Eleanor",
+      "warmSynthesisP50Ms": 49.31254198891111,
+      "warmRealTimeFactorP50": 0.021433514856392204,
+      "firstCallMs": 2654.5040839992,
+      "acousticOnnxBytes": 7953526,
+      "coreLessonAsrWordEdits": 2,
+      "coreLessonAsrReferenceWords": 124,
+      "all23AsrWordEdits": 7,
+      "initializationPlusFirstSynthesisMs": 2761.6440010024235
+    },
+    "kitten-nano": {
+      "succeeded": 23,
+      "requested": 23,
+      "voice": "Serena",
+      "warmSynthesisP50Ms": 99.32695800671354,
+      "warmRealTimeFactorP50": 0.037842531925819524,
+      "firstCallMs": 2550.986542017199,
+      "acousticOnnxBytes": 17364795,
+      "coreLessonAsrWordEdits": 0,
+      "coreLessonAsrReferenceWords": 124,
+      "all23AsrWordEdits": 5,
+      "initializationPlusFirstSynthesisMs": 2674.136208021082
+    },
+    "samantha": {
+      "succeeded": 23,
+      "requested": 23,
+      "voice": "Samantha",
+      "warmSynthesisP50Ms": 528.0772499972954,
+      "warmRealTimeFactorP50": 0.2660907304193346,
+      "firstCallMs": 782.4547920026816,
+      "acousticOnnxBytes": 0,
+      "coreLessonAsrWordEdits": 3,
+      "coreLessonAsrReferenceWords": 124,
+      "all23AsrWordEdits": 8,
+      "initializationPlusFirstSynthesisMs": 782.455625012517
+    }
+  },
+  "setupMistakesRetained": [
+    "kitten-pico-setup-error.json: originally requested a voice absent from Pico; corrected before inference.",
+    "asr-setup-errors.json: tokenizer normalization API mismatch; fixed and all outputs re-transcribed."
+  ],
+  "production": {
+    "production-heart": {
+      "asrSucceeded": 24,
+      "requested": 24,
+      "coreLessonAsrWordEdits": 1,
+      "coreLessonAsrReferenceWords": 124
+    },
+    "production-serena": {
+      "asrSucceeded": 23,
+      "requested": 23,
+      "coreLessonAsrWordEdits": 0,
+      "coreLessonAsrReferenceWords": 124
+    }
+  }
+}

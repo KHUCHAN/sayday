@@ -1,0 +1,145 @@
+{
+  "voice": "Serena",
+  "loadMs": 113.02758302190341,
+  "peakProcessRssMB": 554.859375,
+  "records": [
+    {
+      "index": 0,
+      "text": "Could I get a small coffee, please?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 1,
+      "text": "I would like it with oat milk.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 2,
+      "text": "Thank you. Have a lovely day!",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 3,
+      "text": "Hi, I recently moved to the area.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 4,
+      "text": "It is really nice to meet you.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 5,
+      "text": "Would you like to grab lunch sometime?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 6,
+      "text": "I think there is another way to approach this.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 7,
+      "text": "Could you explain the third example again?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 8,
+      "text": "Thanks for sharing your thoughts.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 9,
+      "text": "I am very excited about this opportunity.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 10,
+      "text": "I love solving problems with a team.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 11,
+      "text": "I am available for a conversation next week.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 12,
+      "text": "Where can I find the green tea?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 13,
+      "text": "Is this seat taken?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 14,
+      "text": "Could I get a receipt, please?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 15,
+      "text": "It is a beautiful morning for a walk.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 16,
+      "text": "Do you have a favorite place around here?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 17,
+      "text": "I will see you around. Take care!",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 18,
+      "text": "Kevin works with Paul at the university.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 19,
+      "text": "The meeting is at 3:45 p.m. on December fifth.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 20,
+      "text": "Could I pay three dollars and fifty cents by card?",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 21,
+      "text": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "speed": 1.0,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    },
+    {
+      "index": 22,
+      "text": "Could I get a small coffee, please?",
+      "speed": 0.72,
+      "error": "ValueError(\"no voice 'Serena'; voices: {'en': ['Eleanor', 'Edith', 'Otis', 'Frank'], 'de': ['Anna', 'Mia', 'Lukas', 'Paul'], 'es': ['Sofia', 'Elena', 'Pablo', 'Mateo'], 'it': ['Francesca', 'Alessandro', 'Giorgio', 'Davide'], 'pt': ['Juliana', 'Larissa', 'Gustavo', 'Caio'], 'ru': ['Olga', 'Tatiana', 'Sergei', 'Alexei'], 'hi': ['Priya', 'Arjun'], 'fr': ['Amelie', 'Lea', 'Theo', 'Baptiste']}\")"
+    }
+  ]
+}

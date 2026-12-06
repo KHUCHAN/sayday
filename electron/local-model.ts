@@ -197,6 +197,41 @@ export class LocalModel {
       accentResultSchema.parse(raw),
     );
   }
+  async generateVoice(
+    text: string,
+    speed: number,
+    voice: "heart" | "serena",
+  ): Promise<Buffer> {
+    return this.request(
+      new Uint8Array(),
+      { kind: "tts", text, speed, voice },
+      (raw) => {
+        const value = z
+          .object({
+            audio: z.string().max(7_700_000),
+            sampleRate: z.literal(24000),
+          })
+          .parse(raw);
+        if (!/^[A-Za-z0-9+/]*={0,2}$/.test(value.audio))
+          throw new Error("Invalid voice encoding");
+        const bytes = Buffer.from(value.audio, "base64");
+        if (
+          bytes.length < 48 ||
+          bytes.length > 5_760_044 ||
+          bytes.toString("ascii", 0, 4) !== "RIFF" ||
+          bytes.toString("ascii", 8, 12) !== "WAVE" ||
+          bytes.readUInt16LE(20) !== 1 ||
+          bytes.readUInt16LE(22) !== 1 ||
+          bytes.readUInt32LE(24) !== 24000 ||
+          bytes.readUInt16LE(34) !== 16 ||
+          bytes.toString("ascii", 36, 40) !== "data" ||
+          bytes.readUInt32LE(40) + 44 !== bytes.length
+        )
+          throw new Error("Invalid generated voice");
+        return bytes;
+      },
+    );
+  }
   private async request<T>(
     audio: Uint8Array,
     payload: Record<string, unknown>,

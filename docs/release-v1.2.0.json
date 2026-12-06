@@ -1,0 +1,38 @@
+{
+  "version": "1.2.0",
+  "platform": "macOS 14+, Apple Silicon",
+  "source": "Git tag v1.2.0 on this public repository",
+  "assets": [
+    {
+      "name": "Sayday-1.2.0-arm64-mac.zip",
+      "bytes": 457460419,
+      "sha256": "d9bd5a8beba256339b485178f52b3bcfd3f73b0717c7a099a50bcf11c37fb56b"
+    },
+    {
+      "name": "sayday-voices-v1.tar.gz",
+      "bytes": 82932829,
+      "sha256": "062a8adce90c8333da0d4bb12e122b3cf47f8fe84396adda522af134bddce8b1"
+    },
+    {
+      "name": "commonaccent-ecapa-onnx-v1.tar.gz",
+      "bytes": 77674169,
+      "sha256": "b9810399e294be79657a7af14f8f3a427e33e46f50620a94efbc01404033503c"
+    }
+  ],
+  "localValidation": {
+    "unitTests": 13,
+    "electronFlows": 12,
+    "sourceVoiceRequests": 50,
+    "standaloneVoiceRequests": 50,
+    "accentRuntimeRequests": 7,
+    "originalPortableAccentViewsMatched": 270,
+    "bartPhoneStringsMatched": 210,
+    "packagedAppPassed": true
+  },
+  "limits": [
+    "Unsigned/not notarized community build.",
+    "No physical microphone/speaker audibility certification.",
+    "Accent families are not nationality; Korean/unknown classes absent.",
+    "ASR word differences are not human naturalness or scoring accuracy."
+  ]
+}

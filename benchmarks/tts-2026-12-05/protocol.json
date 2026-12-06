@@ -1,0 +1,37 @@
+{
+  "texts": [
+    "Could I get a small coffee, please?",
+    "I would like it with oat milk.",
+    "Thank you. Have a lovely day!",
+    "Hi, I recently moved to the area.",
+    "It is really nice to meet you.",
+    "Would you like to grab lunch sometime?",
+    "I think there is another way to approach this.",
+    "Could you explain the third example again?",
+    "Thanks for sharing your thoughts.",
+    "I am very excited about this opportunity.",
+    "I love solving problems with a team.",
+    "I am available for a conversation next week.",
+    "Where can I find the green tea?",
+    "Is this seat taken?",
+    "Could I get a receipt, please?",
+    "It is a beautiful morning for a walk.",
+    "Do you have a favorite place around here?",
+    "I will see you around. Take care!",
+    "Kevin works with Paul at the university.",
+    "The meeting is at 3:45 p.m. on December fifth.",
+    "Could I pay three dollars and fifty cents by card?",
+    "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes."
+  ],
+  "threads": 4,
+  "device": "CPU",
+  "voices": {
+    "samantha": "Samantha",
+    "kitten-nano": "Serena",
+    "kitten-pico": "Eleanor",
+    "kokoro": "af_heart",
+    "supertonic": "F1"
+  },
+  "scope": "Functional synthesis, size and latency comparison. ASR WER is a fallible proxy for reading intelligibility, not human naturalness/MOS. No human preference labels or best-voice claim.",
+  "extraChecks": "First sentence at speed 0.72; male voices and other speaker styles are not exhaustively compared."
+}

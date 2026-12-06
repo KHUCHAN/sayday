@@ -136,6 +136,25 @@ try {
     animations: "disabled",
   });
   expect(await app.evaluate(() => globalThis.__httpRequests)).toEqual([]);
+  await page.getByRole("button", { name: "Settings 연습 환경" }).click();
+  await page.getByLabel("예문 목소리").selectOption("serena");
+  const voicePreview = page.getByRole("button", {
+    name: "설정한 속도로 들어보기",
+  });
+  await voicePreview.click();
+  await expect(voicePreview).toBeDisabled();
+  await expect(voicePreview).toBeEnabled({ timeout: 30_000 });
+  await expect(page.getByRole("alert")).toHaveCount(0);
+  await page.getByRole("button", { name: "설정 저장하기" }).click();
+  await expect(
+    page.getByText("설정을 저장했어요. 다음 연습부터 적용돼요."),
+  ).toBeVisible();
+  await page.locator("#main-content").evaluate((node) => node.scrollTo(0, 0));
+  await page.screenshot({
+    path: "output/playwright/25-packaged-voices.png",
+    fullPage: true,
+    animations: "disabled",
+  });
   await app.close();
   app = await launch();
   page = await app.firstWindow();
@@ -147,6 +166,10 @@ try {
     JSON.parse(await readFile(join(directory, "practice.json"), "utf8"))
       .sessions,
   ).toHaveLength(1);
+  expect(
+    JSON.parse(await readFile(join(directory, "practice.json"), "utf8"))
+      .settings.voice,
+  ).toBe("serena");
   await writeFile(
     "output/playwright/packaged-smoke.json",
     JSON.stringify(
@@ -162,6 +185,8 @@ try {
           "packaged ASAR startup",
           "sandbox and IPC bridge",
           "native example TTS",
+          "bundled Kokoro Heart and Kitten Nano Serena",
+          "voice selection and restart persistence",
           "real speech import",
           "audio playback",
           "real bundled offline inference",

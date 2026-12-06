@@ -90,5 +90,6 @@ export const settingsInputSchema = z
     dailyGoal: z.number().int().min(1).max(10).optional(),
     showKorean: z.boolean().optional(),
     rate: z.number().min(0.5).max(1.2).optional(),
+    voice: z.enum(["heart", "serena"]).optional(),
   })
   .strict();

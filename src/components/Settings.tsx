@@ -26,6 +26,8 @@ export function SettingsPage({
   const [goal, setGoal] = useState(settings.dailyGoal);
   const [korean, setKorean] = useState(settings.showKorean);
   const [rate, setRate] = useState(settings.rate);
+  const [voice, setVoice] = useState(settings.voice);
+  const [previewing, setPreviewing] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
@@ -40,6 +42,7 @@ export function SettingsPage({
         dailyGoal: goal,
         showKorean: korean,
         rate,
+        voice,
       });
       onSave(result);
       setMessage("설정을 저장했어요. 다음 연습부터 적용돼요.");
@@ -85,6 +88,20 @@ export function SettingsPage({
               <h2>A rhythm that works for you.</h2>
               <p>부담 없이 돌아올 수 있는 연습 습관을 만들어요.</p>
             </div>
+          </div>
+          <div className="setting-row">
+            <div>
+              <label htmlFor="example-voice">예문 목소리</label>
+              <p>두 목소리 모두 맥에서 무료로 영어를 읽어요.</p>
+            </div>
+            <select
+              id="example-voice"
+              value={voice}
+              onChange={(e) => setVoice(e.target.value as Settings["voice"])}
+            >
+              <option value="heart">Heart · Kokoro</option>
+              <option value="serena">Serena · Kitten Nano</option>
+            </select>
           </div>
           <div className="setting-row">
             <div>
@@ -138,10 +155,13 @@ export function SettingsPage({
                 className="icon-button"
                 type="button"
                 aria-label="설정한 속도로 들어보기"
+                disabled={previewing}
                 onClick={() => {
+                  setPreviewing(true);
                   void api
-                    .speak("A little practice, every day.", rate)
-                    .catch((e) => setError(cleanError(e)));
+                    .speak("A little practice, every day.", rate, voice)
+                    .catch((e) => setError(cleanError(e)))
+                    .finally(() => setPreviewing(false));
                 }}
               >
                 <Volume2 size={19} />

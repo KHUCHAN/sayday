@@ -1,0 +1,1041 @@
+{
+  "model": "openai/whisper-tiny.en",
+  "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+  "records": [
+    {
+      "model": "kitten-nano",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "transcript": " I would like it with oat milk.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "transcript": " Thank you, have a lovely day.",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "transcript": " Hi, I recently moved to the area.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "transcript": " It is really nice to meet you.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "transcript": " Would you like to grab lunch sometime?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "transcript": " I think there is another way to approach this.",
+      "referenceWords": 9,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "transcript": " Could you explain the third example again?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "transcript": " Thanks for sharing your thoughts.",
+      "referenceWords": 5,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "transcript": " I am very excited about this opportunity.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "transcript": " I love solving problems with a team.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "transcript": " I am available for a conversation next week.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "transcript": " Where can I find the green tea?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "transcript": " Is this seat taken?",
+      "referenceWords": 4,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "transcript": " Could I get a receipt please?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "transcript": " It is a beautiful morning for a walk.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "transcript": " Do you have a favorite place around here?",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "transcript": " I will see you around, take care.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "transcript": " Kevin works with Paul at the University.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "transcript": " The meeting is at 3.45pm on December 5.",
+      "referenceWords": 11,
+      "wordEdits": 5
+    },
+    {
+      "model": "kitten-nano",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "transcript": " Could I pay $3.50 by card?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "transcript": " On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "referenceWords": 29,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-nano",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "transcript": " I would like it without milk.",
+      "referenceWords": 7,
+      "wordEdits": 2
+    },
+    {
+      "model": "kitten-pico",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "transcript": " Thank you, have a lovely day.",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "transcript": " Hi, I recently moved to the area.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "transcript": " It is really nice to meet you.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "transcript": " Would you like to grab lunch sometime?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "transcript": " I think there is another way to approach this.",
+      "referenceWords": 9,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "transcript": " Could you explain the third example again?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "transcript": " Thanks for sharing your thoughts.",
+      "referenceWords": 5,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "transcript": " I am very excited about this opportunity.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "transcript": " I love solving problems with a team.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "transcript": " I am available for a conversation next week.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "transcript": " Where can I find the green tea?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "transcript": " Is this seat taken?",
+      "referenceWords": 4,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "transcript": " Could I get a receipt, please?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "transcript": " It is a beautiful morning for a walk.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "transcript": " Do you have a favorite place around here?",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "transcript": " I will see you around, take care.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "transcript": " Kevin works with Paul at the University.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "transcript": " The meeting is at 3.45pm on December 5.",
+      "referenceWords": 11,
+      "wordEdits": 5
+    },
+    {
+      "model": "kitten-pico",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "transcript": " Could I pay $3.50 by card?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "transcript": " On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "referenceWords": 29,
+      "wordEdits": 0
+    },
+    {
+      "model": "kitten-pico",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "transcript": " I would like it with oat milk.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "transcript": " Thank you. Have a lovely day.",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "transcript": " Hi, I recently moved to the area.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "transcript": " It is really nice to meet you.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "transcript": " Would you like to grab lunch sometime?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "transcript": " I think there is another way to approach this.",
+      "referenceWords": 9,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "transcript": " Could you explain the third example again?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "transcript": " Thanks for sharing your thoughts.",
+      "referenceWords": 5,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "transcript": " I am very excited about this opportunity.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "transcript": " I love solving problems with a team.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "transcript": " I am available for a conversation next week.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "transcript": " Where can I find the green tea?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "transcript": " Is the seat taken?",
+      "referenceWords": 4,
+      "wordEdits": 1
+    },
+    {
+      "model": "kokoro",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "transcript": " Could I get a receipt, please?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "transcript": " It is a beautiful morning for a walk.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "transcript": " Do you have a favorite place around here?",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "transcript": " I will see you around, take care.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "transcript": " Kevin works with Paul at the University.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "transcript": " The meeting is at 3.45 pm on December 5th.",
+      "referenceWords": 11,
+      "wordEdits": 4
+    },
+    {
+      "model": "kokoro",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "transcript": " Could I pay $3.50 by card?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "transcript": " On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "referenceWords": 29,
+      "wordEdits": 0
+    },
+    {
+      "model": "kokoro",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee, please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee, please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "transcript": " I would like it without milk.",
+      "referenceWords": 7,
+      "wordEdits": 2
+    },
+    {
+      "model": "samantha",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "transcript": " Thank you. Have a lovely day.",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "transcript": " Hi, I recently moved to the area.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "transcript": " It is really nice to meet you",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "transcript": " Would you like to grab lunch sometime?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "transcript": " I think there is another way to approach this",
+      "referenceWords": 9,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "transcript": " Could you explain the third example again?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "transcript": " Thanks for sharing your thoughts.",
+      "referenceWords": 5,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "transcript": " I am very excited about this opportunity.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "transcript": " I love solving problems with a team.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "transcript": " I am available for a conversation next week.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "transcript": " Where can I find the green tea?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "transcript": " Is this sea taken?",
+      "referenceWords": 4,
+      "wordEdits": 1
+    },
+    {
+      "model": "samantha",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "transcript": " Could I get a receipt? Please?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "transcript": " It is a beautiful morning for a walk.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "transcript": " Do you have a favorite place around here?",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "transcript": " I will see you around. Take care.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "transcript": " Kevin works with, Paul at the University",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "transcript": " The meeting is at 3.45pm on December 5.",
+      "referenceWords": 11,
+      "wordEdits": 5
+    },
+    {
+      "model": "samantha",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "transcript": " Could I pay $3.50 by card?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "transcript": " On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "referenceWords": 29,
+      "wordEdits": 0
+    },
+    {
+      "model": "samantha",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee? Please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 0,
+      "speed": 1.0,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 1,
+      "speed": 1.0,
+      "expected": "I would like it with oat milk.",
+      "transcript": " I would like it with oat milk.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 2,
+      "speed": 1.0,
+      "expected": "Thank you. Have a lovely day!",
+      "transcript": " Thank you, have a lovely day.",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 3,
+      "speed": 1.0,
+      "expected": "Hi, I recently moved to the area.",
+      "transcript": " Hi, I recently moved to the area.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 4,
+      "speed": 1.0,
+      "expected": "It is really nice to meet you.",
+      "transcript": " It is really nice to meet you.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 5,
+      "speed": 1.0,
+      "expected": "Would you like to grab lunch sometime?",
+      "transcript": " Would you like to grab lunch sometime?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 6,
+      "speed": 1.0,
+      "expected": "I think there is another way to approach this.",
+      "transcript": " I think there is another way to approach this.",
+      "referenceWords": 9,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 7,
+      "speed": 1.0,
+      "expected": "Could you explain the third example again?",
+      "transcript": " Could you explain the third example again?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 8,
+      "speed": 1.0,
+      "expected": "Thanks for sharing your thoughts.",
+      "transcript": " Thanks for sharing your thoughts.",
+      "referenceWords": 5,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 9,
+      "speed": 1.0,
+      "expected": "I am very excited about this opportunity.",
+      "transcript": " I am very excited about this opportunity.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 10,
+      "speed": 1.0,
+      "expected": "I love solving problems with a team.",
+      "transcript": " I love solving problems with a team.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 11,
+      "speed": 1.0,
+      "expected": "I am available for a conversation next week.",
+      "transcript": " I am available for a conversation next week.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 12,
+      "speed": 1.0,
+      "expected": "Where can I find the green tea?",
+      "transcript": " Where can I find the green tea?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 13,
+      "speed": 1.0,
+      "expected": "Is this seat taken?",
+      "transcript": " Is this seat taken?",
+      "referenceWords": 4,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 14,
+      "speed": 1.0,
+      "expected": "Could I get a receipt, please?",
+      "transcript": " Could I get a receipt, please?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 15,
+      "speed": 1.0,
+      "expected": "It is a beautiful morning for a walk.",
+      "transcript": " It is a beautiful morning for a walk.",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 16,
+      "speed": 1.0,
+      "expected": "Do you have a favorite place around here?",
+      "transcript": " Do you have a favorite place around here?",
+      "referenceWords": 8,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 17,
+      "speed": 1.0,
+      "expected": "I will see you around. Take care!",
+      "transcript": " I will see you around. Take care.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 18,
+      "speed": 1.0,
+      "expected": "Kevin works with Paul at the university.",
+      "transcript": " Kevin works with Paul at the University.",
+      "referenceWords": 7,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 19,
+      "speed": 1.0,
+      "expected": "The meeting is at 3:45 p.m. on December fifth.",
+      "transcript": " The meeting is at 3.45 pm on December 5th.",
+      "referenceWords": 11,
+      "wordEdits": 4
+    },
+    {
+      "model": "supertonic",
+      "index": 20,
+      "speed": 1.0,
+      "expected": "Could I pay three dollars and fifty cents by card?",
+      "transcript": " Could I pay $3.50 by card?",
+      "referenceWords": 6,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 21,
+      "speed": 1.0,
+      "expected": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "transcript": " On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes.",
+      "referenceWords": 29,
+      "wordEdits": 0
+    },
+    {
+      "model": "supertonic",
+      "index": 22,
+      "speed": 0.72,
+      "expected": "Could I get a small coffee, please?",
+      "transcript": " Could I get a small coffee, please?",
+      "referenceWords": 7,
+      "wordEdits": 0
+    }
+  ]
+}

@@ -55,6 +55,7 @@ export interface Settings {
   dailyGoal: number;
   showKorean: boolean;
   rate: number;
+  voice: "heart" | "serena";
 }
 export interface AppState {
   settings: Settings;
@@ -71,7 +72,11 @@ export interface DesktopApi {
   saveSession: (input: PracticeSession) => Promise<PracticeSession[]>;
   deleteSessions: () => Promise<void>;
   exportSessions: () => Promise<boolean>;
-  speak: (text: string, rate: number) => Promise<void>;
+  speak: (
+    text: string,
+    rate: number,
+    voice?: "heart" | "serena",
+  ) => Promise<void>;
   stopSpeaking: () => Promise<void>;
   assess: (input: AssessInput) => Promise<Assessment>;
   detectAccent: (input: { audio: number[] }) => Promise<AccentResult>;

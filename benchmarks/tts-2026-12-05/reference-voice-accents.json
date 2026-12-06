@@ -1,0 +1,26 @@
+[
+  {
+    "voice": "heart",
+    "durationSeconds": 14.125,
+    "text": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes. Tomorrow, I will meet my friends after work and we will decide where to have dinner.",
+    "audioSha256": "89b97a2dffe8ad01ddeb4229dd02d0cb6a9cd7ca5c9818f6fd895215846d2a04",
+    "topLabels": [
+      "canada",
+      "us",
+      "african"
+    ],
+    "meaning": "Auxiliary closed-set family ranking on a single synthetic recording, not proof of native voice quality, human preference or nationality."
+  },
+  {
+    "voice": "serena",
+    "durationSeconds": 14.375,
+    "text": "On my way to class this morning, I stopped at a small coffee shop near the station. The weather was warm, so I sat outside for a few minutes. Tomorrow, I will meet my friends after work and we will decide where to have dinner.",
+    "audioSha256": "58a6c91aea37cb61a77365a362f0c61ea5b10a54b78e651d6311c0d074bf321d",
+    "topLabels": [
+      "canada",
+      "ireland",
+      "us"
+    ],
+    "meaning": "Auxiliary closed-set family ranking on a single synthetic recording, not proof of native voice quality, human preference or nationality."
+  }
+]
