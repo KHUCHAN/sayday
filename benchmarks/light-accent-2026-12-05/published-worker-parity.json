@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "scope": "Real-audio Python ONNX encoder/VAD; independent published JS checks loudness, VAD timestamps, windows and full-reference kNN math. This does not compare to an unexported Torch WavLM.",
+  "workerUrl": "https://alfonsosantiago.me/accentID/accent-id-worker.js",
+  "workerSha256": "689a3fb5d003b4b8988faf62bcfe530e38c2c1bb93f1a18e1eb27e4eb8969bc9",
+  "cases": [
+    {
+      "id": "english173",
+      "waveformDelta": 0,
+      "probabilityDelta": 0,
+      "exactSegments": true,
+      "exactWindows": true,
+      "originalPublishedTopLabel": "english"
+    },
+    {
+      "id": "korean61",
+      "waveformDelta": 0,
+      "probabilityDelta": 1.2930457490845093e-7,
+      "exactSegments": true,
+      "exactWindows": true,
+      "originalPublishedTopLabel": "korean"
+    },
+    {
+      "id": "so-0024",
+      "waveformDelta": 0,
+      "probabilityDelta": 2.3637551693767023e-8,
+      "exactSegments": true,
+      "exactWindows": true,
+      "originalPublishedTopLabel": "spanish"
+    }
+  ]
+}

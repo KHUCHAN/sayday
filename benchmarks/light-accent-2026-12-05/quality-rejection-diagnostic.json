@@ -1,0 +1,14 @@
+{
+  "scope": "Confirms why the current gated CommonAccent count is 54/60 versus 55/60 without the shared production gate. This input remains unsuccessful in scored denominators.",
+  "records": [
+    {
+      "id": "english145",
+      "seconds": 10,
+      "appGate": "rejected",
+      "rawProbeBypassingAppGate": "england",
+      "expectedFamily": "British",
+      "matchesExpectedRaw": true,
+      "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요."
+    }
+  ]
+}

@@ -1,0 +1,1374 @@
+{
+  "scope": "Measured local development comparison, not population accuracy, expert accent strength or nationality inference.",
+  "uniqueSpeakers": 233,
+  "audioViews": 309,
+  "models": {
+    "wavlm6-knn": {
+      "selectedVariant": "fp32",
+      "encoderBytes": 207640313,
+      "totalRuntimeArtifactBytes": 223346580,
+      "loadMs": 186.33712499286048,
+      "warmupMs": 290.57220902177505,
+      "peakProcessRssBytes": 650149888,
+      "tenSecondMedianMs": 159.2204789922107,
+      "tenSecondP95Ms": 298.4291079948889,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 13,
+          "top3CorrectL1": 17,
+          "correctRegional": null,
+          "uncertain": 25,
+          "notFlaggedUncertain": 5,
+          "correctL1WhenNotFlagged": 4,
+          "predictions": {
+            "korean": 13,
+            "russian": 1,
+            "spanish": 4,
+            "amharic": 2,
+            "arabic": 4,
+            "macedonian": 1,
+            "french": 1,
+            "mandarin": 2,
+            "english": 2
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 31,
+          "top3CorrectL1": 66,
+          "correctRegional": null,
+          "uncertain": 113,
+          "notFlaggedUncertain": 12,
+          "correctL1WhenNotFlagged": 1,
+          "predictions": {
+            "korean": 26,
+            "spanish": 16,
+            "farsi": 7,
+            "arabic": 27,
+            "mandarin": 31,
+            "english": 2,
+            "japanese": 4,
+            "cantonese": 3,
+            "vietnamese": 5,
+            "russian": 1,
+            "hindi": 1,
+            "polish": 1,
+            "thai": 1
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 20,
+          "top3CorrectL1": 38,
+          "correctRegional": null,
+          "uncertain": 60,
+          "notFlaggedUncertain": 1,
+          "correctL1WhenNotFlagged": 0,
+          "predictions": {
+            "spanish": 10,
+            "mandarin": 20,
+            "cantonese": 2,
+            "korean": 9,
+            "japanese": 2,
+            "vietnamese": 4,
+            "arabic": 11,
+            "russian": 1,
+            "hindi": 1,
+            "polish": 1
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 11,
+          "top3CorrectL1": 28,
+          "correctRegional": null,
+          "uncertain": 53,
+          "notFlaggedUncertain": 11,
+          "correctL1WhenNotFlagged": 1,
+          "predictions": {
+            "korean": 17,
+            "farsi": 7,
+            "arabic": 16,
+            "mandarin": 11,
+            "english": 2,
+            "japanese": 2,
+            "vietnamese": 1,
+            "spanish": 6,
+            "cantonese": 1,
+            "thai": 1
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 9,
+          "top3CorrectL1": 16,
+          "correctRegional": null,
+          "uncertain": 25,
+          "notFlaggedUncertain": 5,
+          "correctL1WhenNotFlagged": 3,
+          "predictions": {
+            "korean": 9,
+            "russian": 1,
+            "mandarin": 2,
+            "spanish": 3,
+            "amharic": 3,
+            "italian": 2,
+            "english": 3,
+            "arabic": 3,
+            "french": 1,
+            "turkish": 1,
+            "dutch": 1,
+            "macedonian": 1
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 10,
+          "top3CorrectL1": 17,
+          "correctRegional": null,
+          "uncertain": 21,
+          "notFlaggedUncertain": 9,
+          "correctL1WhenNotFlagged": 4,
+          "predictions": {
+            "korean": 10,
+            "mandarin": 3,
+            "polish": 1,
+            "english": 5,
+            "japanese": 1,
+            "russian": 1,
+            "spanish": 4,
+            "macedonian": 1,
+            "turkish": 1,
+            "arabic": 3
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 30,
+          "top3CorrectL1": 30,
+          "correctRegional": 26,
+          "uncertain": 2,
+          "notFlaggedUncertain": 28,
+          "correctL1WhenNotFlagged": 28,
+          "predictions": {
+            "english": 30
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": 29,
+          "top3CorrectL1": 29,
+          "correctRegional": 24,
+          "uncertain": 4,
+          "notFlaggedUncertain": 25,
+          "correctL1WhenNotFlagged": 25,
+          "predictions": {
+            "english": 29,
+            "rejected": 1
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": 59,
+          "top3CorrectL1": 59,
+          "correctRegional": 50,
+          "uncertain": 6,
+          "notFlaggedUncertain": 53,
+          "correctL1WhenNotFlagged": 53,
+          "predictions": {
+            "english": 59,
+            "rejected": 1
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 60
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeRejection": "No speech detected by the model's published Silero front end"
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeRejection": "No speech detected by the model's published Silero front end"
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "english",
+          "rawProbeUncertain": true
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeRejection": "No speech detected by the model's published Silero front end"
+        }
+      ],
+      "receipt": "wavlm6-knn-benchmark.json"
+    },
+    "distil-regional": {
+      "selectedVariant": "q8",
+      "encoderBytes": 50689987,
+      "totalRuntimeArtifactBytes": 50692739,
+      "loadMs": 67.54566598101519,
+      "warmupMs": 199.9507499858737,
+      "peakProcessRssBytes": 838123520,
+      "tenSecondMedianMs": 191.0704994952539,
+      "tenSecondP95Ms": 203.52714114269475,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Upper Atlantic Southern American": 14,
+            "Northern American (Great Lakes / Upper Midwest)": 4,
+            "New England American and NYC": 4,
+            "Mid-Atlantic American": 6,
+            "Australian or New Zealander": 2
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Southern British (Welsh or Southern English)": 31,
+            "Mid-Atlantic American": 9,
+            "Australian or New Zealander": 45,
+            "Upper Atlantic Southern American": 27,
+            "New England American and NYC": 8,
+            "Northern American (Great Lakes / Upper Midwest)": 3,
+            "Northern British (Scottish or Irish)": 1,
+            "Middle British (Northern and Midlands English)": 1
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Mid-Atlantic American": 7,
+            "Upper Atlantic Southern American": 14,
+            "Southern British (Welsh or Southern English)": 11,
+            "Australian or New Zealander": 18,
+            "New England American and NYC": 6,
+            "Northern American (Great Lakes / Upper Midwest)": 3,
+            "Northern British (Scottish or Irish)": 1,
+            "Middle British (Northern and Midlands English)": 1
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Southern British (Welsh or Southern English)": 20,
+            "Australian or New Zealander": 27,
+            "Upper Atlantic Southern American": 13,
+            "Mid-Atlantic American": 2,
+            "New England American and NYC": 2
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Australian or New Zealander": 6,
+            "Upper Atlantic Southern American": 9,
+            "Northern American (Great Lakes / Upper Midwest)": 4,
+            "New England American and NYC": 4,
+            "Mid-Atlantic American": 5,
+            "Southern British (Welsh or Southern English)": 1,
+            "Northern British (Scottish or Irish)": 1
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Australian or New Zealander": 7,
+            "Upper Atlantic Southern American": 10,
+            "Northern American (Great Lakes / Upper Midwest)": 3,
+            "New England American and NYC": 3,
+            "Mid-Atlantic American": 6,
+            "Southern British (Welsh or Southern English)": 1
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 28,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Northern American (Great Lakes / Upper Midwest)": 7,
+            "New England American and NYC": 4,
+            "Upper Atlantic Southern American": 3,
+            "Mid-Atlantic American": 10,
+            "Western American": 4,
+            "Canadian": 1,
+            "Southern British (Welsh or Southern English)": 1
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 25,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Southern British (Welsh or Southern English)": 25,
+            "rejected": 1,
+            "Australian or New Zealander": 4
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 53,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Northern American (Great Lakes / Upper Midwest)": 7,
+            "Southern British (Welsh or Southern English)": 26,
+            "New England American and NYC": 4,
+            "Upper Atlantic Southern American": 3,
+            "Mid-Atlantic American": 10,
+            "Western American": 4,
+            "rejected": 1,
+            "Canadian": 1,
+            "Australian or New Zealander": 4
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 64
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Australian or New Zealander",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Australian or New Zealander",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "Northern American (Great Lakes / Upper Midwest)",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Southern British (Welsh or Southern English)",
+          "rawProbeUncertain": null
+        }
+      ],
+      "receipt": "distil-regional-benchmark.json"
+    },
+    "wav2vec-regional": {
+      "selectedVariant": "fp32",
+      "encoderBytes": 378514007,
+      "totalRuntimeArtifactBytes": 378516556,
+      "loadMs": 279.0283329959493,
+      "warmupMs": 278.925958002219,
+      "peakProcessRssBytes": 1175126016,
+      "tenSecondMedianMs": 263.0044999968959,
+      "tenSecondP95Ms": 283.24183750373777,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "indian": 3,
+            "canada": 4,
+            "latin": 18,
+            "australia": 4,
+            "us": 1
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "latin": 61,
+            "australia": 7,
+            "indian": 52,
+            "canada": 2,
+            "us": 1,
+            "england": 2
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "australia": 3,
+            "latin": 36,
+            "canada": 2,
+            "indian": 17,
+            "us": 1,
+            "england": 2
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "latin": 25,
+            "indian": 35,
+            "australia": 4
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "latin": 23,
+            "indian": 2,
+            "canada": 2,
+            "us": 2,
+            "australia": 1
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "latin": 21,
+            "indian": 4,
+            "canada": 2,
+            "us": 1,
+            "australia": 2
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 7,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "australia": 11,
+            "us": 7,
+            "canada": 10,
+            "latin": 2
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 23,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "england": 23,
+            "australia": 3,
+            "rejected": 1,
+            "canada": 1,
+            "latin": 2
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 30,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "australia": 14,
+            "england": 23,
+            "us": 7,
+            "canada": 11,
+            "latin": 4,
+            "rejected": 1
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 66
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "indian",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "latin",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "australia",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "latin",
+          "rawProbeUncertain": null
+        }
+      ],
+      "receipt": "wav2vec-regional-benchmark.json"
+    },
+    "commonaccent-ecapa": {
+      "selectedVariant": "existing production ONNX",
+      "encoderBytes": 83470219,
+      "totalRuntimeArtifactBytes": 83558698,
+      "loadMs": 70.52099998691119,
+      "warmupMs": 60.10541701107286,
+      "peakProcessRssBytes": 975781888,
+      "tenSecondMedianMs": 47.86381250596605,
+      "tenSecondP95Ms": 50.95492515392834,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "england": 4,
+            "us": 21,
+            "malaysia": 1,
+            "wales": 1,
+            "canada": 1,
+            "australia": 1,
+            "bermuda": 1
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "us": 85,
+            "canada": 3,
+            "australia": 6,
+            "bermuda": 3,
+            "philippines": 3,
+            "england": 17,
+            "hongkong": 3,
+            "malaysia": 1,
+            "african": 1,
+            "indian": 3
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "us": 41,
+            "canada": 2,
+            "australia": 2,
+            "bermuda": 2,
+            "philippines": 1,
+            "england": 8,
+            "hongkong": 2,
+            "malaysia": 1,
+            "african": 1,
+            "indian": 1
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "us": 44,
+            "australia": 4,
+            "england": 9,
+            "bermuda": 1,
+            "indian": 2,
+            "hongkong": 1,
+            "canada": 1,
+            "philippines": 2
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "philippines": 1,
+            "england": 3,
+            "us": 19,
+            "malaysia": 1,
+            "scotland": 1,
+            "canada": 3,
+            "wales": 1,
+            "african": 1
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "philippines": 1,
+            "england": 2,
+            "us": 21,
+            "scotland": 1,
+            "canada": 2,
+            "wales": 1,
+            "malaysia": 1,
+            "indian": 1
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 26,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "us": 26,
+            "canada": 4
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 28,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "england": 25,
+            "us": 1,
+            "rejected": 1,
+            "scotland": 3
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": 54,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "us": 27,
+            "england": 25,
+            "rejected": 1,
+            "canada": 4,
+            "scotland": 3
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 67
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "us",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "us",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "us",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "us",
+          "rawProbeUncertain": null
+        }
+      ],
+      "receipt": "commonaccent-ecapa-benchmark.json"
+    },
+    "existing-wav2vec2": {
+      "selectedVariant": "existing production ONNX",
+      "encoderBytes": 378519147,
+      "totalRuntimeArtifactBytes": 378519147,
+      "loadMs": 258.51945800241083,
+      "warmupMs": 283.6154589895159,
+      "peakProcessRssBytes": 1174880256,
+      "tenSecondMedianMs": 257.37162549921777,
+      "tenSecondP95Ms": 274.0089752987842,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 9,
+          "top3CorrectL1": 18,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Korean": 9,
+            "Arabic": 7,
+            "French": 3,
+            "Spanish": 8,
+            "Mandarin": 2,
+            "English": 1
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 23,
+          "top3CorrectL1": 36,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 40,
+            "Arabic": 21,
+            "Mandarin": 23,
+            "English": 2,
+            "Korean": 31,
+            "Russian": 4,
+            "Turkish": 2,
+            "Dutch": 2
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 13,
+          "top3CorrectL1": 20,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 21,
+            "Mandarin": 13,
+            "Korean": 12,
+            "Arabic": 10,
+            "Dutch": 2,
+            "Russian": 3
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 10,
+          "top3CorrectL1": 16,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 19,
+            "Arabic": 11,
+            "Mandarin": 10,
+            "English": 2,
+            "Russian": 1,
+            "Korean": 19,
+            "Turkish": 2
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 15,
+          "top3CorrectL1": 24,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 7,
+            "Korean": 15,
+            "Arabic": 3,
+            "French": 3,
+            "English": 2
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 17,
+          "top3CorrectL1": 22,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 7,
+            "Korean": 17,
+            "Arabic": 2,
+            "Turkish": 2,
+            "English": 2
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 29,
+          "top3CorrectL1": 30,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "English": 29,
+            "Arabic": 1
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": 27,
+          "top3CorrectL1": 28,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "English": 27,
+            "rejected": 1,
+            "Turkish": 1,
+            "Dutch": 1
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": 56,
+          "top3CorrectL1": 58,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "English": 56,
+            "Arabic": 1,
+            "rejected": 1,
+            "Turkish": 1,
+            "Dutch": 1
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 65
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "English",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Turkish",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "English",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "English",
+          "rawProbeUncertain": null
+        }
+      ],
+      "receipt": "existing-wav2vec2-benchmark.json"
+    },
+    "existing-distilhubert": {
+      "selectedVariant": "existing production ONNX",
+      "encoderBytes": 50688426,
+      "totalRuntimeArtifactBytes": 50688426,
+      "loadMs": 53.2792920130305,
+      "warmupMs": 231.6050420049578,
+      "peakProcessRssBytes": 840417280,
+      "tenSecondMedianMs": 197.98522899509408,
+      "tenSecondP95Ms": 208.09674373886082,
+      "subsets": {
+        "novelKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 4,
+          "top3CorrectL1": 10,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Hindi": 12,
+            "Vietnamese": 7,
+            "Arabic": 5,
+            "Spanish": 2,
+            "Korean": 4
+          }
+        },
+        "externalMandarin125": {
+          "total": 125,
+          "accepted": 125,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 6,
+          "top3CorrectL1": 20,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Vietnamese": 57,
+            "Korean": 11,
+            "Hindi": 24,
+            "Mandarin": 6,
+            "Arabic": 22,
+            "Spanish": 5
+          }
+        },
+        "externalMandarinAdult61": {
+          "total": 61,
+          "accepted": 61,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 4,
+          "top3CorrectL1": 9,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Korean": 8,
+            "Vietnamese": 17,
+            "Mandarin": 4,
+            "Arabic": 18,
+            "Spanish": 3,
+            "Hindi": 11
+          }
+        },
+        "externalMandarinChild64": {
+          "total": 64,
+          "accepted": 64,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 2,
+          "top3CorrectL1": 11,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Vietnamese": 40,
+            "Hindi": 13,
+            "Korean": 3,
+            "Arabic": 4,
+            "Mandarin": 2,
+            "Spanish": 2
+          }
+        },
+        "olderKorean30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 0,
+          "top3CorrectL1": 5,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Vietnamese": 4,
+            "Hindi": 15,
+            "Spanish": 6,
+            "Arabic": 4,
+            "Mandarin": 1
+          }
+        },
+        "olderKorean20s": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": 0,
+          "top3CorrectL1": 7,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Vietnamese": 4,
+            "Hindi": 16,
+            "Spanish": 7,
+            "Arabic": 2,
+            "Mandarin": 1
+          }
+        },
+        "us30": {
+          "total": 30,
+          "accepted": 30,
+          "inputRejected": 0,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 4,
+            "Arabic": 11,
+            "Hindi": 13,
+            "Vietnamese": 2
+          }
+        },
+        "uk30": {
+          "total": 30,
+          "accepted": 29,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Hindi": 17,
+            "Arabic": 4,
+            "rejected": 1,
+            "Spanish": 7,
+            "Vietnamese": 1
+          }
+        },
+        "usUk60": {
+          "total": 60,
+          "accepted": 59,
+          "inputRejected": 1,
+          "modelRejected": 0,
+          "correctL1": null,
+          "top3CorrectL1": null,
+          "correctRegional": null,
+          "uncertain": null,
+          "notFlaggedUncertain": null,
+          "correctL1WhenNotFlagged": null,
+          "predictions": {
+            "Spanish": 11,
+            "Hindi": 30,
+            "Arabic": 15,
+            "rejected": 1,
+            "Vietnamese": 3
+          }
+        }
+      },
+      "tenTwentyStability": {
+        "acceptedPairs": 75,
+        "sameTopLabel": 65
+      },
+      "controls": [
+        {
+          "id": "silence",
+          "appGate": "rejected",
+          "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Arabic",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "noise",
+          "appGate": "rejected",
+          "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Hindi",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "short",
+          "appGate": "rejected",
+          "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+          "rawProbeBypassingAppGate": "Spanish",
+          "rawProbeUncertain": null
+        },
+        {
+          "id": "clipped",
+          "appGate": "rejected",
+          "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+          "rawProbeBypassingAppGate": "Spanish",
+          "rawProbeUncertain": null
+        }
+      ],
+      "receipt": "existing-distilhubert-benchmark.json"
+    }
+  },
+  "allRuntimeInferenceOffline": true,
+  "allRuntimeInferenceCpuOnly": true,
+  "actualRuntimeRequests": 1872
+}

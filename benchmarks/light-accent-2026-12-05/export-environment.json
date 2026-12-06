@@ -1,0 +1,15 @@
+{
+  "python": "3.11.18",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "soundfile": "0.14.0",
+    "onnx": "1.19.0",
+    "onnxruntime": "1.32.0",
+    "torch": "2.12.1",
+    "transformers": "5.14.1"
+  },
+  "newPackagesInstalled": false,
+  "device": "CPU only"
+}

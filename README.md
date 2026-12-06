@@ -58,6 +58,14 @@ the remaining categories and Korean accents do not have established accuracy.
 See the [reselected models and frozen reference benchmark](docs/model-selection.md),
 including actual E16 research results and licensing exclusions.
 
+A later [lightweight CPU comparison](docs/lightweight-accent-check.md) tested three
+new candidates and three existing models on 309 saved inputs from 233 real speakers.
+With the production quality gate, CommonAccent kept 54/60 US/UK-family matches
+(one correct UK recording is rejected), at a 48 ms warm median for 10-second audio.
+A 50.69 MB regional DistilHuBERT reached 53/60 at 191 ms. Korean-L1 classification
+remained weak: the new 223.35 MB WavLM/kNN bundle reached 13/30 on speakers absent
+from its reference/scaler rows. These research results do not replace the app models.
+
 ## Build and test
 
 Developer requirements: Node 24 LTS, pnpm 11.25.0, **Python 3.12**, macOS 14+. The English voice frontend requires Python below 3.13. The distributed app includes its runtime and needs none of these developer tools.

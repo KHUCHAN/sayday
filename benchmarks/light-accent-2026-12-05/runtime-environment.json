@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "onnxruntime": "1.32.0",
+    "pronunciada": "1.1.7"
+  },
+  "newPackagesInstalled": false,
+  "device": "CPU only"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "rawHumanSourceFilesVerified": 109,
+  "evaluationViewsVerified": 309,
+  "sourceModelBundlesVerified": 3,
+  "fidelityComparisonsVerified": 270,
+  "completedCpuBenchmarkReceipts": 6,
+  "actualRuntimeRequestsIncludingWarmupsAndRawControls": 1872,
+  "allEvaluationAudioIgnoredByGit": true,
+  "allInferenceOfflineCpuNoTorch": true,
+  "executedCodeAndFrozenProtocolHashesMatch": true,
+  "productionDependenciesAndCodeUnchanged": true,
+  "cancelledLargeModelsStillDeleted": true,
+  "publishedJsMathCheckPassed": true
+}

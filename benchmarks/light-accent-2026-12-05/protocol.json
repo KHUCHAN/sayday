@@ -1,0 +1,106 @@
+{
+  "createdBeforeInference": true,
+  "limits": {
+    "sourceBundleBytesPerModel": 500000000,
+    "cpuThreads": 4,
+    "gpu": false,
+    "batchSize": 1
+  },
+  "candidates": [
+    "wavlm6-knn",
+    "distil-regional",
+    "wav2vec-regional"
+  ],
+  "baselines": [
+    "commonaccent-ecapa",
+    "existing-wav2vec2",
+    "existing-distilhubert"
+  ],
+  "primaryL1": "30 metadata-selected Korean speakers absent from WavLM refdb AND scaler source rows; plus all 125 external SpeechOcean Mandarin speakers.",
+  "novelKoreanOverlapWithEarlierCohort": [
+    "korean53",
+    "korean54",
+    "korean57",
+    "korean60",
+    "korean65",
+    "korean69",
+    "korean83",
+    "korean84",
+    "korean86",
+    "korean87",
+    "korean89",
+    "korean95"
+  ],
+  "development": "All earlier 215 real speakers at 10s and all 76 available SAA 20s views. Repeated views/subsets are not new speakers. Labels are L1/birth-residence proxies, not expert accent strength or citizenship.",
+  "referenceExclusion": "Remove ALL earlier 90 SAA IDs from every kNN L1/variety head and retrieval before ANY scored inference. Published scaler cannot be refitted from already L2-normalized reference vectors. Therefore the overlapping older SAA subset remains development-only. Novel Korean30 and SpeechOcean do not enter the original scaler or reference set.",
+  "knn": {
+    "k": 10,
+    "temperature": 0.1,
+    "smoothing": 0.01,
+    "minTop1": 0.35,
+    "oodCosineDistance": 0.6648072600364685
+  },
+  "regionalMapping": {
+    "distil-regional": {
+      "American": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "British": [
+        4,
+        7,
+        9
+      ]
+    },
+    "wav2vec-regional": {
+      "American": [
+        5
+      ],
+      "British": [
+        2
+      ]
+    },
+    "commonaccent-ecapa": {
+      "American": [
+        "us"
+      ],
+      "British": [
+        "england",
+        "scotland",
+        "wales"
+      ]
+    }
+  },
+  "unsupported": "Regional-only models have no Korean/Mandarin L1 head; report unsupported and forced-label counts, never count their regional labels as L1 identity accuracy.",
+  "quantization": {
+    "method": "Dynamic QUInt8 MatMul/Gemm only",
+    "fidelityInputs": "All 90 earlier SAA first10s, regardless of their quality gate",
+    "minimumTop1Agreement": 0.98,
+    "minimumTop3SetAgreement": 0.98,
+    "maximumSoftmaxDelta": 0.03,
+    "onFailure": "Keep original FP32 under the 500MB cap; do not relabel bad conversion as source accuracy."
+  },
+  "metrics": [
+    "top1/top3 by cohort, including gate rejections",
+    "uncertain and OOD counts",
+    "US/UK regional correctness",
+    "4-thread CPU median/p95",
+    "model bytes",
+    "peak process RSS",
+    "offline inference",
+    "source/ONNX fidelity",
+    "10/20s stability"
+  ],
+  "controls": [
+    "silence",
+    "noise",
+    "short",
+    "clipped"
+  ],
+  "selectionPolicy": "No training on test audio, no tuned thresholds, no dropping misclassified speakers. Freeze protocol/cohort before inference. Full benchmark runs even when a candidate is inaccurate."
+}

@@ -1,0 +1,300 @@
+{
+  "scope": "A targeted review, not an exhaustive ranking of all open models. Large models were not downloaded or restarted.",
+  "candidates": [
+    {
+      "repo": "JacobLinCool/accent-detective",
+      "revision": "020143ef577663fbe13f7689c4278be92b460b9b",
+      "sourceUrl": "https://huggingface.co/JacobLinCool/accent-detective",
+      "sourceDeclaredLicense": "mit",
+      "parameters": {
+        "parameters": {
+          "F32": 53918328
+        },
+        "total": 53918328
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 215790792
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "Taiwan/Mainland Mandarin speech, outside English pronunciation scope."
+    },
+    {
+      "repo": "MilesPurvis/english-accent-classifier",
+      "revision": "9e7824c8960837662fb44c4a441ffd5cbe72efd6",
+      "sourceUrl": "https://huggingface.co/MilesPurvis/english-accent-classifier",
+      "sourceDeclaredLicense": "mit",
+      "parameters": {
+        "parameters": {
+          "F32": 94570118
+        },
+        "total": 94570118
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 378306480
+        }
+      ],
+      "status": "selected-and-actually-tested",
+      "reason": "Selected for small CPU execution and verifiable labels."
+    },
+    {
+      "repo": "alfstg/accent-id-web",
+      "revision": "1442212228d0ca547862e510ed612dc54c2b8328",
+      "sourceUrl": "https://huggingface.co/alfstg/accent-id-web",
+      "sourceDeclaredLicense": "cc-by-nc-sa-4.0",
+      "parameters": {},
+      "weightFiles": [
+        {
+          "file": "refdb.bin",
+          "bytes": 13111296
+        },
+        {
+          "file": "silero_vad.onnx",
+          "bytes": 2204103
+        },
+        {
+          "file": "wavlm_l6_pooled.onnx",
+          "bytes": 207640313
+        }
+      ],
+      "status": "selected-and-actually-tested",
+      "reason": "Selected for small CPU execution and verifiable labels."
+    },
+    {
+      "repo": "bookbot/english-accent-classifier",
+      "revision": "bf6f65583cb61e66258767b57a36baf69bcade56",
+      "sourceUrl": "https://huggingface.co/bookbot/english-accent-classifier",
+      "sourceDeclaredLicense": "mit",
+      "parameters": {},
+      "weightFiles": [
+        {
+          "file": "model.ckpt",
+          "bytes": 66411
+        },
+        {
+          "file": "wav2vec2.ckpt",
+          "bytes": 1261923125
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "1.26GB backbone exceeds the cap despite a tiny classifier head."
+    },
+    {
+      "repo": "camillebrl/european_accent_in_english_classification",
+      "revision": "96fffa47c2d951826a3c0f62299d6104ae5427e2",
+      "sourceUrl": "https://huggingface.co/camillebrl/european_accent_in_english_classification",
+      "sourceDeclaredLicense": "mit",
+      "parameters": {
+        "parameters": {
+          "F32": 316636007
+        },
+        "total": 316636007
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 1266604756
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "1.27GB weights exceed the cap."
+    },
+    {
+      "repo": "dima806/english_accents_classification",
+      "revision": "3d17997b08f1dc2fe1a549ccae5ff4362c2075cf",
+      "sourceUrl": "https://huggingface.co/dima806/english_accents_classification",
+      "sourceDeclaredLicense": "apache-2.0",
+      "parameters": {
+        "parameters": {
+          "F32": 94569861
+        },
+        "total": 94569861
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 378305396
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378351635
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "Eligible size; predecessor reports 1.5% US recall. Test its newer six-label MilesPurvis derivative instead."
+    },
+    {
+      "repo": "dima806/multiple_accent_classification",
+      "revision": "1b4ba8ee14c6a3e55f31412214707490ccbd7a4e",
+      "sourceUrl": "https://huggingface.co/dima806/multiple_accent_classification",
+      "sourceDeclaredLicense": "apache-2.0",
+      "parameters": {
+        "parameters": {
+          "F32": 94570118
+        },
+        "total": 94570118
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 378306424
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378352659
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "No Korean class; six broad L1 groups are already partly covered by the baseline."
+    },
+    {
+      "repo": "dima806/speech-accent-classification",
+      "revision": "8a20d31b646d6be24ac434832f6072dd0e8e7949",
+      "sourceUrl": "https://huggingface.co/dima806/speech-accent-classification",
+      "sourceDeclaredLicense": "apache-2.0",
+      "parameters": {
+        "parameters": {
+          "F32": 94569090
+        },
+        "total": 94569090
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 378302312
+        },
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378348563
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "Binary Native/Foreign only; cannot identify Korean or regional family."
+    },
+    {
+      "repo": "hhsavich/accent_determinator",
+      "revision": "20681af9e3f1648d88fc79ee9ffae7ebed30d946",
+      "sourceUrl": "https://huggingface.co/hhsavich/accent_determinator",
+      "sourceDeclaredLicense": null,
+      "parameters": {},
+      "weightFiles": [
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378352659
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "Spanish speech varieties, outside English pronunciation scope."
+    },
+    {
+      "repo": "hts98/accent_classification_10",
+      "revision": "335ecc62ea1fa794be6517329022890316160fd4",
+      "sourceUrl": "https://huggingface.co/hts98/accent_classification_10",
+      "sourceDeclaredLicense": null,
+      "parameters": {},
+      "weightFiles": [
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378351465
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "Anonymous LABEL_0/1/2 mapping; cannot verify target classes."
+    },
+    {
+      "repo": "keras-io/english-speaker-accent-recognition-using-transfer-learning",
+      "revision": "fb3be049ee24669e80afec934b3b8c4733b7803f",
+      "sourceUrl": "https://huggingface.co/keras-io/english-speaker-accent-recognition-using-transfer-learning",
+      "sourceDeclaredLicense": null,
+      "parameters": {},
+      "weightFiles": [],
+      "status": "metadata-screened-only",
+      "reason": "UK/Ireland-only task; no American or Korean family."
+    },
+    {
+      "repo": "rms7988/cs224S_accent_classification",
+      "revision": "e2a3580b0b73bff017e07534426fae36dd7ffbe2",
+      "sourceUrl": "https://huggingface.co/rms7988/cs224S_accent_classification",
+      "sourceDeclaredLicense": null,
+      "parameters": {
+        "parameters": {
+          "F32": 8309000
+        },
+        "total": 8309000
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 33243336
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "African-language accent classes only; no target US/UK/Korean/Mandarin English labels."
+    },
+    {
+      "repo": "s15959/accent_classification",
+      "revision": "152aa6003ef79ac858f015f269ce4093c8738897",
+      "sourceUrl": "https://huggingface.co/s15959/accent_classification",
+      "sourceDeclaredLicense": null,
+      "parameters": {},
+      "weightFiles": [
+        {
+          "file": "pytorch_model.bin",
+          "bytes": 378350441
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "No verifiable label mapping or substantive model card."
+    },
+    {
+      "repo": "ummonk/distilhubert-finetuned-accents",
+      "revision": "d988f693b96b2796657752ec37e1d74b4dddbcf7",
+      "sourceUrl": "https://huggingface.co/ummonk/distilhubert-finetuned-accents",
+      "sourceDeclaredLicense": "apache-2.0",
+      "parameters": {
+        "parameters": {
+          "F32": 23691916
+        },
+        "total": 23691916
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 94773784
+        }
+      ],
+      "status": "selected-and-actually-tested",
+      "reason": "Selected for small CPU execution and verifiable labels."
+    },
+    {
+      "repo": "ylacombe/accent-classifier",
+      "revision": "7b85b2fc9d98aa8fba70b26e8b3338bcb9ba7d6a",
+      "sourceUrl": "https://huggingface.co/ylacombe/accent-classifier",
+      "sourceDeclaredLicense": "cc-by-nc-4.0",
+      "parameters": {
+        "parameters": {
+          "F32": 965989020
+        },
+        "total": 965989020
+      },
+      "weightFiles": [
+        {
+          "file": "model.safetensors",
+          "bytes": 3864094056
+        }
+      ],
+      "status": "metadata-screened-only",
+      "reason": "3.86GB weights exceed the 500MB cap."
+    },
+    {
+      "repo": "tiantiaf/voxlect-english-dialect-whisper-small",
+      "sourceUrl": "https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small",
+      "status": "card-reviewed-only-not-downloaded-or-tested",
+      "reason": "90.4M-parameter alternative with a broad East Asia label, not a Korean-specific label; not in the frozen three-candidate batch. No claim of measured accuracy."
+    }
+  ]
+}
