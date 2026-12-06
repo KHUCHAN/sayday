@@ -58,7 +58,7 @@ including actual E16 research results and licensing exclusions.
 
 ## Build and test
 
-Developer requirements: Node 24 LTS, pnpm 11.25.0, Python 3.13, macOS 14+. The distributed app needs none of these tools.
+Developer requirements: Node 24 LTS, pnpm 11.25.0, **Python 3.12**, macOS 14+. The English voice frontend requires Python below 3.13. The distributed app includes its runtime and needs none of these developer tools.
 
 ```sh
 pnpm install --frozen-lockfile

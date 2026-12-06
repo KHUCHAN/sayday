@@ -18,7 +18,7 @@
     "dist:mac": "pnpm build && node scripts/check-model-bundle.mjs && electron-builder --mac dmg zip --publish never",
     "start": "electron .",
     "setup:desktop": "node scripts/install-electron.mjs",
-    "setup:model": "python3 -m venv .venv-model && .venv-model/bin/python -m pip install -r model/requirements.txt && .venv-model/bin/python scripts/setup-model.py",
+    "setup:model": "python3.12 -m venv --clear .venv-model && .venv-model/bin/python -m pip install -r model/requirements.txt && .venv-model/bin/python scripts/setup-model.py",
     "build:model": ".venv-model/bin/python scripts/build-model.py",
     "test:packaged": "node scripts/smoke-packaged.mjs"
   },
