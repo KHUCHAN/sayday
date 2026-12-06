@@ -1,0 +1,27 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.8.0",
+    "torchaudio": "2.8.0",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "loralib": "0.1.2",
+    "huggingface-hub": "0.34.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "safetensors": "0.8.0"
+  },
+  "cpu": "Apple M5 Pro",
+  "physicalMemoryBytes": 25769803776,
+  "device": "cpu",
+  "threads": 4,
+  "reuseExistingTorch": true,
+  "newPackagesOnlyInIgnoredVendor": [
+    "transformers",
+    "tokenizers",
+    "loralib"
+  ],
+  "productionEnvironmentChanged": false
+}

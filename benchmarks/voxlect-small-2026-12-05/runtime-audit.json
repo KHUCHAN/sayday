@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "networkProbesBlocked": [
+    "dns",
+    "tcp"
+  ],
+  "actualFeatureTensorChecks": [
+    {
+      "id": "english173",
+      "input": {
+        "shape": [
+          1,
+          80,
+          1500
+        ],
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "sha256": "31ad108da6a487bf7d5b3b13ff674ad7724c504ac927088ffcf339a3882344d9"
+      },
+      "finiteLogits": true,
+      "embeddingNorm": 3.949268102645874,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "english460",
+      "input": {
+        "shape": [
+          1,
+          80,
+          1500
+        ],
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "sha256": "792bbbfad669c43782951f534ce16d4ac22768402ec970abbec41e975cbbe04e"
+      },
+      "finiteLogits": true,
+      "embeddingNorm": 4.482419013977051,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "korean61",
+      "input": {
+        "shape": [
+          1,
+          80,
+          1500
+        ],
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "sha256": "988b8e2031066ba57fd66ce472476715c71997cf1a7aced73efe6abc02f069eb"
+      },
+      "finiteLogits": true,
+      "embeddingNorm": 2.9539268016815186,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "so-0024",
+      "input": {
+        "shape": [
+          1,
+          80,
+          1500
+        ],
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "sha256": "e838ae8ef71b66f732f43f7ed79e9af7511b84db8b388e27d71a96952bd73771"
+      },
+      "finiteLogits": true,
+      "embeddingNorm": 4.288464546203613,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "english173-15s",
+      "input": {
+        "shape": [
+          1,
+          80,
+          1500
+        ],
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "sha256": "ea4bc1319986a0a50c57920dfc10283ea9f72eef29b5ba5276268d34f19465ec"
+      },
+      "publishedMaximumLengthWorks": true
+    }
+  ],
+  "audioDependentFeaturesAndLogits": true,
+  "strictCheckpointLoad": {
+    "parameters": 90434077,
+    "strictLoadMissingKeys": [],
+    "strictLoadUnexpectedKeys": [],
+    "sourceSha256": "56e24f530b1d3002d8378ddd6a3a067b286131dcec4dab4ee04e181eb31f8ecb",
+    "cpuPatchedSourceSha256": "ec036ac7cd859897a81644a07dd647b80318fd95704a2edf7f8df4333e193de1",
+    "changes": [
+      "Two .cuda() casts use input tensor device",
+      "Offline encoder-only construction; every published tensor strictly loaded",
+      "Published Transformers 4.46.3 and loralib 0.1.2 used"
+    ],
+    "extraBaseWeightsDownloaded": false,
+    "trainingSteps": 0,
+    "restoredTensorAliasesFromCheckpointMetadata": {
+      "embed_positions": "backbone_model.encoder.embed_positions.weight"
+    }
+  },
+  "all341ReceiptAndCodeHashesVerified": true,
+  "noTrainingStateChange": true,
+  "publishedCheckpointSha256": "d3d72b4c9aed0e077a6598fece0102a1ef635ec61191ee175c739ffaaba28731",
+  "largeCancelledModelsStillAbsent": true,
+  "additionalBaseWeightsDownloaded": false,
+  "environment": {
+    "torch": "2.8.0",
+    "transformers": "4.46.3",
+    "precision": "float32",
+    "device": "cpu"
+  }
+}

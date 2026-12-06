@@ -66,6 +66,13 @@ A 50.69 MB regional DistilHuBERT reached 53/60 at 191 ms. Korean-L1 classificati
 remained weak: the new 223.35 MB WavLM/kNN bundle reached 13/30 on speakers absent
 from its reference/scaler rows. These research results do not replace the app models.
 
+The previously untested [Voxlect Small was then run locally without any training](docs/voxlect-small-check.md):
+233 real speakers, 341 duration views, original 361.76 MB weights, four-thread CPU.
+For 10-second recordings its broad-family matches were 52/60 on US/UK recordings,
+21/30 on the Korean subset and 110/125 on Mandarin speakers, at a 159 ms median.
+Its `East Asia` label combines Korean and Mandarin; these are not Korean-identity
+accuracy figures. The app's models and installer remain unchanged.
+
 ## Build and test
 
 Developer requirements: Node 24 LTS, pnpm 11.25.0, **Python 3.12**, macOS 14+. The English voice frontend requires Python below 3.13. The distributed app includes its runtime and needs none of these developer tools.

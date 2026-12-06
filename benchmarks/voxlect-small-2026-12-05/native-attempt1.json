@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "model": "tiantiaf/voxlect-english-dialect-whisper-small",
+  "revision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "device": "cpu",
+  "threads": 4,
+  "precision": "original float32 published checkpoint",
+  "trainingSteps": 0,
+  "networkBlocked": true,
+  "qualityGate": "Checked in the production .venv-model during corpus preparation; each exact WAV hash is reverified here. Rejections remain in denominators.",
+  "timing": "Separate model load and warmup. Warm CPU inference includes WAV decoding, published feature extraction, encoder, pooling and classification; excludes hashing and shared quality gate. Report runtime/library and peak whole-process RSS.",
+  "labels": [
+    "East Asia",
+    "English",
+    "Germanic",
+    "Irish",
+    "North America",
+    "Northern Irish",
+    "Oceania",
+    "Other",
+    "Romance",
+    "Scottish",
+    "Semitic",
+    "Slavic",
+    "South African",
+    "Southeast Asia",
+    "South Asia",
+    "Welsh"
+  ],
+  "records": [],
+  "controls": [],
+  "provenance": {
+    "scriptSha256": "621c9416769859cccdea6d2ca3db965b0cf7e318feb38b278d2803a1ec171134",
+    "adapterSha256": "bbd4fd9b65b22dbeea5313834b483fda44aca00f501dbc1fdc4f25e9d361ce21",
+    "protocolSha256": "e5016ecee3263ba32a72501593f9b9f4836d3c78d0a518c9c3e382b5c1c636e8",
+    "audioSelectionSha256": "7e89ce0b7c8119bb1f1faf9df51c081eb416688f0a548ad2357b8f4eeb627379"
+  },
+  "peakProcessRssBytes": 1294221312,
+  "fatalError": "RuntimeError: Error(s) in loading state_dict for WhisperWrapper:\n\tMissing key(s) in state_dict: \"embed_positions\". "
+}

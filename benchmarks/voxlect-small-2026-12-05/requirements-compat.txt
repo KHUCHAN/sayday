@@ -1,0 +1,5 @@
+# Install only these small packages with --no-deps into the ignored vendor folder.
+# Reuse .venv-bench-accent's Torch 2.8.0 / Python 3.12.14 research environment.
+transformers==4.46.3
+tokenizers==0.20.3
+loralib==0.1.2

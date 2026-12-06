@@ -1,0 +1,73 @@
+{
+  "createdBeforeAnyVoxlectInference": true,
+  "model": "tiantiaf/voxlect-english-dialect-whisper-small",
+  "revision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "labelsInPublishedOrder": [
+    "East Asia",
+    "English",
+    "Germanic",
+    "Irish",
+    "North America",
+    "Northern Irish",
+    "Oceania",
+    "Other",
+    "Romance",
+    "Scottish",
+    "Semitic",
+    "Slavic",
+    "South African",
+    "Southeast Asia",
+    "South Asia",
+    "Welsh"
+  ],
+  "execution": {
+    "device": "cpu",
+    "threads": 4,
+    "batchSize": 1,
+    "precision": "float32 original weights",
+    "trainingSteps": 0,
+    "optimizer": null,
+    "networkDuringInference": "blocked",
+    "fullWhisperWeights": "not downloaded"
+  },
+  "cohort": "All 233 distinct real speakers' existing first10s recordings, plus all available first15s SAA views. Same source audio/hashes as the completed lightweight comparison.",
+  "mapping": {
+    "us": [
+      "North America"
+    ],
+    "uk": [
+      "English",
+      "Northern Irish",
+      "Scottish",
+      "Welsh"
+    ],
+    "ko": [
+      "East Asia"
+    ],
+    "mandarin-adult": [
+      "East Asia"
+    ],
+    "mandarin-child": [
+      "East Asia"
+    ]
+  },
+  "meaning": "North America is broader than US; East Asia cannot distinguish Korean, Mandarin or Japanese. Match counts describe broad label compatibility with background metadata, not nationality, expert accent strength, or Korean-vs-Chinese accuracy.",
+  "dataCaveats": "Existing development-visible reading corpora; no claim of sealed blind testing or absence from all pretraining/fine-tuning sources. SpeechOcean10s consists of same-speaker concatenated utterances.",
+  "inputGate": "Production shared 10-30s/quality gate is still applied; Voxlect has an additional 3-15s model limit. Rejections stay in denominators. Do not silently crop 20/30s recordings.",
+  "durationChecks": "Only SAA sources >=15s receive a 15s view; paired views are not new speakers. Compare raw top-label stability and broad-family stability.",
+  "controls": [
+    "silence",
+    "noise",
+    "short",
+    "clipped"
+  ],
+  "timing": "Separate model load and warmup. Warm CPU inference includes WAV decoding, published feature extraction, encoder, pooling and classification; excludes hashing and shared quality gate. Report runtime/library and peak whole-process RSS.",
+  "completionRule": "Run every fixed input regardless of classification correctness. Preserve errors and partial reports. Do not tune thresholds, weights, classes or prompts on these inputs.",
+  "optionalOnnx": {
+    "requiredBeforeUsingConvertedResults": "Compare original CPU forward against FP32 and Q8 on all 90 earlier first10s SAA recordings.",
+    "minTop1Agreement": 0.98,
+    "minTop3SetAgreement": 0.98,
+    "maxSoftmaxDelta": 0.03,
+    "onFailure": "Keep original/FP32 inference. Never substitute a bad conversion for the original model."
+  }
+}

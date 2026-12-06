@@ -1,0 +1,73 @@
+{
+  "model": "tiantiaf/voxlect-english-dialect-whisper-small",
+  "revision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "codeRevision": "271ae21e8d54947941874a172d32ed2ea2ebf479",
+  "sourceDeclaredLicense": "OpenRAIL; source/model card also states no commercial use",
+  "fullWhisperWeightsDownloaded": false,
+  "files": [
+    {
+      "url": "https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small/resolve/86fef94538084e67319b85c997e8a1f167df7a93/README.md",
+      "path": "benchmarks/cache/voxlect-small/README.md",
+      "bytes": 3463,
+      "sha256": "283997f71cf3ed0862254f9e960bf7c66a726bd9e2166d7e6cee9bb99da619ad"
+    },
+    {
+      "url": "https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small/resolve/86fef94538084e67319b85c997e8a1f167df7a93/config.json",
+      "path": "benchmarks/cache/voxlect-small/config.json",
+      "bytes": 242,
+      "sha256": "aa46bef49c208ebdb1131854a75acaf75e71a888032ee97c37418d374ccb7d39"
+    },
+    {
+      "url": "https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small/resolve/86fef94538084e67319b85c997e8a1f167df7a93/model.safetensors",
+      "path": "benchmarks/cache/voxlect-small/model.safetensors",
+      "bytes": 361762516,
+      "sha256": "d3d72b4c9aed0e077a6598fece0102a1ef635ec61191ee175c739ffaaba28731"
+    }
+  ],
+  "sourceCode": [
+    {
+      "url": "https://raw.githubusercontent.com/tiantiaf0627/voxlect/271ae21e8d54947941874a172d32ed2ea2ebf479/src/model/dialect/whisper_dialect.py",
+      "path": "benchmarks/cache/voxlect-small/upstream/src/model/dialect/whisper_dialect.py",
+      "bytes": 13071,
+      "sha256": "56e24f530b1d3002d8378ddd6a3a067b286131dcec4dab4ee04e181eb31f8ecb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tiantiaf0627/voxlect/271ae21e8d54947941874a172d32ed2ea2ebf479/src/model/revgrad.py",
+      "path": "benchmarks/cache/voxlect-small/upstream/src/model/revgrad.py",
+      "bytes": 497,
+      "sha256": "dd691472243b5b4e9b80f6c6e05c687a43b3c63aa714ceb4b5925c25e635832a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tiantiaf0627/voxlect/271ae21e8d54947941874a172d32ed2ea2ebf479/src/model/revgrad_func.py",
+      "path": "benchmarks/cache/voxlect-small/upstream/src/model/revgrad_func.py",
+      "bytes": 490,
+      "sha256": "2d54ea3710a7e02629cb0ec551147b6fb35d6eaba9876a02e7b05ad6687c05b9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tiantiaf0627/voxlect/271ae21e8d54947941874a172d32ed2ea2ebf479/requirements.txt",
+      "path": "benchmarks/cache/voxlect-small/upstream/requirements.txt",
+      "bytes": 957,
+      "sha256": "277ec99b2af9c7ca38e846b48f54a86bfe87f9977aab4a4b46ae1a26e886bbd9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tiantiaf0627/voxlect/271ae21e8d54947941874a172d32ed2ea2ebf479/LICENSE",
+      "path": "benchmarks/cache/voxlect-small/upstream/LICENSE",
+      "bytes": 8917,
+      "sha256": "579638268e9371aba457478b5082407185504ed29a1fdf6584f667c6211b8ba7"
+    }
+  ],
+  "baseConfigurations": [
+    {
+      "url": "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/config.json",
+      "path": "benchmarks/cache/voxlect-small/openai--whisper-small--config.json",
+      "bytes": 1967,
+      "sha256": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4"
+    },
+    {
+      "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/preprocessor_config.json",
+      "path": "benchmarks/cache/voxlect-small/openai--whisper-tiny--preprocessor_config.json",
+      "bytes": 184990,
+      "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666"
+    }
+  ]
+}

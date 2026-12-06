@@ -1,0 +1,356 @@
+{
+  "scope": "Development regression on real public reading speech. Broad-family matches only: North America is not US-specific and East Asia cannot identify Korean versus Mandarin.",
+  "model": "tiantiaf/voxlect-english-dialect-whisper-small",
+  "revision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "report": "native-attempt2.json",
+  "uniqueSpeakers": 233,
+  "views": 341,
+  "acceptedClassificationInputs": 339,
+  "sharedGateRejectedInputs": 2,
+  "checkpointBytes": 361762516,
+  "device": "cpu",
+  "threads": 4,
+  "trainingSteps": 0,
+  "allWeightsUnchanged": true,
+  "runtime": {
+    "torch": "2.8.0",
+    "transformers": "4.46.3",
+    "precision": "original float32 published checkpoint"
+  },
+  "loadMs": 1859.2340420000255,
+  "warmupMs": 186.44233301165514,
+  "peakWholeProcessRssBytes": 1292566528,
+  "timing": {
+    "10": {
+      "acceptedInputs": 232,
+      "medianMs": 159.35508350958116,
+      "p95Ms": 174.61285395693267
+    },
+    "15": {
+      "acceptedInputs": 107,
+      "medianMs": 160.63108399976045,
+      "p95Ms": 180.57229191472288
+    }
+  },
+  "groups": {
+    "us10s": {
+      "total": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 25,
+      "top3BroadFamilyMatch": 29,
+      "predictions": {
+        "North America": 25,
+        "Scottish": 1,
+        "Irish": 2,
+        "Romance": 2
+      }
+    },
+    "uk10s": {
+      "total": 30,
+      "accepted": 29,
+      "rejected": 1,
+      "top1BroadFamilyMatch": 27,
+      "top3BroadFamilyMatch": 29,
+      "predictions": {
+        "English": 13,
+        "Welsh": 11,
+        "Scottish": 3,
+        "rejected": 1,
+        "Romance": 1,
+        "South African": 1
+      }
+    },
+    "usUk10s": {
+      "total": 60,
+      "accepted": 59,
+      "rejected": 1,
+      "top1BroadFamilyMatch": 52,
+      "top3BroadFamilyMatch": 58,
+      "predictions": {
+        "North America": 25,
+        "English": 13,
+        "Welsh": 11,
+        "Scottish": 4,
+        "Irish": 2,
+        "rejected": 1,
+        "Romance": 3,
+        "South African": 1
+      }
+    },
+    "olderKorean30_10s": {
+      "total": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 22,
+      "top3BroadFamilyMatch": 27,
+      "predictions": {
+        "East Asia": 22,
+        "Romance": 3,
+        "North America": 1,
+        "Southeast Asia": 3,
+        "Other": 1
+      }
+    },
+    "koreanSubset30_10s": {
+      "total": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 21,
+      "top3BroadFamilyMatch": 27,
+      "predictions": {
+        "East Asia": 21,
+        "Romance": 4,
+        "Other": 3,
+        "Southeast Asia": 2
+      }
+    },
+    "allKorean48_10s": {
+      "total": 48,
+      "accepted": 48,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 33,
+      "top3BroadFamilyMatch": 42,
+      "predictions": {
+        "East Asia": 33,
+        "Romance": 5,
+        "North America": 1,
+        "Southeast Asia": 5,
+        "Other": 4
+      }
+    },
+    "mandarin125_10s": {
+      "total": 125,
+      "accepted": 125,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 110,
+      "top3BroadFamilyMatch": 124,
+      "predictions": {
+        "East Asia": 110,
+        "Southeast Asia": 11,
+        "Romance": 2,
+        "Welsh": 1,
+        "South Asia": 1
+      }
+    },
+    "mandarinAdult61_10s": {
+      "total": 61,
+      "accepted": 61,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 54,
+      "top3BroadFamilyMatch": 60,
+      "predictions": {
+        "East Asia": 54,
+        "Romance": 2,
+        "Welsh": 1,
+        "Southeast Asia": 3,
+        "South Asia": 1
+      }
+    },
+    "mandarinChild64_10s": {
+      "total": 64,
+      "accepted": 64,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 56,
+      "top3BroadFamilyMatch": 64,
+      "predictions": {
+        "East Asia": 56,
+        "Southeast Asia": 8
+      }
+    },
+    "us15s": {
+      "total": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 27,
+      "top3BroadFamilyMatch": 30,
+      "predictions": {
+        "North America": 27,
+        "Welsh": 1,
+        "Romance": 2
+      }
+    },
+    "uk15s": {
+      "total": 30,
+      "accepted": 29,
+      "rejected": 1,
+      "top1BroadFamilyMatch": 27,
+      "top3BroadFamilyMatch": 29,
+      "predictions": {
+        "English": 13,
+        "Romance": 1,
+        "rejected": 1,
+        "Welsh": 12,
+        "Scottish": 2,
+        "South African": 1
+      }
+    },
+    "usUk15s": {
+      "total": 60,
+      "accepted": 59,
+      "rejected": 1,
+      "top1BroadFamilyMatch": 54,
+      "top3BroadFamilyMatch": 59,
+      "predictions": {
+        "North America": 27,
+        "English": 13,
+        "Romance": 3,
+        "rejected": 1,
+        "Welsh": 13,
+        "Scottish": 2,
+        "South African": 1
+      }
+    },
+    "koreanSubset30_15s": {
+      "total": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 19,
+      "top3BroadFamilyMatch": 30,
+      "predictions": {
+        "East Asia": 19,
+        "Southeast Asia": 2,
+        "Romance": 7,
+        "Other": 2
+      }
+    },
+    "allKorean48_15s": {
+      "total": 48,
+      "accepted": 48,
+      "rejected": 0,
+      "top1BroadFamilyMatch": 31,
+      "top3BroadFamilyMatch": 46,
+      "predictions": {
+        "East Asia": 31,
+        "Southeast Asia": 4,
+        "Romance": 11,
+        "Other": 2
+      }
+    }
+  },
+  "tenFifteenStability": {
+    "acceptedPairs": 107,
+    "sameRawLabel": 89
+  },
+  "uniqueHumanLogitVectors": 339,
+  "controls": [
+    {
+      "id": "silence",
+      "scope": "raw diagnostic bypasses app quality gate",
+      "rawLabel": "Romance",
+      "scores": [
+        0.021187859852815703,
+        0.007330513724655959,
+        0.005316185629846822,
+        0.003471060969175597,
+        0.023859654946697423,
+        0.0023404382035520765,
+        0.0018004467453283885,
+        0.0002899158108396532,
+        0.8845949551663699,
+        0.0011642342396609108,
+        0.001472059851328908,
+        0.0002997897007042848,
+        1.6453342145506798e-05,
+        0.00571955746020222,
+        0.004637647817279407,
+        0.036499226539397134
+      ],
+      "embeddingNorm": 2.3110690116882324,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "noise",
+      "scope": "raw diagnostic bypasses app quality gate",
+      "rawLabel": "Romance",
+      "scores": [
+        0.10077291918493787,
+        0.03541159016897873,
+        0.019306153272566885,
+        0.006437812040981021,
+        0.011570244326095148,
+        0.0006324417515825118,
+        0.015859381264151422,
+        0.015620310651277527,
+        0.6222188210539633,
+        0.005370164456994629,
+        0.00729312380985385,
+        0.008546208262126492,
+        0.0011428975834465811,
+        0.11674247808064532,
+        0.013667635785597444,
+        0.01940781830680126
+      ],
+      "embeddingNorm": 1.9224814176559448,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "short",
+      "scope": "raw diagnostic bypasses app quality gate",
+      "rawLabel": "North America",
+      "scores": [
+        5.844383775700089e-06,
+        0.001150534511100227,
+        0.0017502863965088806,
+        0.00023091995321503794,
+        0.9775077433812119,
+        6.011389254922816e-11,
+        0.0017583756293531436,
+        0.000691400234739411,
+        0.015297875562405956,
+        0.00026567281785483784,
+        2.704332524427642e-05,
+        0.0013104780118143211,
+        3.057368881075867e-10,
+        2.7852667706952893e-06,
+        2.2736966244456397e-07,
+        8.127904922499161e-07
+      ],
+      "embeddingNorm": 4.04989767074585,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "clipped",
+      "scope": "raw diagnostic bypasses app quality gate",
+      "rawLabel": "Romance",
+      "scores": [
+        0.0035075630876728516,
+        0.030992651140818166,
+        0.0653136876664782,
+        0.0015791257232317393,
+        0.010943548535879574,
+        5.9543481780413885e-06,
+        0.011352589033472464,
+        0.0018020591343750033,
+        0.8444788280926935,
+        0.001347393306318144,
+        0.00026095736184953783,
+        0.00017872212925090946,
+        0.016850076695622898,
+        0.005744520904671092,
+        0.005579225757345893,
+        6.309708214188543e-05
+      ],
+      "embeddingNorm": 2.008699893951416,
+      "logitShape": [
+        1,
+        16
+      ]
+    },
+    {
+      "id": "real-human-20s",
+      "modelGate": "rejected",
+      "reason": "Voxlect needs finite 16kHz mono English speech lasting 3-15 seconds"
+    }
+  ],
+  "probabilitiesAreNotCalibratedConfidence": true
+}

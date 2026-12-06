@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "sourceAudioFilesVerified": 109,
+  "evaluationWavViewsVerified": 341,
+  "qualityGateRejectionsRetained": 2,
+  "actualHumanClassifications": 339,
+  "all341ResultsAndCodeHashesVerified": true,
+  "checkpointIntegrityVerified": true,
+  "trainingSteps": 0,
+  "noGradientsAndNoWeightChanges": true,
+  "cpuOnly": true,
+  "runtimeAuditPassed": true,
+  "allAudioIgnoredByGit": true,
+  "invalidInputAppGate": [
+    {
+      "id": "silence",
+      "appGate": "rejected",
+      "reason": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요."
+    },
+    {
+      "id": "noise",
+      "appGate": "rejected",
+      "reason": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요."
+    },
+    {
+      "id": "short",
+      "appGate": "rejected",
+      "reason": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요."
+    },
+    {
+      "id": "clipped",
+      "appGate": "rejected",
+      "reason": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요."
+    }
+  ],
+  "noLargeModelsRestored": true,
+  "noProductionAppOrDependencyChanges": true,
+  "failedAttempt1": "Preserved loader failure before any inference; shared tensor alias restored for attempt2."
+}
