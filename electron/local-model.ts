@@ -1,0 +1,229 @@
+import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
+import { createInterface } from "node:readline";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { z } from "zod";
+import { assessmentSchema } from "../src/lib/schema";
+import type { Assessment } from "../src/lib/types";
+import { validateWav } from "./assessment";
+
+const probability = z.number().finite().min(0).max(1);
+const localResult = z.object({
+  modelVersion: z.string(),
+  referenceText: z.string(),
+  scores: z.object({
+    total: probability,
+    accuracy: probability,
+    fluency: probability,
+  }),
+  completeness: probability.nullable(),
+  warnings: z.array(z.string()),
+  runtimeMs: z.number().finite().nonnegative(),
+  audio: z
+    .object({
+      retry_recommended: z.boolean().optional(),
+      issues: z.array(z.string()).optional(),
+    })
+    .passthrough()
+    .nullable()
+    .optional(),
+  words: z
+    .array(
+      z.object({
+        text: z.string(),
+        prob: probability,
+        start: z.number().finite().nonnegative(),
+        end: z.number().finite().nonnegative(),
+        omitted: z.boolean(),
+        phones: z.array(
+          z.object({
+            ipa: z.string(),
+            prob: probability,
+            heard: z.string().nullable().optional(),
+          }),
+        ),
+      }),
+    )
+    .min(1)
+    .max(500),
+});
+export function normalizeLocal(raw: unknown): Assessment {
+  const value = localResult.parse(raw);
+  return assessmentSchema.parse({
+    provider: "local",
+    transcript: "",
+    referenceText: value.referenceText,
+    pronunciation: value.scores.total * 100,
+    accuracy: value.scores.accuracy * 100,
+    fluency: value.scores.fluency * 100,
+    completeness: value.completeness === null ? null : value.completeness * 100,
+    modelVersion: value.modelVersion,
+    runtimeMs: value.runtimeMs,
+    warnings: value.warnings,
+    retryRecommended: Boolean(value.audio?.retry_recommended),
+    words: value.words.map((w) => ({
+      word: w.text,
+      accuracy: w.prob * 100,
+      error: w.omitted ? "Omission" : w.prob < 0.6 ? "NeedsPractice" : "None",
+      offset: w.start,
+      duration: Math.max(0, w.end - w.start),
+      phonemes: w.phones.map((p) => ({
+        phoneme: p.ipa,
+        accuracy: p.prob * 100,
+        heard: p.heard ?? null,
+      })),
+    })),
+  });
+}
+
+export class LocalModel {
+  private child: ChildProcessWithoutNullStreams | null = null;
+  private boot: Promise<void> | null = null;
+  private pending = new Map<
+    number,
+    {
+      resolve: (a: Assessment) => void;
+      reject: (e: Error) => void;
+      timer: ReturnType<typeof setTimeout>;
+    }
+  >();
+  private nextId = 0;
+  constructor(
+    private root: string,
+    private packaged: boolean,
+    private cacheDirectory?: string,
+  ) {}
+  private start(): Promise<void> {
+    if (this.boot) return this.boot;
+    const runtime = join(
+      this.root,
+      "model-runtime",
+      "sayday-model",
+      "sayday-model",
+    );
+    const python = join(this.root, ".venv-model", "bin", "python");
+    const executable = existsSync(runtime)
+      ? runtime
+      : !this.packaged && existsSync(python)
+        ? python
+        : null;
+    if (!executable)
+      return Promise.reject(
+        new Error(
+          "로컬 모델이 포함되지 않은 빌드예요. 최신 무료 맥 설치 파일을 사용해 주세요.",
+        ),
+      );
+    this.boot = new Promise((resolve, reject) => {
+      const args =
+        executable === python ? [join(this.root, "model", "worker.py")] : [];
+      const child = spawn(executable, args, {
+        stdio: ["pipe", "pipe", "pipe"],
+        env: {
+          ...process.env,
+          PYTHONUNBUFFERED: "1",
+          PRONUNCIADA_CACHE: this.packaged
+            ? this.cacheDirectory!
+            : join(this.root, "model-cache"),
+          PRONUNCIADA_NATIVENESS: "0",
+        },
+      });
+      this.child = child;
+      const timeout = setTimeout(() => {
+        reject(
+          new Error("로컬 모델 준비 시간이 초과됐어요. 앱을 다시 열어 주세요."),
+        );
+        this.stop();
+      }, 60_000);
+      let ready = false;
+      const fail = () => {
+        clearTimeout(timeout);
+        this.boot = null;
+        this.child = null;
+        if (!ready)
+          reject(
+            new Error(
+              "로컬 발음 모델을 시작하지 못했어요. 최신 맥 빌드를 다시 설치해 주세요.",
+            ),
+          );
+        for (const item of this.pending.values()) {
+          clearTimeout(item.timer);
+          item.reject(
+            new Error(
+              "평가가 중단됐어요. 녹음은 유지되어 있으니 다시 시도해 주세요.",
+            ),
+          );
+        }
+        this.pending.clear();
+      };
+      child.once("error", fail);
+      child.once("exit", fail);
+      child.stderr.on("data", () => {});
+      createInterface({ input: child.stdout }).on("line", (line) => {
+        let value;
+        try {
+          value = JSON.parse(line);
+        } catch {
+          return;
+        }
+        if (value.ready) {
+          ready = true;
+          clearTimeout(timeout);
+          resolve();
+          return;
+        }
+        const item = this.pending.get(value.id);
+        if (!item) return;
+        clearTimeout(item.timer);
+        this.pending.delete(value.id);
+        if (value.error) {
+          item.reject(new Error(String(value.error)));
+          return;
+        }
+        try {
+          item.resolve(normalizeLocal(value.result));
+        } catch {
+          item.reject(
+            new Error("로컬 모델 응답을 읽지 못했어요. 다시 녹음해 주세요."),
+          );
+        }
+      });
+    });
+    return this.boot;
+  }
+  async assess(audio: Uint8Array, text: string): Promise<Assessment> {
+    validateWav(audio);
+    await this.start();
+    const id = ++this.nextId;
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(
+          new Error(
+            "평가 시간이 초과됐어요. 짧게 녹음한 뒤 다시 시도해 주세요.",
+          ),
+        );
+        this.stop();
+      }, 45_000);
+      this.pending.set(id, { resolve, reject, timer });
+      this.child!.stdin.write(
+        JSON.stringify({
+          id,
+          text,
+          audio: Buffer.from(audio).toString("base64"),
+        }) + "\n",
+        (error) => {
+          if (error) {
+            clearTimeout(timer);
+            this.pending.delete(id);
+            reject(new Error("로컬 모델에 음성을 전달하지 못했어요."));
+          }
+        },
+      );
+    });
+  }
+  stop() {
+    this.child?.kill();
+    this.child = null;
+    this.boot = null;
+  }
+}

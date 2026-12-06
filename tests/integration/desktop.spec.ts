@@ -202,20 +202,15 @@ test("saved state survives a complete app restart; settings persist without cred
   await expect(
     page.getByText("설정을 저장했어요. 다음 연습부터 적용돼요."),
   ).toBeVisible();
-  await page.getByRole("checkbox", { name: /모델 피드백을 요청할 때/ }).check();
-  await page.getByRole("button", { name: "설정 저장하기" }).click();
-  await expect(page.getByRole("alert")).toContainText(
-    "올바른 엔드포인트와 Speech 키",
-  );
-  await page
-    .getByRole("checkbox", { name: /모델 피드백을 요청할 때/ })
-    .uncheck();
   const disk = JSON.parse(
     await readFile(join(directory, "practice.json"), "utf8"),
   );
   expect(disk.sessions).toHaveLength(2);
   expect(disk.settings.dailyGoal).toBe(5);
-  expect(disk.encryptedKey).toBe("");
+  await expect(
+    page.getByText("무료 · 오프라인", { exact: true }),
+  ).toBeVisible();
+  expect(disk.encryptedKey).toBeUndefined();
   expect(JSON.stringify(disk)).not.toContain("audio/wav");
   await page.screenshot({
     path: "output/playwright/06-settings.png",
@@ -239,13 +234,11 @@ test("custom sentence + invalid audio + no fabricated scores + export", async ()
       name: "I would love to share my project with you.",
     }),
   ).toBeVisible();
-  await page
-    .getByLabel("음성 파일 가져오기", { exact: true })
-    .setInputFiles({
-      name: "broken.wav",
-      mimeType: "audio/wav",
-      buffer: Buffer.from("not an audio file"),
-    });
+  await page.getByLabel("음성 파일 가져오기", { exact: true }).setInputFiles({
+    name: "broken.wav",
+    mimeType: "audio/wav",
+    buffer: Buffer.from("not an audio file"),
+  });
   await expect(page.getByRole("alert")).toContainText(
     "음성 파일을 읽지 못했어요",
   );
@@ -298,12 +291,10 @@ test("sound coaching, responsive layout and accessibility on every page", async 
       })),
     );
   }
-  await test
-    .info()
-    .attach("accessibility", {
-      body: JSON.stringify(violations, null, 2),
-      contentType: "application/json",
-    });
+  await test.info().attach("accessibility", {
+    body: JSON.stringify(violations, null, 2),
+    contentType: "application/json",
+  });
   await writeFile(
     "output/playwright/accessibility.json",
     JSON.stringify(violations, null, 2),

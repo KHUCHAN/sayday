@@ -24,7 +24,9 @@ export function practiceStats(sessions: PracticeSession[], now = new Date()) {
       ).length,
     };
   });
-  const scored = sessions.filter((s) => s.assessment);
+  const scored = sessions.filter(
+    (s) => s.assessment && !s.assessment.retryRecommended,
+  );
   return {
     todayCount: sessions.filter((s) => dayKey(new Date(s.createdAt)) === today)
       .length,

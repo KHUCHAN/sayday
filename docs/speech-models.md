@@ -1,33 +1,25 @@
-# Speech model decision
+# Free offline model
 
-Researched against official documentation on December 5, 2026. No comparative accuracy benchmark or user-accent calibration was performed.
+The user requires real pronunciation assessment without an account, API key or usage charge. Version 1.1.0 removes the Azure request path and credential UI from 1.0.0.
 
-| Option | What it provides | Fit for this app |
-| --- | --- | --- |
-| Azure Pronunciation Assessment | Reference-based accuracy, fluency, completeness, pronunciation score, word errors and phoneme details | Selected for explicit feedback on short American English reading practice |
-| OpenAI transcription models | Audio-to-text workflows and transcription metadata | Useful for a future conversation feature; not used to invent pronunciation scores from transcript similarity |
-| macOS Samantha (`say`) | Locally generated US English example speech | Selected for example playback without a cloud key; not a pronunciation assessor |
+Selected: **Pronunciada 1.1.7 / ZIPA small q4**, CPU, four threads. It compares acoustic phone evidence with the expected sentence, rather than using transcript similarity as pronunciation. Code, calibrated data, weights, Python and native libraries ship with the app. The fixed backbone URL and SHA-256 are in [model/manifest.json](../model/manifest.json).
 
-## Contract implemented
+PyInstaller builds a standalone worker with ONNX Runtime, NumPy, kaldi-native-fbank and libsndfile. It uses private stdin/stdout, no HTTP server, and blocks Python network-connect/DNS requests. The main process validates WAV and output, times out requests, and stops the worker on quit. First-use model cache files go into writable user data rather than modifying the application bundle.
 
-The short-audio REST endpoint accepts **16 kHz, mono, 16-bit PCM WAV**. Pronunciation assessment must stay at or below **30 seconds**. Sayday records at most 28 seconds and validates imported audio at both the renderer and main-process boundary.
+The upstream nativeness adjustment is disabled: clearer communication is the goal. The same configuration is used in our benchmark. Audio caching is bounded to one clip. No audio is used to train the model or stored in the journal.
 
-The request uses `en-US`, `format=detailed`, `HundredMark`, `Phoneme`, `Comprehensive`, and miscue detection. The reference sentence is sent verbatim. Hosts are restricted to a single Azure Cognitive Services resource origin. Redirects are rejected so the subscription key cannot be forwarded to a different host. Requests have a 25-second timeout. 401/403, 429, no-match, invalid scores, malformed JSON and transport failure all produce recoverable messages while retaining the current recording.
+## Meaning of feedback
 
-The provider adapter supports REST's direct score fields and nested assessment fields. Missing word/phoneme accuracy is displayed as unknown; missing aggregate scores reject the result. No missing result becomes a fabricated zero. Phonemes are labeled as model notation because REST output alphabets can vary; static Korean articulation guidance uses IPA.
+- Sentence scores: predictions of expert scores, scaled to 0–100.
+- Word/sound acceptability: estimated probabilities, shown as percentages, not the sentence score scale.
+- Omission: an estimate that a reference word was not said; this can be wrong.
+- Reference text is not presented as a recognized transcript. There is no free-speech ASR.
+- Poor audio quality hides the aggregate score and excludes it from the progress average.
 
-Prosody is not requested or displayed. The app does not use a transcript-distance heuristic as an acoustic score. Korean tips are authored lesson guidance, not a claim that the model diagnosed a particular physical tongue position.
+Flags use acceptability below 0.60. On our held-out pilot this yielded 43.5% precision and 62.2% recall when human word accuracy below 8/10 is defined as an error. These are invitations to compare playback, not definitive corrections. Korean articulation tips are authored guidance, not physical diagnoses.
 
-## Practical limitations
+## Sources
 
-An Azure Speech resource, its endpoint/key, internet access and explicit consent are required for assessment. No resource was provisioned or charged during development. Actual service availability, subscription configuration and acoustic calibration must be verified with the intended resource and users. Test fixtures verify application behavior and request/response contracts, not real model quality.
+[Pronunciada API and limits](https://github.com/moglearn/pronunciada), [ZIPA](https://github.com/lingjzhu/zipa), [upstream licensing audit](https://github.com/moglearn/pronunciada/blob/main/docs/LICENSING.md), [SpeechOcean762 official data](https://www.openslr.org/101/), [Hugging Face distribution](https://huggingface.co/datasets/mispeech/speechocean762).
 
-Automated assessment can vary with microphone quality, background noise, reference text, and dialect. It is a practice aid. Pronunciation scores are not a measure of a person's intelligence, worth, or employability.
-
-## Primary references
-
-- [Azure short-audio REST and pronunciation assessment parameters](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short)
-- [Using pronunciation assessment, model distinction and scores](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment)
-- [OpenAI file transcription documentation](https://developers.openai.com/api/docs/guides/speech-to-text)
-- [Electron safeStorage and platform semantics](https://www.electronjs.org/docs/latest/api/safe-storage)
-- [Electron macOS media permission requirements](https://www.electronjs.org/docs/latest/api/system-preferences)
+Code is Apache-2.0; ZIPA weights are CC BY 4.0 and the q4 file is an attributed modified copy. Noncommercial ZIPA variants are not used. Bundled dictionaries/calibration retain their separate licenses and notices. Upstream benchmark claims do not replace [our measurements](performance.md).

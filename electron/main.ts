@@ -3,7 +3,6 @@ import {
   BrowserWindow,
   ipcMain,
   session,
-  safeStorage,
   dialog,
   systemPreferences,
   shell,
@@ -14,12 +13,8 @@ import { join } from "node:path";
 import { writeFile } from "node:fs/promises";
 import { z } from "zod";
 import { Store } from "./store";
-import { assessAzure } from "./assessment";
-import {
-  sessionSchema,
-  settingsInputSchema,
-  validEndpoint,
-} from "../src/lib/schema";
+import { LocalModel } from "./local-model";
+import { sessionSchema, settingsInputSchema } from "../src/lib/schema";
 
 if (process.env.SAYDAY_DATA_DIR)
   app.setPath("userData", process.env.SAYDAY_DATA_DIR);
@@ -41,6 +36,11 @@ app.on("second-instance", () => {
   }
 });
 const store = new Store(app.getPath("userData"));
+const localModel = new LocalModel(
+  app.isPackaged ? process.resourcesPath : join(__dirname, ".."),
+  app.isPackaged,
+  join(app.getPath("userData"), "model-cache-v1.1.7"),
+);
 function trusted(url: string) {
   return devUrl
     ? url.startsWith(`${devUrl}/`)
@@ -117,41 +117,13 @@ if (hasInstanceLock)
       );
       handle("state:load", () => store.state);
       handle("settings:save", async (input) => {
-        const { apiKey, ...settings } = settingsInputSchema.parse(input);
-        const oldSettings = { ...store.state.settings };
-        const oldKey = store.encryptedKey;
-        if (apiKey !== undefined) {
-          if (apiKey) {
-            if (!(await safeStorage.isAsyncEncryptionAvailable()))
-              throw new Error(
-                "macOS 키체인을 사용할 수 없어요. 키를 저장하지 않았어요.",
-              );
-            store.encryptedKey = (
-              await safeStorage.encryptStringAsync(apiKey)
-            ).toString("base64");
-          } else store.encryptedKey = "";
-        }
-        store.state.settings = {
-          ...oldSettings,
-          ...settings,
-          hasKey: Boolean(store.encryptedKey),
-        };
-        if (
-          store.state.settings.cloudConsent &&
-          (!store.state.settings.hasKey ||
-            !validEndpoint(store.state.settings.endpoint))
-        ) {
-          store.state.settings = oldSettings;
-          store.encryptedKey = oldKey;
-          throw new Error(
-            "클라우드 피드백을 켜려면 Speech 키와 엔드포인트가 필요해요.",
-          );
-        }
+        const settings = settingsInputSchema.parse(input);
+        const previous = { ...store.state.settings };
+        store.state.settings = { ...previous, ...settings };
         try {
           await store.persist();
         } catch {
-          store.state.settings = oldSettings;
-          store.encryptedKey = oldKey;
+          store.state.settings = previous;
           throw new Error(
             "설정을 저장하지 못했어요. 디스크 공간을 확인해 주세요.",
           );
@@ -257,22 +229,9 @@ if (hasInstanceLock)
           })
           .strict()
           .parse(input);
-        if (
-          !store.state.settings.cloudConsent ||
-          !store.encryptedKey ||
-          !validEndpoint(store.state.settings.endpoint)
-        )
-          throw new Error(
-            "설정에서 음성 전송에 동의하고 Speech 키를 연결해 주세요.",
-          );
         assessing = true;
         try {
-          const key = await safeStorage.decryptStringAsync(
-            Buffer.from(store.encryptedKey, "base64"),
-          );
-          return await assessAzure(
-            store.state.settings.endpoint,
-            key.result,
+          return await localModel.assess(
             new Uint8Array(parsed.audio),
             parsed.text,
           );
@@ -316,4 +275,7 @@ if (hasInstanceLock)
       app.quit();
     });
 app.on("window-all-closed", () => app.quit());
-app.on("before-quit", () => speech?.kill());
+app.on("before-quit", () => {
+  speech?.kill();
+  localModel.stop();
+});

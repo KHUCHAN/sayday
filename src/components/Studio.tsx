@@ -231,7 +231,7 @@ export function Studio({
     }
   }
   async function assess() {
-    if (!clip || !settings.cloudConsent) return;
+    if (!clip) return;
     setAssessing(true);
     setError("");
     audio.current?.pause();
@@ -262,7 +262,7 @@ export function Studio({
         text: sentence.text,
         duration: clip.duration,
         createdAt: createdAt.current,
-        mode: assessment ? "azure" : "self",
+        mode: assessment ? assessment.provider : "self",
         assessment: assessment ?? undefined,
         reflection,
       });
@@ -524,11 +524,17 @@ export function Studio({
                   </h2>
                 </div>
                 <span className={`review-badge ${assessment ? "mint" : ""}`}>
-                  {assessment ? "Azure model feedback" : "Self-review"}
+                  {assessment ? "무료 로컬 발음 평가" : "Self-review"}
                 </span>
               </div>
               {assessment ? (
                 <>
+                  {assessment.retryRecommended && (
+                    <div className="notice" role="status">
+                      음성 품질이 불안정해 문장 점수를 숨겼어요. 짧고 조용한
+                      녹음으로 다시 시도해 주세요.
+                    </div>
+                  )}
                   <div className="assessment-scores">
                     {[
                       { label: "발음 종합", n: assessment.pronunciation },
@@ -538,7 +544,9 @@ export function Studio({
                     ].map((metric) => (
                       <div key={metric.label}>
                         <strong>
-                          {Math.round(metric.n)}
+                          {assessment.retryRecommended || metric.n === null
+                            ? "—"
+                            : Math.round(metric.n)}
                           <small>/100</small>
                         </strong>
                         <span>{metric.label}</span>
@@ -546,8 +554,20 @@ export function Studio({
                     ))}
                   </div>
                   <p className="small muted">
-                    자동 점수는 연습을 위한 참고예요. 녹음 환경과 억양에 영향을
-                    받을 수 있어요.
+                    문장 점수는 모델 예측이고, 단어·소리 수용도(%)와 다른
+                    지표예요. 색 표시는 확정 오류가 아니라 다시 들어볼 단어를
+                    뜻해요.
+                  </p>
+                  {assessment.runtimeMs !== undefined && (
+                    <p className="small muted">
+                      맥 안에서 분석 완료 ·{" "}
+                      {(assessment.runtimeMs / 1000).toFixed(2)}초 · 인터넷 사용
+                      안 함
+                    </p>
+                  )}
+                  <p className="small muted">
+                    아래 단어·소리의 백분율은 모델 추정 수용도예요. 색 표시를
+                    누르고 내 녹음과 비교해 보세요.
                   </p>
                   {previous && (
                     <p className="previous-score">
@@ -556,11 +576,11 @@ export function Studio({
                       {Math.round(assessment.pronunciation)}
                     </p>
                   )}
-                  <div className="word-scores" aria-label="단어별 발음 평가">
+                  <div className="word-scores" aria-label="단어별 발음 수용도">
                     {assessment.words.map((word, i) => (
                       <button
                         key={`${word.word}-${i}`}
-                        className={`${(word.accuracy !== null && word.accuracy < 70) || word.error !== "None" ? "needs-work" : "clear"} ${i === selectedWord ? "selected" : ""}`}
+                        className={`${(word.accuracy !== null && word.accuracy < 60) || word.error !== "None" ? "needs-work" : "clear"} ${i === selectedWord ? "selected" : ""}`}
                         aria-pressed={i === selectedWord}
                         onClick={() => {
                           setSelectedWord(i);
@@ -577,7 +597,7 @@ export function Studio({
                               ? "추가된 단어"
                               : word.accuracy === null
                                 ? "점수 없음"
-                                : `${Math.round(word.accuracy)}점`}
+                                : `${Math.round(word.accuracy)}%`}
                         </small>
                       </button>
                     ))}
@@ -585,7 +605,7 @@ export function Studio({
                   {detail && (
                     <div className="phoneme-detail">
                       <strong>{detail.word}</strong>
-                      <span>모델 음소 표기 · 소리별 정확도</span>
+                      <span>모델 음소 표기 · 소리별 수용도 (%)</span>
                       <div>
                         {detail.phonemes.length ? (
                           detail.phonemes.map((phone, i) => (
@@ -593,7 +613,7 @@ export function Studio({
                               <b>{phone.phoneme}</b>
                               {phone.accuracy === null
                                 ? "—"
-                                : `${Math.round(phone.accuracy)}점`}
+                                : `${Math.round(phone.accuracy)}%`}
                             </span>
                           ))
                         ) : (
@@ -609,29 +629,22 @@ export function Studio({
                     예문과 번갈아 들어보세요. <strong>{sound.cue}</strong>{" "}
                     오늘은 이 한 가지만 의식해도 충분해요.
                   </p>
-                  {settings.cloudConsent && settings.hasKey ? (
-                    <div className="cloud-action">
-                      <button
-                        className="button secondary"
-                        disabled={locked}
-                        onClick={() => void assess()}
-                      >
-                        <Sparkles size={17} />
-                        {assessing ? "모델이 듣고 있어요…" : "모델 피드백 받기"}
-                      </button>
-                      <span>
-                        <Cloud size={13} />이 녹음과 문장을 Azure로 전송해요.
-                      </span>
-                    </div>
-                  ) : (
-                    <div className="cloud-hint">
+                  <div className="cloud-action">
+                    <button
+                      className="button secondary"
+                      disabled={locked}
+                      onClick={() => void assess()}
+                    >
                       <Sparkles size={17} />
-                      <span>단어·음소별 피드백도 받아보고 싶다면</span>
-                      <button className="text-button" onClick={openSettings}>
-                        음성 모델 연결 <ArrowRight size={14} />
-                      </button>
-                    </div>
-                  )}
+                      {assessing
+                        ? "맥에서 발음을 분석하고 있어요…"
+                        : "무료 발음 평가하기"}
+                    </button>
+                    <span>
+                      <LockKeyhole size={13} />내 맥에서 분석해요. 키·요금·음성
+                      전송이 없어요.
+                    </span>
+                  </div>
                 </>
               )}
               <div className="reflection">
@@ -688,10 +701,8 @@ export function Studio({
             </section>
           )}
           <div className="privacy-line">
-            <LockKeyhole size={14} />
-            {settings.cloudConsent
-              ? "녹음은 전송 버튼을 누를 때만 Azure로 보내요."
-              : "내 목소리는 내 맥에. 클라우드 전송 없이 연습 중이에요."}
+            <LockKeyhole size={14} />내 목소리는 내 맥에. 발음 평가도 무료로,
+            오프라인으로.
           </div>
         </section>
         <aside className="coaching-panel">

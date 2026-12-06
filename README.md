@@ -1,93 +1,64 @@
-# Sayday ☀︎
+# Sayday ☀︎ — free, offline pronunciation practice for Mac
 
-**A little clearer, every day.** A friendly American English pronunciation studio for Mac, with Korean coaching.
+**No account. No API key. No per-minute charges. Your voice stays on your Mac.**
 
-![Sayday desktop](output/playwright/01-today.png)
+Sayday helps Korean-speaking learners practice everyday American English: listen → record/import → real word and phoneme feedback → replay → try again. The engine, weights and Python runtime are bundled in the app. Users do not install developer tools or download a model separately.
 
-Sayday turns everyday moments—ordering coffee, introducing yourself, speaking in class, and interviewing—into short practice sessions. Listen, record, compare, and try again. Your accent and voice are yours; the goal is clearer communication.
+![Real local pronunciation feedback](output/playwright/10-real-local-feedback.png)
 
-## Get the Mac app
+## Install and practice
 
-Download the Apple Silicon build from [Releases](https://github.com/KHUCHAN/sayday/releases). Open the DMG and drag **Sayday** to Applications, or unzip the app. This initial community build has no Apple Developer ID signature or notarization. macOS may require **System Settings → Privacy & Security → Open Anyway** after your first attempt to open it. Only open a build you trust.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.1.0 is the free offline version**, replacing 1.0.0's optional cloud approach. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
-For immediate local use, the built app is also in `release/mac-arm64/Sayday.app` after packaging. Intel Mac builds can be produced from source on an Intel Mac; only Apple Silicon has been validated here.
+Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
 
-## Practice
+Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
 
-1. Choose **Today** or a topic in **Practice**.
-2. Listen to the example at a comfortable speed. Examples use macOS's Samantha voice.
-3. Record a short sentence. Click stop, or press Space while recording. Recordings stop automatically at 28 seconds.
-4. Play your recording and compare it with the example. Korean tips explain tongue and lip position.
-5. Optionally request model feedback, add a note, and save the practice.
+## Measured performance
 
-If microphone permission is denied, use **음성 파일 가져오기** (Import audio). WAV, MP3, M4A and browser-supported audio formats work, from 0.5 to 30 seconds and up to 20 MB. The app decodes and normalizes the recording locally to 16 kHz mono PCM WAV. Silent audio produces a recoverable error.
+Real inference on **250 held-out learner recordings / 125 speakers / 1,558 human-scored words**, without mocked responses, fitting or threshold tuning:
 
-**No account or API key is needed for listening, recording, self-review, notes, and progress.** Numeric pronunciation scores require an Azure Speech resource you connect yourself. No demo scores or pre-populated streaks are shown.
+| Measurement | Development Mac result |
+| --- | ---: |
+| Sentence total vs expert score, Pearson r | **0.800**, speaker-bootstrap 95% CI 0.742–0.850 |
+| Sentence MAE on a 100-point scale | **6.98 points** |
+| Inference median / p95 | **58 / 86 ms**, mean audio 3.78 seconds |
+| Standalone cold boot / first request | **527 / 80 ms** |
+| Worker peak memory | **246 MB** |
+| Word-error precision / recall | **43.5% / 62.2%**, declared thresholds |
 
-## Optional pronunciation model
+**Sentence scores are useful practice signals; individual word flags have substantial false positives.** Colored words mean “listen again,” not definitive errors. Sentence scores predict expert scores; word/sound percentages estimate acceptability and are a different measure. An r of 0.80 is not “80% accuracy.”
 
-Sayday uses **Azure Pronunciation Assessment** for scripted American English. It returns pronunciation, accuracy, fluency, completeness, and word/phoneme feedback. Generic speech transcription is useful for recognizing words, but does not supply this same assessment contract. See [model research](docs/speech-models.md) for the choice and its limits.
+The corpus is Mandarin-accented English, including children. Korean-accent quality has **not** been established. This is an in-domain pilot, not a full independent validation. First evaluation in the GUI ranged from about 1.04 to 10.12 seconds across observed launches; first-use preparation is substantially slower than warm model inference. See [methodology, limitations and raw results](docs/performance.md).
 
-In **Settings**:
+## Build and test
 
-1. Enter the resource endpoint from **Azure Portal → Speech resource → Keys and Endpoint**, for example `https://your-resource.cognitiveservices.azure.com`.
-2. Enter its Speech API key. The desktop app encrypts it using Electron's OS-backed macOS Keychain storage.
-3. Read and enable the audio-transfer consent, then save settings.
-4. After a recording, press **모델 피드백 받기**. This sends only that recording and its reference sentence to the configured Microsoft endpoint. Azure charges may apply.
-
-No Azure credentials are included. **Live Azure assessment has not been verified without a user-provided resource.** Provider handling is covered with contract tests; these fixtures are test-only. The app does not claim pronunciation calibration, learning outcomes, spontaneous conversation scoring, grammar scoring, or prosody scoring.
-
-## Run from source
-
-Requirements: macOS, Node.js 24 LTS or newer supported version, and pnpm 11.25.0. Use a standalone Node installation for development; app-bundled hardened Node binaries can reject native build dependencies.
+Developer requirements: Node 24 LTS, pnpm 11.25.0, Python 3.13, macOS 14+. The distributed app needs none of these tools.
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm setup:desktop
+pnpm setup:model          # build-time download, pinned and checksum verified
+pnpm build:model          # standalone engine with weights and Python
 pnpm dev
+pnpm test
+pnpm test:integration     # real Electron app, including real model inference
+pnpm dist:mac             # refuses packaging without the offline runtime
+pnpm test:packaged        # actual packaged .app and model
 ```
 
-`setup:desktop` installs the official checksum-verified Electron distribution. On macOS it can use the system ZIP tool if hardened Node blocks Electron's native ZIP extractor.
+`pnpm dev:web` is a UI preview with separate browser-local records. Local model inference is a desktop feature. Use a standalone Node installation for development.
 
-```sh
-pnpm build             # TypeScript + frontend + main/preload bundles
-pnpm start             # Run the production build
-pnpm test              # Provider, audio, validation, storage and calendar tests
-pnpm test:integration  # Operate the real Electron app through Playwright
-pnpm package:mac       # release/mac-arm64/Sayday.app on Apple Silicon
-pnpm dist:mac          # DMG + ZIP
-```
+## Privacy and engineering
 
-`pnpm dev:web` is an optional browser preview. It uses separate browser-local records and cannot access desktop credentials or cloud assessment. The desktop app is the supported delivery.
+The renderer is sandboxed, with context isolation and no Node access. Validated IPC sends bounded 16 kHz mono PCM WAV to a persistent local worker over private stdin/stdout. There is no model HTTP server; a worker audit hook blocks Python network-connect and DNS calls. Timeouts and busy-state guards protect concurrent operations.
 
-## Screens and workflow
+Audio exists only in the current studio, never in the journal. Microphone tracks, playback URLs and workers are cleaned up. Up to 1,000 recent sentence/score/note records are stored in `~/Library/Application Support/Sayday/practice.json` with serialized atomic writes and corruption recovery. The model cache is local. Existing journals survive the version-2 migration; obsolete cloud credentials are removed.
 
-| Screen | What you can do |
-| --- | --- |
-| Today | Start the next topic, see genuine daily/weekly activity |
-| Practice | Search/filter six situations, practice 18 sentences, add your own sentence |
-| Studio | Listen at two speeds, record/import, replay, request feedback, save a note |
-| Sound lab | Explore /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress with Korean explanations |
-| My progress | Review saved sessions, real activity days, self-review vs model results |
-| Settings | Set goals and speed, control cloud consent, export/delete records, remove the key |
+## Evidence, design and licenses
 
-The [imagegen design board](design/main-and-studio.png) guided the main page and studio. The selected icon is [app-icon.png](public/assets/app-icon.png). Final prompts and generation mode are in [design/prompts.md](design/prompts.md). Icons in the interface are Lucide; the speech illustration is implemented as responsive CSS.
+[Testing](docs/testing.md) · [Performance](docs/performance.md) · [Model](docs/speech-models.md) · [Architecture](docs/architecture.md)
 
-## Privacy and storage
+[Imagegen board](design/main-and-studio.png) · [Icon](public/assets/app-icon.png) · [Final prompts](design/prompts.md)
 
-- No analytics, account, ads, or background audio upload.
-- Audio exists only in the current practice session; leaving that studio or closing the app releases it. Playback URLs are revoked and microphone tracks are stopped.
-- Up to 1,000 recent sentence/score/note records are stored in `~/Library/Application Support/Sayday/practice.json`. Session records are local plaintext; the API key is separately encrypted in the same file using OS-backed storage.
-- Export includes sessions, notes and scores, but no key or settings. Delete has a confirmation and affects practice records only. Key removal is a separate action.
-- The Microsoft service's own policies apply when you explicitly request cloud assessment. Read its [Speech data privacy guidance](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text-data-privacy-security).
-- File writes are serialized and atomic; unreadable data is retained as a recovery copy rather than overwritten.
-
-## Engineering and validation
-
-React + TypeScript + Vite, with a sandboxed Electron renderer and a narrow, validated IPC bridge. Credentials and network calls remain in the main process. The renderer cannot invoke arbitrary shell commands or choose arbitrary network hosts. The native `say` invocation uses fixed arguments without a shell. New windows, remote navigation and unrelated permissions are denied.
-
-See [testing evidence](docs/testing.md), [architecture](docs/architecture.md), and the [release checklist](docs/releasing.md). Automated accessibility checks cover WCAG A/AA rules detectable by axe, supplemented by screenshot and responsive layout checks; they are not a claim of full accessibility conformance.
-
-## License
-
-MIT. Fonts use their distributed SIL Open Font License; third-party dependency licenses remain with their owners. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Local engine: [Pronunciada 1.1.7](https://github.com/moglearn/pronunciada), with [ZIPA](https://github.com/lingjzhu/zipa) q4 weights. Sayday code is MIT; the engine, weights, data and fonts retain their own licenses. See [notices](THIRD_PARTY_NOTICES.md) and [model/licenses](model/licenses). Upstream performance claims are not assumed to be our measurements.

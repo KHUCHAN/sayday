@@ -1,39 +1,21 @@
-# Architecture and workflow
+# Offline architecture
 
 ```mermaid
 flowchart LR
-    A[Today or Practice] --> B[Listen to local example]
-    B --> C[Record or import audio]
-    C --> D[Decode and normalize locally]
-    D --> E[Replay and self-review]
-    E --> F[Save note and practice record]
-    E --> G{Explicit cloud request?}
-    G -->|Consent and credentials| H[Validated IPC to main process]
-    H --> I[Decrypt key with OS-backed storage]
-    I --> J[Azure pronunciation assessment]
-    J --> K[Validate scores and word/phoneme details]
-    K --> F
-    F --> L[Atomic local journal]
+    A[Listen to macOS example] --> B[Record or import]
+    B --> C[Local 16 kHz PCM WAV]
+    C --> D[Validated Electron IPC]
+    D --> E[Bundled worker: stdin and stdout]
+    E --> F[ZIPA acoustic model and Pronunciada]
+    F --> G[Word and phoneme feedback]
+    G --> H[Replay and retry]
+    G --> I[Save scores and note locally]
 ```
 
-## Boundaries
+The sandboxed renderer handles lessons, capture, decoding and playback. Main checks sender/frame and bounds, invokes macOS speech without a shell, and owns the worker and journal. There is no remote frontend, paid API, credential store or audio upload.
 
-The renderer handles lesson presentation, local audio capture, client validation, decoding, waveform previews and playback. It has no Node access. A sandboxed preload exposes only named IPC methods; it never exposes the raw IPC event object. The main process checks the sender and frame URL, validates arguments with Zod, manages serialized local persistence, invokes macOS speech without a shell, and owns credentials and cloud HTTP.
+The standalone runtime ships outside ASAR. First use copies its model cache into writable user data; requests reuse one initialized scorer and at most one cached clip. Python network calls are blocked. Initialization and inference have timeout limits; worker exit rejects outstanding requests and permits retry. Overlapping assessments are rejected and the worker stops on app quit.
 
-Audio files are decoded through Web Audio, converted locally with OfflineAudioContext and encoded to canonical PCM WAV. RMS checks catch silent input. A recording is never saved alongside a journal entry. Captured tracks, object URLs, speech processes and timers are cleaned up as practice ends.
+Storage version 2 retains up to 1,000 journal entries, never audio. Version 1 journals migrate without loss, while old endpoint/key/consent fields are removed. Historical provider labels remain readable. Atomic writes, a single-instance lock and recovery copies protect records.
 
-Settings, notes and scores use a versioned JSON format with bounded inputs and at most 1,000 sessions. Updates write a temporary file and rename it atomically. Corrupt files are moved to a recovery copy before any new file can overwrite the location. A single-instance lock prevents multiple processes competing for the same store.
-
-## UI state
-
-- Idle → requesting microphone → recording → decoding → review.
-- Review → requesting assessment → success or recoverable failure.
-- Review → saving → saved → next sentence.
-- A permission failure offers OS settings and file import.
-- Busy capture/assessment/save states prevent duplicate operations and cross-page navigation.
-- Moving between sentence indices with an unsaved recording asks the learner to save or clear it.
-- Leaving the practice studio releases unsaved audio. The UI states that only explicit saves are journaled.
-
-## Deployment
-
-The packaged app has no local HTTP server and no remote frontend content. Production assets load from the packaged ASAR. Development binds Vite to loopback only. The browser preview is deliberately separate from desktop data and credentials.
+Busy capture/assessment/save states lock conflicting actions. Permission and silence errors offer file import. Unsaved sentence navigation asks the learner to save or clear audio. Low-confidence colors mean “compare this again,” not “you definitely pronounced it incorrectly.”

@@ -1,72 +1,52 @@
-# Validation evidence
+# Validation evidence — free offline v1.1.0
 
-Validated on December 5, 2026, on an Apple Silicon Mac (darwin/arm64), using Node 24.22.3, pnpm 11.25.0, Electron 45.6.1 and Playwright 1.65.2.
+## Unit checks — 13 passed
 
-## Unit and provider checks — 21 passed
+Canonical PCM encoding and bounds, model-response normalization, missing/invalid probability rejection, quality-warning retention, local provider/session consistency, rejection of former cloud credential inputs, absent-runtime recovery, atomic Unicode journal persistence, corruption backups, version-1 migration without retaining credentials, local calendar activity/streaks, and honest score averages.
 
-`pnpm test` verifies:
+## Actual Electron UI integration — 7 passed
 
-- Canonical WAV encoding, signed PCM boundaries, duration and format validation.
-- Correct reference text, headers, endpoint path, short-audio body and redirect rejection.
-- REST and nested assessment response parsing, unknown word accuracy, missing aggregate score rejection, and no-match handling.
-- 401/403 authentication failure, 429 rate limiting, 500 service failure, network errors and malformed JSON.
-- Host restrictions and settings/session input constraints.
-- Serialized atomic disk writes, Unicode round-trip, recovery copies for corrupted data.
-- Local calendar day counts, week totals, streak behavior and the absence of manufactured score averages.
+The tests launch and operate the real app, not component mocks:
 
-## Real app interaction — 7 passed
+1. Home → native example speech → MediaRecorder start/stop → audio import recovery when synthetic capture is silent → playback → saved note.
+2. Forced microphone permission denial → usable file import → playback and journal.
+3. Complete process restart → restored records → goal/settings persistence with no credential requirement.
+4. Empty search → custom sentence → malformed-file error → actual audio import → self-review → export through real IPC/file write.
+5. Sound lab, responsive widths 390/768/1280, and axe WCAG A/AA checks on each primary page.
+6. Cancel deletion safely, then confirm deletion and inspect durable empty storage.
+7. **Real local model inference:** import speech, press free assessment, inspect seven word results and phonemes, save a local model result, then change coffee to tea in the expected text and verify its low acceptability. HTTP is blocked in the app and network connections are blocked in the model worker. No scoring responses or models are mocked.
 
-`pnpm test:integration` starts the actual Electron app and clicks/fills its rendered interface. It is not a static mockup or a component-only test.
+The export dialog's file selection and one permission-denial scenario are replaced at the OS boundary. These do not replace the inference engine. Physical microphone acoustics remain unverified: this environment's synthetic device produced silence and the app recovered through actual speech-file import. See [capture-mode.txt](../output/playwright/capture-mode.txt).
 
-| Scenario | Verified |
-| --- | --- |
-| Home to studio | Topic navigation and native Samantha example playback |
-| Capture to review | Start/stop the real MediaRecorder pipeline, reject silent input, import an actual macOS-generated English recording, play it and save a note |
-| Permission recovery | A forced `NotAllowedError` produces the microphone help state; real audio import remains available and successfully saves a session |
-| Persistence | Close the complete app process, launch it again, and recover prior notes and sentences |
-| Settings | Goal persistence, explicit consent and missing-credential validation |
-| Personal practice | Empty search, custom sentence, malformed file error, recoverable import, no invented scores |
-| Data ownership | Native-export IPC, exported data without key/settings, cancel deletion, confirmed durable deletion |
-| Sound lab | Switch to /θ/ coaching and inspect Korean articulation guidance |
-| Model workflow | Consent, real renderer/preload/main IPC, 429 recovery, valid aggregate/word/phoneme rendering, score persistence, no upload before the explicit request |
+The real-inference flow and word mismatch are recorded in [real-model-integration.json](../output/playwright/real-model-integration.json), [correct reference screenshot](../output/playwright/10-real-local-feedback.png), and [wrong-word screenshot](../output/playwright/11-real-mismatched-word.png). The correct target coffee scored about 97% acceptability; the unspoken target tea about 26%.
 
-The model workflow replaces **only external HTTP and OS cryptography** with test fixtures. It never writes fake credentials into the real Keychain or calls a billable service. The export dialog selection is replaced at the OS boundary; the renderer, IPC, file write and exported schema are real.
+## Packaged app — passed
 
-The Chromium synthetic microphone produced silent input in this environment. The app detected it and the test recovered by importing real English speech generated by macOS. **A physical microphone and a real Azure resource were not validated.** This is explicitly recorded in [capture-mode.txt](../output/playwright/capture-mode.txt), rather than reporting a simulated input as a successful physical microphone test.
+`pnpm test:packaged` starts the actual `release/mac-arm64/Sayday.app`, without Vite or system Python. It verifies sandbox/context isolation, native example speech, actual speech import and playback, **bundled model inference, word/phoneme rendering**, save, complete process restart and restored journal.
 
-## Accessibility and layout
+Evidence: [packaged-smoke.json](../output/playwright/packaged-smoke.json), `09-packaged-app.png`. The standalone runtime also passes [direct stdio model verification](../benchmarks/local-1.1.7/standalone-worker.json).
 
-Axe WCAG 2 A/AA and WCAG 2.1 AA rule checks returned **zero violations** on Today, Practice, Sound lab, My progress, Settings, and the populated model feedback studio. Electron's single-frame compatibility mode is used; no rules are disabled. This does not replace a full screen-reader and human accessibility audit.
+## Human-rated evaluation — 250 actual recordings
 
-Sound lab was rendered at 390, 768 and 1280 CSS pixels with no horizontal document overflow. Screenshots were visually inspected. Keyboard focus, skip navigation, semantic labels, live feedback, reduced motion and explicit destructive-action confirmation are implemented.
+Separate from functional UI tests, [performance.md](performance.md) documents an actual held-out pilot on 125 speakers and 1,558 words, with source/model hashes, every prediction, metrics, fixed thresholds and limitations. These numbers are not copied from an upstream model card.
 
-Evidence lives in [output/playwright](../output/playwright):
+## Accessibility and practical limits
 
-- `01-today.png`, `02-studio.png`, `03-recorded-and-saved.png`
-- `04-permission-recovery.png`, `05-progress.png`, `06-settings.png`, `07-sound-lab.png`
-- `08-layout-390.png`, `08-layout-768.png`, `08-layout-1280.png`
-- `accessibility.json`, `capture-mode.txt`
+Axe checks for WCAG 2 A/AA and 2.1 AA return zero detectable violations on the primary pages and populated local feedback studio. Electron single-frame compatibility mode is used; no rules are disabled. Responsive screenshots show no horizontal document overflow at the tested widths. This is not full screen-reader conformance certification.
 
-## Packaged application smoke — passed
-
-`node scripts/smoke-packaged.mjs` launches **release/mac-arm64/Sayday.app**, loading bundled ASAR assets without Vite. It verifies:
-
-- Successful packaged startup and the narrow preload bridge.
-- Sandboxed renderer, context isolation on and Node integration off.
-- Native example speech, real speech file import and actual audio playback.
-- Saving a session and recovering it after a complete packaged process restart.
-
-The result is [packaged-smoke.json](../output/playwright/packaged-smoke.json) and `09-packaged-app.png`. The packaged Info.plist includes its microphone usage description. Apple Developer ID signing/notarization and Keychain continuity across signed upgrades are not established by this smoke test.
+Apple Developer ID signing/notarization, physical microphone quality, Korean-accent calibration and broad external-population accuracy remain unestablished. First-run timing varies; see the performance report.
 
 ## Reproduce
 
 ```sh
 pnpm install --frozen-lockfile
 pnpm setup:desktop
+pnpm setup:model
+pnpm build:model
 pnpm test
 pnpm test:integration
 pnpm dist:mac
-node scripts/smoke-packaged.mjs
+pnpm test:packaged
 ```
 
-CI runs unit/build checks on Linux and desktop integration plus packaging on macOS. Its remote run status should be inspected independently of these local results.
+CI performs unit/build checks on Linux; macOS builds the real model runtime, runs actual UI inference, packages the app and runs the packaged smoke. Check remote run status independently of these local results.

@@ -65,6 +65,18 @@ try {
   await expect
     .poll(() => page.getByLabel("내 녹음 재생").evaluate((a) => a.currentTime))
     .toBeGreaterThan(0);
+  await page
+    .getByRole("button", { name: "무료 발음 평가하기", exact: true })
+    .click();
+  await expect(
+    page.getByText("무료 로컬 발음 평가", { exact: true }),
+  ).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator(".word-scores button")).toHaveCount(7);
+  await page
+    .locator(".word-scores button")
+    .filter({ hasText: "coffee" })
+    .click();
+  await expect(page.locator(".phoneme-detail")).toContainText("소리별 수용도");
   await page.getByLabel("오늘의 작은 발견").fill("Packaged app smoke test.");
   await page.getByRole("button", { name: "연습 저장하기" }).click();
   await expect(
@@ -99,6 +111,8 @@ try {
           "native example TTS",
           "real speech import",
           "audio playback",
+          "real bundled offline inference",
+          "word and phoneme feedback",
           "session persistence",
           "full process restart",
         ],

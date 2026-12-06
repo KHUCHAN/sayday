@@ -592,7 +592,7 @@ export function Progress({
           {[
             { id: "all", name: "전체" },
             { id: "self", name: "직접 비교" },
-            { id: "azure", name: "모델 피드백" },
+            { id: "local", name: "무료 발음 평가" },
           ].map((f) => (
             <button
               key={f.id}
@@ -628,9 +628,9 @@ export function Progress({
                 onClick={() => setExpanded(expanded === s.id ? null : s.id)}
               >
                 <span
-                  className={`journal-icon ${s.mode === "azure" ? "mint" : "yellow"}`}
+                  className={`journal-icon ${s.mode !== "self" ? "mint" : "yellow"}`}
                 >
-                  {s.mode === "azure" ? (
+                  {s.mode !== "self" ? (
                     <Sparkles size={21} />
                   ) : (
                     <Mic size={21} />
@@ -646,14 +646,14 @@ export function Progress({
                       minute: "2-digit",
                     }).format(new Date(s.createdAt))}{" "}
                     · {s.duration.toFixed(1)}초 ·{" "}
-                    {s.mode === "azure"
-                      ? "Azure 모델 피드백"
-                      : "직접 듣고 비교"}
+                    {s.mode !== "self" ? "로컬 모델 피드백" : "직접 듣고 비교"}
                   </small>
                 </span>
                 <span className="journal-score">
                   {s.assessment
-                    ? `${Math.round(s.assessment.pronunciation)}/100`
+                    ? s.assessment.retryRecommended
+                      ? "재녹음 권장"
+                      : `${Math.round(s.assessment.pronunciation)}/100`
                     : "Self-review"}
                 </span>
                 <ChevronRight size={18} />

@@ -14,7 +14,6 @@ import {
 import type { Settings } from "../lib/types";
 import { api, isDesktop } from "../lib/api";
 import { cleanError } from "../lib/audio";
-import { validEndpoint } from "../lib/schema";
 export function SettingsPage({
   settings,
   onSave,
@@ -27,9 +26,6 @@ export function SettingsPage({
   const [goal, setGoal] = useState(settings.dailyGoal);
   const [korean, setKorean] = useState(settings.showKorean);
   const [rate, setRate] = useState(settings.rate);
-  const [endpoint, setEndpoint] = useState(settings.endpoint);
-  const [key, setKey] = useState("");
-  const [consent, setConsent] = useState(settings.cloudConsent);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
@@ -38,45 +34,15 @@ export function SettingsPage({
     e.preventDefault();
     setError("");
     setMessage("");
-    if (consent && (!validEndpoint(endpoint) || !(settings.hasKey || key))) {
-      setError(
-        "모델 피드백을 켜려면 올바른 엔드포인트와 Speech 키가 필요해요.",
-      );
-      return;
-    }
     setBusy(true);
     try {
       const result = await api.saveSettings({
         dailyGoal: goal,
         showKorean: korean,
         rate,
-        endpoint: endpoint.trim(),
-        cloudConsent: consent,
-        ...(key.trim() ? { apiKey: key.trim() } : {}),
       });
-      setKey("");
       onSave(result);
       setMessage("설정을 저장했어요. 다음 연습부터 적용돼요.");
-    } catch (e) {
-      setError(cleanError(e));
-    } finally {
-      setBusy(false);
-    }
-  }
-  async function disconnect() {
-    setBusy(true);
-    setError("");
-    try {
-      const result = await api.saveSettings({
-        apiKey: "",
-        cloudConsent: false,
-        endpoint: "",
-      });
-      setEndpoint("");
-      setKey("");
-      setConsent(false);
-      onSave(result);
-      setMessage("Speech 키를 지우고 클라우드 전송을 껐어요.");
     } catch (e) {
       setError(cleanError(e));
     } finally {
@@ -187,9 +153,9 @@ export function SettingsPage({
           <div className="settings-section-title">
             <span className="settings-number mint">02</span>
             <div>
-              <h2>A little more feedback.</h2>
+              <h2>Real feedback. Entirely on your Mac.</h2>
               <p>
-                Azure Speech를 연결하면 단어·음소별 발음 평가를 받을 수 있어요.
+                발음 평가까지 무료예요. 계정이나 API 키를 만들 필요가 없어요.
               </p>
             </div>
           </div>
@@ -198,97 +164,24 @@ export function SettingsPage({
               <AudioLogo />
             </span>
             <div>
-              <strong>Azure Pronunciation Assessment</strong>
-              <span>American English · 발음 정확도, 유창성, 완성도</span>
+              <strong>Pronunciada · ZIPA</strong>
+              <span>내장 로컬 모델 · CPU · 단어·음소별 피드백</span>
             </div>
-            <span
-              className={`provider-status ${settings.hasKey ? "connected" : ""}`}
-            >
-              {settings.hasKey ? "키 저장됨" : "연결 전"}
-            </span>
+            <span className="provider-status connected">무료 · 오프라인</span>
           </div>
           <div className="cloud-explainer">
             <LockKeyhole size={19} />
             <p>
-              연결 없이도 예문 듣기·녹음·직접 비교가 가능해요. 연결 후에도{" "}
-              <strong>‘모델 피드백 받기’를 누를 때만</strong> 해당 음성과 문장을
-              Microsoft Azure로 전송해요. Azure 사용 요금이 발생할 수 있어요.
+              설치 파일에 실행 엔진과 모델을 함께 넣었어요.{" "}
+              <strong>녹음과 연습 문장은 맥 밖으로 전송되지 않아요.</strong>{" "}
+              인터넷을 끊어도 예문 듣기·녹음·발음 평가를 사용할 수 있어요.
             </p>
           </div>
-          <div className="credential-fields">
-            <div className="field">
-              <label htmlFor="speech-endpoint">Azure Speech 엔드포인트</label>
-              <input
-                id="speech-endpoint"
-                value={endpoint}
-                onChange={(e) => setEndpoint(e.target.value)}
-                maxLength={160}
-                placeholder="https://your-resource.cognitiveservices.azure.com"
-                disabled={!isDesktop}
-                type="url"
-                autoComplete="off"
-                spellCheck={false}
-              />
-              <span>
-                Azure 포털 → Speech 리소스 → Keys and Endpoint의 리소스 주소
-              </span>
-            </div>
-            <div className="field">
-              <label htmlFor="speech-key">
-                Speech API 키{" "}
-                {settings.hasKey && (
-                  <span className="key-saved">
-                    <Check size={12} />
-                    저장된 키 유지
-                  </span>
-                )}
-              </label>
-              <input
-                id="speech-key"
-                value={key}
-                onChange={(e) => setKey(e.target.value)}
-                maxLength={256}
-                placeholder={
-                  settings.hasKey
-                    ? "변경할 때만 새 키를 입력해 주세요"
-                    : "키는 macOS 키체인으로 암호화해요"
-                }
-                type="password"
-                disabled={!isDesktop}
-                autoComplete="off"
-                spellCheck={false}
-              />
-              <span>
-                키는 화면에 다시 표시하거나, 기록 내보내기에 포함하지 않아요.
-              </span>
-            </div>
-          </div>
-          <label className="consent-checkbox">
-            <input
-              type="checkbox"
-              checked={consent}
-              disabled={!isDesktop}
-              onChange={(e) => setConsent(e.target.checked)}
-            />
-            <span>
-              모델 피드백을 요청할 때 음성과 연습 문장을 Azure에 전송하는 데
-              동의해요.
-            </span>
-          </label>
-          {settings.hasKey && (
-            <button
-              type="button"
-              className="text-button danger-text"
-              disabled={busy}
-              onClick={() => void disconnect()}
-            >
-              <KeyRound size={15} />키 삭제하고 연결 해제
-            </button>
-          )}
           <p className="model-note">
-            모델 평가는 연습용 참고 지표예요. 자유 대화, 문법 평가, 억양 점수는
-            이 버전에 포함하지 않아요. Microsoft의 음성 서비스 데이터 처리
-            정책이 적용돼요.
+            문장 점수는 전문가 평가를 학습한 모델의 예측이에요. 단어·음소
+            수용도는 모델이 추정한 발음 적합 확률이며 문장 점수와 같은 지표가
+            아니에요. 억양·녹음 환경에 따라 오탐이 있을 수 있어요. 강한 억양이나
+            소음에서는 참고로만 사용해 주세요.
           </p>
         </section>
         {error && (
@@ -372,7 +265,7 @@ export function SettingsPage({
       </section>
       <div className="about-line">
         <span className="small-brand">sayday.</span>
-        <span>Version 1.0.0 · Made for a little more confidence.</span>
+        <span>Version 1.1.0 · Made for a little more confidence.</span>
       </div>
     </>
   );

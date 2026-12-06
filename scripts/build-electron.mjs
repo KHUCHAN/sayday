@@ -25,5 +25,7 @@ for (const [source, name] of [
   ["node_modules/@fontsource-variable/nunito/LICENSE", "Nunito-OFL.txt"],
   ["node_modules/@fontsource-variable/dm-sans/LICENSE", "DM-Sans-OFL.txt"],
   ["node_modules/@fontsource/noto-sans-kr/LICENSE", "Noto-Sans-KR-OFL.txt"],
+  ["model/licenses/Pronunciada-LICENSE.txt", "Pronunciada-Apache-2.0.txt"],
+  ["model/licenses/Pronunciada-NOTICE.txt", "Pronunciada-NOTICE.txt"],
 ])
   await copyFile(source, `dist/licenses/${name}`);

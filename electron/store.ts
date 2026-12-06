@@ -6,14 +6,10 @@ export const defaultSettings: Settings = {
   dailyGoal: 3,
   showKorean: true,
   rate: 0.9,
-  cloudConsent: false,
-  endpoint: "",
-  hasKey: false,
 };
 export class Store {
   private queue = Promise.resolve();
   state: AppState = { settings: { ...defaultSettings }, sessions: [] };
-  encryptedKey = "";
   constructor(private directory: string) {}
   async load() {
     await mkdir(this.directory, { recursive: true, mode: 0o700 });
@@ -21,18 +17,21 @@ export class Store {
       const data = JSON.parse(
         await readFile(join(this.directory, "practice.json"), "utf8"),
       );
-      if (data.version !== 1 || !Array.isArray(data.sessions))
+      if (![1, 2].includes(data.version) || !Array.isArray(data.sessions))
         throw new Error("Unknown data format");
       this.state.sessions = data.sessions
         .map((s: unknown) => sessionSchema.parse(s))
         .slice(-1000);
       const { settingsInputSchema } = await import("../src/lib/schema");
-      const { hasKey: _hasKey, ...settings } = data.settings ?? {};
-      const parsed = settingsInputSchema.omit({ apiKey: true }).parse(settings);
-      this.state.settings = { ...defaultSettings, ...parsed, hasKey: false };
-      this.encryptedKey =
-        typeof data.encryptedKey === "string" ? data.encryptedKey : "";
-      this.state.settings.hasKey = Boolean(this.encryptedKey);
+      const { dailyGoal, showKorean, rate } = data.settings ?? {};
+      const parsed = settingsInputSchema.parse({ dailyGoal, showKorean, rate });
+      this.state.settings = {
+        ...defaultSettings,
+        ...Object.fromEntries(
+          Object.entries(parsed).filter(([, value]) => value !== undefined),
+        ),
+      };
+      if (data.version === 1) await this.persist();
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
         // Preserve the original before allowing any subsequent writes.
@@ -49,9 +48,8 @@ export class Store {
   persist() {
     const snapshot = JSON.stringify(
       {
-        version: 1,
+        version: 2,
         settings: this.state.settings,
-        encryptedKey: this.encryptedKey,
         sessions: this.state.sessions,
       },
       null,

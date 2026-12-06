@@ -1,0 +1,61 @@
+{
+  "engine": "Pronunciada",
+  "version": "1.1.7",
+  "modelSha256": "17156f4e9342140d795fc24f65637a51109a0c5f4958771801f5fbfa4dc042d5",
+  "dataset": "mispeech/speechocean762",
+  "split": "test",
+  "datasetSha256": "c951056c8bbc52f776b571c0d02f46b6753f49774a8526f130fcf89400736e98",
+  "seed": 20261205,
+  "protocol": "2 uniformly sampled clips per held-out speaker; threshold fixed before inference; nativeness adjustment disabled; 4 CPU threads; no fitting",
+  "clips": 250,
+  "speakers": 125,
+  "adults": 122,
+  "children": 128,
+  "wordsEvaluated": 1558,
+  "humanWordsTotal": 1558,
+  "sentenceTotalPearson": 0.80039020733773,
+  "sentenceTotalSpearman": 0.7662474216858024,
+  "sentencePearsonSpeakerBootstrap95CI": [
+    0.7418889818174058,
+    0.8504748625920293
+  ],
+  "sentenceMAEOutOf100": 6.980242872941568,
+  "wordAcceptabilityVsHumanAccuracyPearson": 0.5772520150903754,
+  "wordErrorThresholds": {
+    "humanAccuracyBelow": 8,
+    "modelAcceptabilityBelow": 0.6
+  },
+  "wordErrorDetection": {
+    "tp": 84,
+    "fp": 109,
+    "fn": 51,
+    "tn": 1314,
+    "precision": 0.43523316062176165,
+    "recall": 0.6222222222222222,
+    "falsePositiveRate": 0.07659873506676036,
+    "rocAuc": 0.9053798703833841
+  },
+  "latencyMs": {
+    "load": 1257.3155840218533,
+    "p50": 57.68974950478878,
+    "p95": 86.22972080629552,
+    "max": 436.2791669846047,
+    "first": 436.2791669846047
+  },
+  "audioSecondsMean": 3.776132,
+  "realTimeFactorMedian": 0.0166394126958467,
+  "peakRssMB": 1576.546875,
+  "qualityWarnings": 1,
+  "machine": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.13.2"
+  },
+  "limits": [
+    "Pilot sample, not the full test set.",
+    "Speakers have Mandarin L1, including children; Korean-accent quality is not established.",
+    "The upstream calibration used this corpus train split; this held-out sample is in-domain, not an independent new corpus.",
+    "Correlation is not classification accuracy; word probabilities and sentence score predictions are different measures.",
+    "Memory includes dataset/parquet loading; inference-worker memory is measured separately."
+  ]
+}

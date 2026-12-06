@@ -1,0 +1,407 @@
+{
+  "passed": true,
+  "usesFixtures": false,
+  "networkDisabledByWorkerAuditHook": true,
+  "coldBootMs": 526.8291250104085,
+  "ready": {
+    "ready": true,
+    "modelVersion": "1.1.7",
+    "loadMs": 458.1
+  },
+  "evaluations": [
+    {
+      "id": 0,
+      "result": {
+        "modelVersion": "1.1.7",
+        "referenceText": "Could I get a small coffee, please?",
+        "scores": {
+          "accuracy": 0.8959542778926253,
+          "fluency": 0.931827230264662,
+          "prosodic": 0.8939474817230669,
+          "total": 0.8854524447246337
+        },
+        "prob": 0.9791140131373312,
+        "fluency": 0.931827230264662,
+        "completeness": 1.0,
+        "warnings": [],
+        "audio": {
+          "schema_version": 1,
+          "duration_s": 2.181,
+          "clipped_share": 0.0,
+          "peak_dbfs": -2.3676,
+          "noise_db": -56.7885,
+          "speech_db": -21.0552,
+          "snr_db": 43.7684,
+          "speech_s": 1.9,
+          "speech_share": 0.8716,
+          "lead_sil_s": 0.0,
+          "trail_sil_s": 0.0608,
+          "expected_s": 1.536,
+          "speech_ratio": 1.237,
+          "issues": [],
+          "retry_recommended": false
+        },
+        "runtimeMs": 79.5,
+        "words": [
+          {
+            "text": "Could",
+            "prob": 0.8696469332595153,
+            "start": 0.03,
+            "end": 0.17,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "k",
+                "prob": 0.9548994257225825,
+                "heard": null
+              },
+              {
+                "ipa": "ʊ",
+                "prob": 0.9794416591379175,
+                "heard": null
+              },
+              {
+                "ipa": "d",
+                "prob": 0.9861039132784476,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "I",
+            "prob": 0.9984623917448365,
+            "start": 0.19,
+            "end": 0.29,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "aɪ",
+                "prob": 0.9989209924447712,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "get",
+            "prob": 0.9933186451867624,
+            "start": 0.35,
+            "end": 0.53,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "g",
+                "prob": 0.9991239937031556,
+                "heard": null
+              },
+              {
+                "ipa": "ɛ",
+                "prob": 0.9920795530742716,
+                "heard": null
+              },
+              {
+                "ipa": "t",
+                "prob": 0.9943957805608916,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "a",
+            "prob": 0.9906267031403501,
+            "start": 0.55,
+            "end": 0.57,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "ɪ",
+                "prob": 0.9956669264856708,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "small",
+            "prob": 0.9755548287969362,
+            "start": 0.65,
+            "end": 0.93,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "s",
+                "prob": 0.9994287825829494,
+                "heard": null
+              },
+              {
+                "ipa": "m",
+                "prob": 0.998083363457949,
+                "heard": null
+              },
+              {
+                "ipa": "ɔ",
+                "prob": 0.9903209192591647,
+                "heard": null
+              },
+              {
+                "ipa": "l̴",
+                "prob": 0.9931659600464636,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "coffee",
+            "prob": 0.9669815483536682,
+            "start": 0.99,
+            "end": 1.35,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "k",
+                "prob": 0.9987842040018898,
+                "heard": null
+              },
+              {
+                "ipa": "ɑ",
+                "prob": 0.98377677898882,
+                "heard": null
+              },
+              {
+                "ipa": "f",
+                "prob": 0.9966045166533973,
+                "heard": null
+              },
+              {
+                "ipa": "i",
+                "prob": 0.9975929392380571,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "please",
+            "prob": 0.9633661015376384,
+            "start": 1.69,
+            "end": 2.11,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "p",
+                "prob": 0.9954976950191587,
+                "heard": null
+              },
+              {
+                "ipa": "l",
+                "prob": 0.9928082884686638,
+                "heard": null
+              },
+              {
+                "ipa": "i",
+                "prob": 0.9942837372476266,
+                "heard": null
+              },
+              {
+                "ipa": "z",
+                "prob": 0.9840268215322855,
+                "heard": null
+              }
+            ]
+          }
+        ],
+        "workerPeakRssMB": 245.7
+      },
+      "stdioRoundTripMs": 80.12670898460783
+    },
+    {
+      "id": 1,
+      "result": {
+        "modelVersion": "1.1.7",
+        "referenceText": "Could I get a small tea, please?",
+        "scores": {
+          "accuracy": 0.8286639338232462,
+          "fluency": 0.8950594862945673,
+          "prosodic": 0.8595486296134733,
+          "total": 0.8120161066758562
+        },
+        "prob": 0.7898899547028101,
+        "fluency": 0.8950594862945673,
+        "completeness": 1.0,
+        "warnings": [],
+        "audio": {
+          "schema_version": 1,
+          "duration_s": 2.181,
+          "clipped_share": 0.0,
+          "peak_dbfs": -2.3676,
+          "noise_db": -56.7885,
+          "speech_db": -21.0552,
+          "snr_db": 43.7684,
+          "speech_s": 1.9,
+          "speech_share": 0.8716,
+          "lead_sil_s": 0.0,
+          "trail_sil_s": 0.0608,
+          "expected_s": 1.344,
+          "speech_ratio": 1.4137,
+          "issues": [],
+          "retry_recommended": false
+        },
+        "runtimeMs": 17.1,
+        "words": [
+          {
+            "text": "Could",
+            "prob": 0.833602144007447,
+            "start": 0.03,
+            "end": 0.17,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "k",
+                "prob": 0.8295732899624187,
+                "heard": null
+              },
+              {
+                "ipa": "ʊ",
+                "prob": 0.9757486704196006,
+                "heard": null
+              },
+              {
+                "ipa": "d",
+                "prob": 0.973322651375028,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "I",
+            "prob": 0.9984623917448365,
+            "start": 0.19,
+            "end": 0.29,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "aɪ",
+                "prob": 0.998329166150103,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "get",
+            "prob": 0.9943190016199791,
+            "start": 0.35,
+            "end": 0.53,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "g",
+                "prob": 0.9986502794671448,
+                "heard": null
+              },
+              {
+                "ipa": "ɛ",
+                "prob": 0.988933350347041,
+                "heard": null
+              },
+              {
+                "ipa": "t",
+                "prob": 0.9933207214292236,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "a",
+            "prob": 0.9773597781967123,
+            "start": 0.55,
+            "end": 0.57,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "ɪ",
+                "prob": 0.9928619660206852,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "small",
+            "prob": 0.9128724284283153,
+            "start": 0.65,
+            "end": 0.93,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "s",
+                "prob": 0.9978494303681992,
+                "heard": null
+              },
+              {
+                "ipa": "m",
+                "prob": 0.9928886784641976,
+                "heard": null
+              },
+              {
+                "ipa": "ɔ",
+                "prob": 0.972174788295081,
+                "heard": null
+              },
+              {
+                "ipa": "l̴",
+                "prob": 0.8453961875812884,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "tea",
+            "prob": 0.25861205217343586,
+            "start": 1.25,
+            "end": 1.35,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "t",
+                "prob": 0.7226479988460803,
+                "heard": null
+              },
+              {
+                "ipa": "i",
+                "prob": 0.9505623421694883,
+                "heard": null
+              }
+            ]
+          },
+          {
+            "text": "please",
+            "prob": 0.9743988006181874,
+            "start": 1.69,
+            "end": 2.11,
+            "omitted": false,
+            "phones": [
+              {
+                "ipa": "p",
+                "prob": 0.990930350068847,
+                "heard": null
+              },
+              {
+                "ipa": "l",
+                "prob": 0.9871491351039834,
+                "heard": null
+              },
+              {
+                "ipa": "i",
+                "prob": 0.9919279665085373,
+                "heard": null
+              },
+              {
+                "ipa": "z",
+                "prob": 0.970350428665177,
+                "heard": null
+              }
+            ]
+          }
+        ],
+        "workerPeakRssMB": 247.6
+      },
+      "stdioRoundTripMs": 17.761791008524597
+    }
+  ]
+}

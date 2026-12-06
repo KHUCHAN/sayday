@@ -1,0 +1,9 @@
+{
+  "guiColdEvaluationObservedMs": [
+    9621,
+    1041,
+    10115
+  ],
+  "latestInferenceMs": 1040,
+  "note": "Observed actual UI test launches; first-start variation was not isolated. Not a statistical latency distribution."
+}

@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "model": "Pronunciada 1.1.7 / ZIPA q4",
+  "usesFixtures": false,
+  "networkRequests": 0,
+  "firstEvaluationEndToEndMs": 10115,
+  "firstAssessment": {
+    "provider": "local",
+    "transcript": "",
+    "referenceText": "Could I get a small coffee, please?",
+    "modelVersion": "1.1.7",
+    "runtimeMs": 1040,
+    "warnings": [],
+    "retryRecommended": false,
+    "accuracy": 89.5663091321504,
+    "fluency": 93.26241518752613,
+    "completeness": 100,
+    "pronunciation": 88.51199312730576,
+    "words": [
+      {
+        "word": "Could",
+        "accuracy": 83.64097115782351,
+        "error": "None",
+        "offset": 0.03,
+        "duration": 0.14,
+        "phonemes": [
+          {
+            "phoneme": "k",
+            "accuracy": 94.88779159501273,
+            "heard": null
+          },
+          {
+            "phoneme": "ʊ",
+            "accuracy": 97.8723087149483,
+            "heard": null
+          },
+          {
+            "phoneme": "d",
+            "accuracy": 98.61039132784477,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "I",
+        "accuracy": 99.84623925313544,
+        "error": "None",
+        "offset": 0.19,
+        "duration": 0.09999999999999998,
+        "phonemes": [
+          {
+            "phoneme": "aɪ",
+            "accuracy": 99.89209924447712,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "get",
+        "accuracy": 99.33757545231413,
+        "error": "None",
+        "offset": 0.35,
+        "duration": 0.18000000000000005,
+        "phonemes": [
+          {
+            "phoneme": "g",
+            "accuracy": 99.91239937031557,
+            "heard": null
+          },
+          {
+            "phoneme": "ɛ",
+            "accuracy": 99.3740398772935,
+            "heard": null
+          },
+          {
+            "phoneme": "t",
+            "accuracy": 99.44390653978977,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "a",
+        "accuracy": 99.0624431203429,
+        "error": "None",
+        "offset": 0.55,
+        "duration": 0.019999999999999907,
+        "phonemes": [
+          {
+            "phoneme": "ɪ",
+            "accuracy": 99.57215777805295,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "small",
+        "accuracy": 97.5564731149263,
+        "error": "None",
+        "offset": 0.65,
+        "duration": 0.28,
+        "phonemes": [
+          {
+            "phoneme": "s",
+            "accuracy": 99.94287825829494,
+            "heard": null
+          },
+          {
+            "phoneme": "m",
+            "accuracy": 99.77124406031844,
+            "heard": null
+          },
+          {
+            "phoneme": "ɔ",
+            "accuracy": 99.08381654335223,
+            "heard": null
+          },
+          {
+            "phoneme": "l̴",
+            "accuracy": 99.31659600464636,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "coffee",
+        "accuracy": 96.68592838743542,
+        "error": "None",
+        "offset": 0.99,
+        "duration": 0.3600000000000001,
+        "phonemes": [
+          {
+            "phoneme": "k",
+            "accuracy": 99.8597374204437,
+            "heard": null
+          },
+          {
+            "phoneme": "ɑ",
+            "accuracy": 98.377677898882,
+            "heard": null
+          },
+          {
+            "phoneme": "f",
+            "accuracy": 99.66045166533974,
+            "heard": null
+          },
+          {
+            "phoneme": "i",
+            "accuracy": 99.75929392380571,
+            "heard": null
+          }
+        ]
+      },
+      {
+        "word": "please",
+        "accuracy": 96.31566135189169,
+        "error": "None",
+        "offset": 1.69,
+        "duration": 0.41999999999999993,
+        "phonemes": [
+          {
+            "phoneme": "p",
+            "accuracy": 99.57671454901627,
+            "heard": null
+          },
+          {
+            "phoneme": "l",
+            "accuracy": 99.28028408812747,
+            "heard": null
+          },
+          {
+            "phoneme": "i",
+            "accuracy": 99.42837372476266,
+            "heard": null
+          },
+          {
+            "phoneme": "z",
+            "accuracy": 98.38728693975062,
+            "heard": null
+          }
+        ]
+      }
+    ]
+  },
+  "mismatchTeaButton": "tea\n27%"
+}

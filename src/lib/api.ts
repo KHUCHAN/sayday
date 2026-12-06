@@ -5,9 +5,6 @@ let preview: AppState = {
     dailyGoal: 3,
     showKorean: true,
     rate: 0.9,
-    cloudConsent: false,
-    endpoint: "",
-    hasKey: false,
   },
   sessions: [],
 };
@@ -32,9 +29,7 @@ const web: DesktopApi = {
     return structuredClone(preview);
   },
   saveSettings: async (input) => {
-    if (input.apiKey || input.cloudConsent)
-      throw new Error("음성 모델 연결은 맥 데스크톱 앱에서 사용할 수 있어요.");
-    const { apiKey: _key, hasKey: _hasKey, ...settings } = input;
+    const settings = input;
     preview.settings = { ...preview.settings, ...settings };
     save();
     return preview.settings;
@@ -88,13 +83,15 @@ const web: DesktopApi = {
     speechSynthesis.cancel();
   },
   assess: async () => {
-    throw new Error("음성 모델 연결은 맥 앱에서 설정해 주세요.");
+    throw new Error(
+      "무료 로컬 발음 평가는 맥 데스크톱 앱에서 사용할 수 있어요.",
+    );
   },
   microphoneStatus: async () => "unknown",
   openMicrophoneSettings: async () => {},
 };
 function save() {
-  const { hasKey: _hasKey, ...settings } = preview.settings;
+  const settings = preview.settings;
   localStorage.setItem(
     "sayday-preview",
     JSON.stringify({ settings, sessions: preview.sessions }),

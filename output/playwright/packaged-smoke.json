@@ -8,6 +8,8 @@
     "native example TTS",
     "real speech import",
     "audio playback",
+    "real bundled offline inference",
+    "word and phoneme feedback",
     "session persistence",
     "full process restart"
   ]

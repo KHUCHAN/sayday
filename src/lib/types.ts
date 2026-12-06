@@ -2,6 +2,7 @@ export type Page = "today" | "practice" | "sounds" | "progress" | "settings";
 export interface PhoneScore {
   phoneme: string;
   accuracy: number | null;
+  heard?: string | null;
 }
 export interface WordScore {
   word: string;
@@ -12,11 +13,16 @@ export interface WordScore {
   duration: number;
 }
 export interface Assessment {
-  provider: "azure";
+  provider: "local" | "azure";
   transcript: string;
+  referenceText?: string;
+  modelVersion?: string;
+  runtimeMs?: number;
+  warnings?: string[];
+  retryRecommended?: boolean;
   accuracy: number;
   fluency: number;
-  completeness: number;
+  completeness: number | null;
   pronunciation: number;
   words: WordScore[];
 }
@@ -26,7 +32,7 @@ export interface PracticeSession {
   text: string;
   createdAt: string;
   duration: number;
-  mode: "self" | "azure";
+  mode: "self" | "local" | "azure";
   assessment?: Assessment;
   reflection: string;
 }
@@ -34,9 +40,6 @@ export interface Settings {
   dailyGoal: number;
   showKorean: boolean;
   rate: number;
-  cloudConsent: boolean;
-  endpoint: string;
-  hasKey: boolean;
 }
 export interface AppState {
   settings: Settings;
@@ -49,9 +52,7 @@ export interface AssessInput {
 }
 export interface DesktopApi {
   load: () => Promise<AppState>;
-  saveSettings: (
-    input: Partial<Settings> & { apiKey?: string },
-  ) => Promise<Settings>;
+  saveSettings: (input: Partial<Settings>) => Promise<Settings>;
   saveSession: (input: PracticeSession) => Promise<PracticeSession[]>;
   deleteSessions: () => Promise<void>;
   exportSessions: () => Promise<boolean>;

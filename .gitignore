@@ -1,4 +1,11 @@
 node_modules/
+.venv-model/
+model-runtime/
+model-cache/
+benchmarks/private/
+*.spec
+__pycache__/
+*.pyc
 .pnpm-store/
 dist/
 dist-electron/

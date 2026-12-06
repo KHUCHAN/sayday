@@ -15,6 +15,32 @@ const session = (date: string): PracticeSession => ({
   reflection: "조금씩.",
 });
 describe("local persistence", () => {
+  it("upgrades v1 without retaining cloud credentials or losing the journal", async () => {
+    const directory = await mkdtemp(join(tmpdir(), "sayday-upgrade-"));
+    await writeFile(
+      join(directory, "practice.json"),
+      JSON.stringify({
+        version: 1,
+        settings: {
+          cloudConsent: true,
+          endpoint: "https://obsolete.invalid",
+          hasKey: true,
+        },
+        encryptedKey: "obsolete-fixture",
+        sessions: [session("2026-12-05T18:00:00Z")],
+      }),
+    );
+    const store = new Store(directory);
+    await store.load();
+    expect(store.state.sessions).toHaveLength(1);
+    expect(store.state.settings.dailyGoal).toBe(3);
+    const disk = JSON.parse(
+      await readFile(join(directory, "practice.json"), "utf8"),
+    );
+    expect(disk.version).toBe(2);
+    expect(disk.encryptedKey).toBeUndefined();
+    expect(disk.settings.cloudConsent).toBeUndefined();
+  });
   it("serializes concurrent atomic writes and restores Unicode sessions", async () => {
     const directory = await mkdtemp(join(tmpdir(), "sayday-store-"));
     const store = new Store(directory);

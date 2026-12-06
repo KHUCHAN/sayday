@@ -176,7 +176,7 @@ export function App() {
           <div className="local-status">
             <span className="status-dot" />
             {isDesktop ? "Made for your Mac" : "Browser preview"}
-            <span className="version">v1.0</span>
+            <span className="version">v1.1</span>
           </div>
         </div>
       </aside>
@@ -225,8 +225,7 @@ export function App() {
             <p>
               ① 예문을 듣고 ② 30초 안으로 따라 말한 뒤 ③ 내 녹음을 들으며
               비교하세요. 마이크를 사용할 수 없다면 음성 파일을 가져올 수
-              있어요. 모델 피드백은 설정에서 Azure Speech를 연결하면 사용할 수
-              있어요.
+              있어요. 무료 발음 평가를 누르면 맥에 내장된 모델이 분석해요.
             </p>
           </section>
         )}

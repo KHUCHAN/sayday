@@ -1,8 +1,8 @@
 {
   "name": "sayday",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "A friendly, local-first American English pronunciation studio for Mac.",
+  "description": "Free offline American English pronunciation studio for Mac with built-in word and phoneme assessment.",
   "author": "KHUCHAN",
   "license": "MIT",
   "type": "module",
@@ -14,10 +14,13 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:integration": "pnpm build && playwright test",
-    "package:mac": "pnpm build && electron-builder --mac dir --publish never",
-    "dist:mac": "pnpm build && electron-builder --mac dmg zip --publish never",
+    "package:mac": "pnpm build && node scripts/check-model-bundle.mjs && electron-builder --mac dir --publish never",
+    "dist:mac": "pnpm build && node scripts/check-model-bundle.mjs && electron-builder --mac dmg zip --publish never",
     "start": "electron .",
-    "setup:desktop": "node scripts/install-electron.mjs"
+    "setup:desktop": "node scripts/install-electron.mjs",
+    "setup:model": "python3 -m venv .venv-model && .venv-model/bin/python -m pip install -r model/requirements.txt && .venv-model/bin/python scripts/setup-model.py",
+    "build:model": ".venv-model/bin/python scripts/build-model.py",
+    "test:packaged": "node scripts/smoke-packaged.mjs"
   },
   "build": {
     "appId": "com.sayday.studio",
@@ -41,8 +44,15 @@
         "NSMicrophoneUsageDescription": "Sayday records your voice only when you start a pronunciation practice recording."
       },
       "icon": "build/sayday.icns",
-      "identity": null
-    }
+      "identity": null,
+      "minimumSystemVersion": "14.0"
+    },
+    "extraResources": [
+      {
+        "from": "model-runtime/sayday-model",
+        "to": "model-runtime/sayday-model"
+      }
+    ]
   },
   "packageManager": "pnpm@11.25.0",
   "dependencies": {

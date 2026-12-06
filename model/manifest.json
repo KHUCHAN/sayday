@@ -1,0 +1,11 @@
+{
+  "engine": "Pronunciada",
+  "engineVersion": "1.1.7",
+  "backbone": "ZIPA small q4",
+  "sourceUrl": "https://huggingface.co/kimitonatsu/pronunciada/resolve/5859863ba5b627e5690c5ac707be723af2ea2f7f/zipa-small-crctc-500k/model.q4.onnx",
+  "downloadSha256": "17156f4e9342140d795fc24f65637a51109a0c5f4958771801f5fbfa4dc042d5",
+  "device": "cpu",
+  "threads": 4,
+  "nativenessAdjustment": false,
+  "loadSeconds": 0.347
+}
