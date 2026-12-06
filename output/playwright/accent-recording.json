@@ -1,6 +1,20 @@
 {
   "actualModel": true,
   "capturedSeconds": 29.16,
-  "captureWallMs": 29548,
+  "captureWallMs": 29645,
+  "audioClockSeconds": 29.173333333333332,
+  "deterministic20SecondSegments": [
+    {
+      "startSeconds": 0,
+      "durationSeconds": 10,
+      "label": "us"
+    },
+    {
+      "startSeconds": 10,
+      "durationSeconds": 10,
+      "label": "us"
+    }
+  ],
+  "deterministic20SecondCheck": "consistent",
   "captureSource": "Injected Web Audio stream from real public speech through actual MediaRecorder; physical microphone unverified"
 }

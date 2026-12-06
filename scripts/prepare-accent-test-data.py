@@ -38,6 +38,8 @@ for source in json.loads((ROOT / "tests/fixtures/accent-sources.json").read_text
         g = math.gcd(rate, 16000)
         x = resample_poly(x, 16000 // g, rate // g).astype("float32")
     sf.write(OUT / f"{source['id']}.wav", x[:160000], 16000, subtype="PCM_16")
+    if len(x) >= 320000:
+        sf.write(OUT / f"{source['id']}-20s.wav", x[:320000], 16000, subtype="PCM_16")
     if source["expectedLabel"] == "us":
         sf.write(OUT / "short.wav", x[:48000], 16000, subtype="PCM_16")
 sf.write(OUT / "silence.wav", np.zeros(192000), 16000, subtype="PCM_16")
