@@ -1,0 +1,303 @@
+.app-dialog {
+  width: min(650px, calc(100vw - 40px));
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: clamp(22px, 3.2vw, 38px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #d8dacb;
+  border-radius: 24px;
+  box-shadow: 0 24px 90px #20261938;
+}
+.app-dialog::backdrop {
+  background: #20271988;
+}
+.dialog-heading {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.dialog-heading h2 {
+  font-size: clamp(22px, 2.7vw, 30px);
+  line-height: 1.4;
+}
+.dialog-heading .icon-button {
+  flex-shrink: 0;
+  margin-top: -2px;
+}
+.dialog-description {
+  color: #5d674e;
+  font-size: 14px;
+  margin: -8px 0 24px;
+}
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.dialog-actions .button {
+  min-width: 110px;
+  font-size: 14px;
+}
+.workflow-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 4px auto 20px;
+}
+.guide-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.guide-steps li > span {
+  font-size: 11px;
+  font-weight: 800;
+  color: #5b6b43;
+}
+.guide-steps h3 {
+  margin: 5px 0 8px;
+  font-size: 20px;
+}
+.guide-steps p {
+  font-size: 12px;
+  color: #5d674e;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+.guide-notes {
+  margin-top: 26px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  display: grid;
+  gap: 10px;
+}
+.guide-notes p,
+.dialog-note {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  color: #5b674d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.guide-notes svg,
+.dialog-note svg {
+  margin-top: 3px;
+}
+.guide-definitions {
+  margin: 0;
+}
+.guide-definitions > div {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.guide-definitions > div:first-child {
+  padding-top: 0;
+}
+.guide-definitions dt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 750;
+  margin-bottom: 9px;
+}
+.guide-definitions dt small {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 600;
+}
+.guide-definitions dd {
+  margin: 0;
+  color: #5b674d;
+  font-size: 14px;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+.dialog-note {
+  margin: 20px 0 0;
+}
+.dialog-legal {
+  color: #5b674d;
+  font-size: 11px;
+  margin-top: 16px;
+}
+.app-dialog .accent-supported {
+  margin-block: 22px;
+}
+.app-dialog .custom-editor {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.app-dialog .custom-editor textarea {
+  width: 100%;
+  min-height: 160px;
+  font-size: 17px;
+  line-height: 1.7;
+  border: 1px solid #98a380;
+  border-radius: 12px;
+  background: #fffef8;
+  padding: 16px;
+}
+.app-dialog .custom-editor-actions {
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+.app-dialog .custom-editor-actions > span {
+  flex-basis: 100%;
+  text-align: right;
+  font-size: 12px;
+  color: #5b674d;
+}
+.app-dialog .custom-editor .button {
+  font-size: 14px;
+}
+.delete-dialog > p {
+  font-size: 14px;
+  color: #62694e;
+}
+.delete-dialog .danger {
+  background: #a73e30;
+  color: #fff;
+}
+.feedback-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 18px 0 10px;
+}
+.feedback-toolbar p {
+  color: #5b674d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.feedback-toolbar .text-button {
+  flex-shrink: 0;
+  gap: 5px;
+  font-size: 12px;
+}
+.reflection-disclosure summary {
+  cursor: pointer;
+  padding: 12px 0;
+  color: #435536;
+  font-size: 13px;
+  font-weight: 650;
+}
+.reflection-disclosure summary > span {
+  font-size: 11px;
+  color: #62694e;
+  margin-left: 6px;
+  font-weight: 450;
+}
+.reflection-disclosure > label {
+  display: block;
+  margin: 5px 0 10px;
+}
+.word-replay {
+  margin: 14px 0;
+}
+.phoneme-detail > .word-replay {
+  display: inline-flex;
+  width: auto;
+  font-size: 12px;
+}
+.result-guide-link {
+  margin-left: auto;
+  gap: 5px;
+}
+.comparison-link {
+  padding-block: 15px;
+  font-size: 12px;
+}
+.comparison-page {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.comparison-back {
+  font-size: 12px;
+  margin-bottom: 28px;
+}
+.comparison-page .l1-intro h1 {
+  margin: 12px 0;
+  font-size: clamp(30px, 3.4vw, 43px);
+}
+.comparison-clip {
+  margin: 26px 0 32px;
+  background: var(--mint);
+  padding: 20px 23px;
+  border-radius: 16px;
+}
+.comparison-clip > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.comparison-clip strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.comparison-clip > div > span {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.comparison-clip audio {
+  display: block;
+  width: 100%;
+  height: 38px;
+}
+.comparison-validation {
+  margin: 0 0 18px;
+}
+.comparison-validation summary {
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  padding-block: 7px;
+}
+.comparison-validation p {
+  margin-top: 10px;
+}
+@media (max-width: 540px) {
+  .app-dialog {
+    width: calc(100vw - 24px);
+    border-radius: 18px;
+    max-height: calc(100dvh - 24px);
+    padding: 22px;
+  }
+  .guide-steps {
+    gap: 10px;
+  }
+  .guide-steps h3 {
+    font-size: 17px;
+  }
+  .guide-steps p {
+    font-size: 11px;
+  }
+  .feedback-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .comparison-clip {
+    padding: 16px;
+  }
+}

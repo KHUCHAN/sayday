@@ -1,10 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  ArrowUpRight,
   AudioLines,
   BookOpen,
   ChartNoAxesColumnIncreasing,
-  ChevronRight,
   CircleHelp,
   Home,
   Globe2,
@@ -21,6 +19,7 @@ import { Today, Library, Sounds, Progress } from "./components/Pages";
 import { Studio } from "./components/Studio";
 import { SettingsPage } from "./components/Settings";
 import { AccentExplorer } from "./components/AccentExplorer";
+import { PracticeGuide } from "./components/Guides";
 
 const nav = [
   { id: "today", label: "Today", korean: "오늘의 연습", icon: Home },
@@ -158,17 +157,6 @@ export function App() {
             </button>
           ))}
         </nav>
-        <div className="sidebar-note">
-          <span className="tiny-sun">
-            <Sun size={22} />
-          </span>
-          <p>
-            Your voice.
-            <br />
-            <strong>A little more you.</strong>
-          </p>
-          <span>잘하는 것보다, 매일 조금씩.</span>
-        </div>
         <div className="sidebar-bottom">
           <button
             className={`nav-link ${page === "settings" ? "active" : ""}`}
@@ -183,8 +171,8 @@ export function App() {
           </button>
           <div className="local-status">
             <span className="status-dot" />
-            {isDesktop ? "Made for your Mac" : "Browser preview"}
-            <span className="version">v1.4</span>
+            {isDesktop ? "기기 안에서 분석" : "Browser preview"}
+            <span className="version">v1.5</span>
           </div>
         </div>
       </aside>
@@ -202,7 +190,9 @@ export function App() {
             <button
               className="icon-button"
               aria-label="연습 방법 보기"
+              aria-haspopup="dialog"
               aria-expanded={help}
+              disabled={busy}
               onClick={() => setHelp((v) => !v)}
             >
               <CircleHelp size={20} />
@@ -219,23 +209,6 @@ export function App() {
           <div role="status" className="notice">
             {state.storageWarning}
           </div>
-        )}
-        {help && (
-          <section className="help-panel">
-            <button
-              className="icon-button"
-              aria-label="도움말 닫기"
-              onClick={() => setHelp(false)}
-            >
-              <X size={18} />
-            </button>
-            <h2>작게 시작해 보세요.</h2>
-            <p>
-              ① 예문을 듣고 ② 30초 안으로 따라 말한 뒤 ③ 내 녹음을 들으며
-              비교하세요. 마이크를 사용할 수 없다면 음성 파일을 가져올 수
-              있어요. 무료 발음 평가를 누르면 맥에 내장된 모델이 분석해요.
-            </p>
-          </section>
         )}
         <div
           className="page-content"
@@ -287,16 +260,8 @@ export function App() {
             />
           )}
         </div>
-        <footer className="app-footer">
-          <span>
-            <span className="footer-spark">✳</span> A little practice goes a
-            long way.
-          </span>
-          <span>
-            미국 생활 영어 · 한국어 코칭 <ArrowUpRight size={13} />
-          </span>
-        </footer>
       </main>
+      <PracticeGuide open={help} onClose={() => setHelp(false)} />
       {toast && (
         <div className="toast" role="status">
           <Sparkles size={18} />

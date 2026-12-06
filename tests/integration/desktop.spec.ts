@@ -122,6 +122,7 @@ test("home → native example voice → MediaRecorder capture → replay → sav
         .evaluate((a: HTMLAudioElement) => a.currentTime),
     )
     .toBeGreaterThan(0);
+  await page.locator(".reflection-disclosure summary").click();
   await page
     .getByLabel("오늘의 작은 발견")
     .fill("please의 L을 가볍게 말해봤어요.");
@@ -166,6 +167,7 @@ test("permission denial recovers through real audio import, playback and journal
         .evaluate((a: HTMLAudioElement) => a.currentTime),
     )
     .toBeGreaterThan(0);
+  await page.locator(".reflection-disclosure summary").click();
   await page
     .getByLabel("오늘의 작은 발견")
     .fill("권한 없이 파일로 연습했어요.");

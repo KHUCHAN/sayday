@@ -5,7 +5,7 @@ on:
       version:
         description: Package version to publish (must match package.json)
         required: true
-        default: "1.4.0"
+        default: "1.5.0"
         type: string
 permissions:
   contents: read
@@ -55,7 +55,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           APP_VERSION=$(node -p 'require("./package.json").version')
-          gh release create "v${APP_VERSION}" "release/Sayday-${APP_VERSION}-arm64-mac.zip" release/SHA256SUMS.txt --target "$GITHUB_SHA" --title "Sayday v${APP_VERSION} — Offline Voxlect accent explorer" --notes-file release/NOTES.md --latest
+          gh release create "v${APP_VERSION}" "release/Sayday-${APP_VERSION}-arm64-mac.zip" release/SHA256SUMS.txt --target "$GITHUB_SHA" --title "Sayday v${APP_VERSION} — Offline pronunciation studio" --notes-file release/NOTES.md --latest
       - uses: actions/upload-artifact@v4
         if: always()
         with:

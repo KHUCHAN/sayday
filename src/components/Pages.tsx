@@ -1,16 +1,14 @@
 import { useState } from "react";
 import {
   ArrowRight,
-  AudioLines,
   BriefcaseBusiness,
   CalendarDays,
   Check,
   ChevronRight,
   Coffee,
-  Ear,
   GraduationCap,
+  Globe2,
   House,
-  Leaf,
   Mic,
   Search,
   ShoppingBag,
@@ -24,6 +22,7 @@ import type { Page, PracticeSession, Settings } from "../lib/types";
 import { practiceStats, dayKey } from "../lib/progress";
 import { api } from "../lib/api";
 import { cleanError } from "../lib/audio";
+import { Dialog } from "./Dialog";
 export const lessonIcons = {
   coffee: Coffee,
   people: Users,
@@ -110,69 +109,53 @@ export function Today({
           <h1>
             Make yourself heard<span className="text-sun">.</span>
           </h1>
-          <p>오늘의 작은 연습이, 내일의 자신감으로.</p>
         </div>
         <span className="language-pill">🇺🇸 American English</span>
       </div>
       <div className="today-grid">
         <section className="hero">
           <div className="hero-copy">
-            <span className="hero-label">
-              <Sparkles size={14} /> YOUR DAILY DOSE OF CONFIDENCE
-            </span>
-            <h2>
-              Small practice.
-              <br />
-              Real confidence.
-            </h2>
-            <p>
-              커피 한 잔을 주문하는 순간부터.
-              <br />내 목소리로, 조금 더 자연스럽게.
-            </p>
+            <span className="hero-label">오늘의 추천</span>
+            <h2>{next.title}</h2>
+            <p lang="en">{next.sentences[0].text}</p>
             <button className="button primary" onClick={() => start(next)}>
               오늘의 연습 시작하기 <ArrowRight size={18} />
             </button>
             <span className="hero-meta">
-              3 sentences <span>·</span> about 3 minutes <span>·</span> at your
-              pace
+              3문장 <span>·</span> 약 3분
             </span>
+            <button
+              className="hero-accent-link"
+              onClick={() => navigate("accent")}
+            >
+              <Globe2 size={16} /> 내 악센트 살펴보기 <ArrowRight size={15} />
+            </button>
           </div>
           <div className="hero-art" aria-hidden="true">
-            <div className="speech-sun">
-              <span className="sun-eye left" />
-              <span className="sun-eye right" />
-              <span className="sun-smile" />
-              <span className="sun-cheek one" />
-              <span className="sun-cheek two" />
-            </div>
-            <div className="art-burst b1" />
-            <div className="art-burst b2" />
-            <div className="art-burst b3" />
-            <span className="art-star a1">✦</span>
-            <span className="art-star a2">✳</span>
-            <span className="art-sticker">you've got this!</span>
-            <div className="art-shadow" />
+            <img
+              src="assets/practice-companion-v1.png"
+              width="720"
+              height="720"
+              alt=""
+            />
           </div>
         </section>
         <section className="week-panel">
           <div className="section-label">
             <CalendarDays size={18} />
-            <h2>This week, for you</h2>
+            <h2>이번 주 연습</h2>
           </div>
           <Week sessions={sessions} goal={settings.dailyGoal} />
           <div className="week-message">
-            <span className="week-flower">
-              <Leaf size={28} strokeWidth={1.5} />
-            </span>
             <h3>
               {stats.streak
-                ? `${stats.streak} day${stats.streak > 1 ? "s" : ""}. Keep growing.`
-                : "Every voice starts somewhere."}
+                ? `${stats.streak}일째 연습 중`
+                : "오늘, 첫 문장부터."}
             </h3>
             <p>
               {stats.todayCount
-                ? `오늘 ${stats.todayCount}문장을 연습했어요. 작은 노력이 쌓이고 있어요.`
-                : "완벽하지 않아도 괜찮아요.\n첫 문장부터 함께 시작해요."}
+                ? `오늘 ${stats.todayCount}문장 완료`
+                : "아직 연습 기록이 없어요."}
             </p>
           </div>
           <div className="goal-line">
@@ -190,45 +173,11 @@ export function Today({
             />
           </div>
         </section>
-        <section className="workflow-strip" aria-label="연습 순서">
-          {[
-            {
-              title: "Listen",
-              text: "먼저, 귀로 익히고",
-              icon: Ear,
-              color: "mint",
-            },
-            {
-              title: "Speak",
-              text: "내 목소리로 말하고",
-              icon: Mic,
-              color: "peach",
-            },
-            {
-              title: "Reflect",
-              text: "듣고, 조금 더 또렷하게",
-              icon: Sparkles,
-              color: "mint",
-            },
-          ].map((step, i) => (
-            <div className="workflow-step" key={step.title}>
-              <span className={`step-icon ${step.color}`}>
-                <step.icon size={23} />
-              </span>
-              <div>
-                <strong>{step.title}</strong>
-                <span>{step.text}</span>
-              </div>
-              {i < 2 && <ArrowRight size={17} className="step-arrow" />}
-            </div>
-          ))}
-        </section>
       </div>
       <section className="topics-section">
         <div className="section-heading">
           <div>
-            <h2>A little more everyday.</h2>
-            <p>미국 생활에서 자주 만나는 순간을 연습해 보세요.</p>
+            <h2>다른 상황도 연습해 볼까요?</h2>
           </div>
           <button className="text-button" onClick={() => navigate("practice")}>
             모든 연습 보기 <ArrowRight size={16} />
@@ -271,7 +220,6 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
     <>
       <div className="page-heading">
         <div>
-          <span className="kicker">A SENTENCE FOR EVERY MOMENT</span>
           <h1>
             Life happens in English<span className="text-sun">.</span>
           </h1>
@@ -349,8 +297,8 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
       )}
       <section className="custom-practice">
         <div>
-          <h2>Your words, your practice.</h2>
-          <p>내가 정말 하고 싶은 말이 있다면, 직접 연습해 보세요.</p>
+          <h2>내가 하고 싶은 말로.</h2>
+          <p>영어 한 문장을 직접 입력해요.</p>
         </div>
         <button
           className="button secondary"
@@ -359,7 +307,13 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
         >
           내 문장 연습하기 <ArrowRight size={17} />
         </button>
-        {editing && (
+        <Dialog
+          open={editing}
+          onClose={() => setEditing(false)}
+          title="내 문장 연습하기"
+          closeLabel="문장 입력 닫기"
+          initialFocus="#custom-text"
+        >
           <form
             className="custom-editor"
             onSubmit={(e) => {
@@ -393,10 +347,17 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
               required
               minLength={3}
             />
-            <div>
+            <div className="custom-editor-actions">
               <span>
                 {custom.length}/300 · 30초 이내로 말할 수 있는 영어 문장
               </span>
+              <button
+                type="button"
+                className="button secondary"
+                onClick={() => setEditing(false)}
+              >
+                취소
+              </button>
               <button
                 className="button primary"
                 disabled={custom.trim().length < 3}
@@ -405,7 +366,7 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
               </button>
             </div>
           </form>
-        )}
+        </Dialog>
       </section>
     </>
   );
@@ -435,9 +396,6 @@ export function Sounds({
     <>
       <div className="page-heading">
         <div>
-          <span className="kicker">
-            <AudioLines size={15} /> LET'S MAKE SOME SOUND
-          </span>
           <h1>
             Little sounds. Big clarity<span className="text-sun">.</span>
           </h1>
@@ -466,7 +424,6 @@ export function Sounds({
           ))}
         </div>
         <section className="sound-detail">
-          <span className="kicker">LET'S TAKE IT SLOW</span>
           <div className={`big-phoneme ${selected.color}`}>
             {selected.symbol}
             <span className="phoneme-star">✦</span>
@@ -512,10 +469,6 @@ export function Sounds({
           >
             문장 속에서 연습하기 <ArrowRight size={18} />
           </button>
-          <p className="muted small">
-            예문은 macOS 음성으로 재생해요. 사람마다 자연스러운 발음에는 차이가
-            있어요.
-          </p>
         </section>
       </div>
     </>
@@ -540,11 +493,9 @@ export function Progress({
     <>
       <div className="page-heading">
         <div>
-          <span className="kicker">EVERY SMALL STEP COUNTS</span>
           <h1>
             Look how far you've come<span className="text-sun">.</span>
           </h1>
-          <p>완벽한 하루보다, 꾸준히 돌아오는 나를 응원해요.</p>
         </div>
       </div>
       <div className="progress-summary">
@@ -581,7 +532,7 @@ export function Progress({
       </div>
       <section className="progress-week">
         <div>
-          <h2>A week of little wins.</h2>
+          <h2>이번 주 연습</h2>
           <p>하루 {settings.dailyGoal}문장, 내 속도에 맞춰서.</p>
         </div>
         <Week sessions={sessions} goal={settings.dailyGoal} />
@@ -607,13 +558,19 @@ export function Progress({
       </div>
       {!filtered.length ? (
         <div className="empty-state journal-empty">
-          <span className="empty-flower">✳</span>
+          <img
+            className="journal-illustration"
+            src="assets/practice-companion-v1.png"
+            width="180"
+            height="180"
+            alt=""
+          />
           <h2>
             {sessions.length
               ? "아직 이 방식의 기록은 없어요."
-              : "Your story starts with one sentence."}
+              : "아직 저장한 연습이 없어요."}
           </h2>
-          <p>녹음을 듣고 연습을 저장하면, 여기에 나만의 기록이 쌓여요.</p>
+          <p>연습 후 저장하면 여기에 모여요.</p>
           <button className="button primary" onClick={() => start()}>
             첫 문장 연습하기 <ArrowRight size={17} />
           </button>

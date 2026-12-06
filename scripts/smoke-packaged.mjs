@@ -36,8 +36,8 @@ async function launch() {
 let app = await launch();
 try {
   let page = await app.firstWindow();
-  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.4.0");
-  await expect(page.locator(".version")).toHaveText("v1.4");
+  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.5.0");
+  await expect(page.locator(".version")).toHaveText("v1.5");
   await app.evaluate(({ session }) => {
     globalThis.__httpRequests = [];
     session.defaultSession.webRequest.onBeforeRequest(
@@ -51,6 +51,30 @@ try {
   await expect(
     page.getByRole("heading", { name: "Make yourself heard." }),
   ).toBeVisible();
+  await expect
+    .poll(() =>
+      page
+        .locator(".hero-art img")
+        .evaluate((img) => img.complete && img.naturalWidth > 0),
+    )
+    .toBe(true);
+  await page.getByRole("button", { name: "연습 방법 보기" }).click();
+  const guide = page.getByRole("dialog", { name: "듣고, 말하고, 비교하기" });
+  await expect(guide).toBeVisible();
+  await expect
+    .poll(() =>
+      guide
+        .locator("img")
+        .evaluate((img) => img.complete && img.naturalWidth > 0),
+    )
+    .toBe(true);
+  await page.screenshot({
+    path: "output/playwright/38-packaged-guide.png",
+    fullPage: true,
+    animations: "disabled",
+  });
+  await page.keyboard.press("Escape");
+  await expect(guide).not.toBeVisible();
   const prefs = await app.evaluate(({ BrowserWindow }) => {
     const p =
       BrowserWindow.getAllWindows()[0].webContents.getLastWebPreferences();
@@ -112,6 +136,7 @@ try {
     .filter({ hasText: "coffee" })
     .click();
   await expect(page.locator(".phoneme-detail")).toContainText("소리별 수용도");
+  await page.locator(".reflection-disclosure summary").click();
   await page.getByLabel("오늘의 작은 발견").fill("Packaged app smoke test.");
   await page.getByRole("button", { name: "연습 저장하기" }).click();
   await expect(
@@ -148,6 +173,9 @@ try {
   await page
     .getByLabel("악센트 음성 파일 가져오기")
     .setInputFiles(join(process.cwd(), "tmp/accent-tests/korean61.wav"));
+  await page
+    .getByRole("button", { name: "다른 모델과 비교", exact: true })
+    .click();
   for (const [model, expected] of [
     ["wav2vec2", ["스페인어 영향", "한국어 영향", "아랍어 영향"]],
     ["distilhubert", ["베트남어 영향", "힌디어 영향", "한국어 영향"]],
@@ -186,6 +214,13 @@ try {
       targets: v.nodes.map((n) => n.target),
     })),
   ).toEqual([]);
+  await page.getByRole("button", { name: "악센트 탐색으로 돌아가기" }).click();
+  await page
+    .getByRole("button", { name: "악센트 살펴보기", exact: true })
+    .click();
+  await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
+    "동아시아 계열",
+  );
   await page.locator("#main-content").evaluate((node) => node.scrollTo(0, 0));
   await page.screenshot({
     path: "output/playwright/23-packaged-accent.png",
@@ -234,7 +269,7 @@ try {
         passed: true,
         platform: process.platform,
         architecture: process.arch,
-        version: "1.4.0",
+        version: "1.5.0",
         actualL1Candidates: l1Results,
         defaultAccentModel: afterL1.modelVersion,
         l1ToVoxlectReloadVerified: true,
@@ -243,6 +278,7 @@ try {
         physicalMicrophoneTested: false,
         checks: [
           "packaged ASAR startup",
+          "local illustration assets and native guide dialog",
           "sandbox and IPC bridge",
           "native example TTS",
           "bundled Kokoro Heart and Kitten Nano Serena",

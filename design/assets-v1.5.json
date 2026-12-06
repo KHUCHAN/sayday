@@ -1,0 +1,38 @@
+{
+  "generator": "built-in image_gen; no API-key CLI",
+  "selectedFinalsOnly": true,
+  "deliveryTransformation": "macOS sips downscale only; alpha retained",
+  "promptRecord": "design/ui-v1.5.md",
+  "assets": [
+    {
+      "path": "design/ui-flow-v1.5.png",
+      "bytes": 1677007,
+      "sha256": "47d30d86954ab40558624a72c9babb566309e0fb18695bbf1ece314461f5560c"
+    },
+    {
+      "path": "design/dialogs-and-comparison-v1.5.png",
+      "bytes": 1692309,
+      "sha256": "36ba1e0de4cf539136d176df5b5990432eee24b4f59e1779d433fc15149964fd"
+    },
+    {
+      "path": "design/assets/practice-companion-v1.png",
+      "bytes": 1494023,
+      "sha256": "2278c5fb900b236bbf29f16c124b95e71f3c9e004546fd4421e968275c575c20"
+    },
+    {
+      "path": "design/assets/practice-workflow-v1.png",
+      "bytes": 1596305,
+      "sha256": "916a8b1b58804065cb94b31837ca3b5ef6360143500339aa5f97ab483c5c5c77"
+    },
+    {
+      "path": "public/assets/practice-companion-v1.png",
+      "bytes": 517226,
+      "sha256": "bd4aa05562b897649c344db4757d16289eb405bc5e7821d830d8beca5ca6c0e4"
+    },
+    {
+      "path": "public/assets/practice-workflow-v1.png",
+      "bytes": 488889,
+      "sha256": "321007e71e0ea1ee306c35355d036146fc9011c671466f3f9fa0f40eac8e2673"
+    }
+  ]
+}

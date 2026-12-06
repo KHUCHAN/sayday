@@ -5,8 +5,7 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
-  Cloud,
-  Ear,
+  Info,
   Lightbulb,
   LockKeyhole,
   Mic,
@@ -24,6 +23,7 @@ import { sounds, type Lesson } from "../lib/content";
 import type { Assessment, PracticeSession, Settings } from "../lib/types";
 import { api } from "../lib/api";
 import { cleanError, prepareClip, type Clip } from "../lib/audio";
+import { ScoreGuide } from "./Guides";
 
 interface Props {
   lesson: Lesson;
@@ -58,10 +58,22 @@ export function Studio({
   const [saving, setSaving] = useState(false);
   const [selectedWord, setSelectedWord] = useState<number | null>(null);
   const [needsReset, setNeedsReset] = useState(false);
+  const [scoreGuide, setScoreGuide] = useState(false);
+  const wordEnd = useRef<number | null>(null);
+  const wordTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const wordRun = useRef(0);
   const recorder = useRef<MediaRecorder | null>(null);
   const stream = useRef<MediaStream | null>(null);
   const input = useRef<HTMLInputElement>(null);
   const audio = useRef<HTMLAudioElement>(null);
+  const attachPlayer = useCallback((player: HTMLAudioElement | null) => {
+    if (!player) {
+      wordRun.current += 1;
+      if (wordTimer.current) clearTimeout(wordTimer.current);
+      audio.current?.pause();
+    }
+    audio.current = player;
+  }, []);
   const liveClip = useRef<Clip | null>(null);
   const mounted = useRef(true);
   const sessionId = useRef(crypto.randomUUID());
@@ -135,6 +147,7 @@ export function Studio({
       liveClip.current = result;
       setClip(result);
       setAssessment(null);
+      setSelectedWord(null);
       setSaved(false);
       setReflection("");
       sessionId.current = crypto.randomUUID();
@@ -288,6 +301,42 @@ export function Studio({
     .reverse()
     .find((s) => s.text === sentence.text && s.assessment);
   const detail = selectedWord === null ? null : assessment?.words[selectedWord];
+  async function replayWord() {
+    if (!detail || !audio.current || detail.duration <= 0) return;
+    const player = audio.current;
+    const currentClip = liveClip.current;
+    const run = ++wordRun.current;
+    if (wordTimer.current) clearTimeout(wordTimer.current);
+    player.pause();
+    await api.stopSpeaking();
+    if (
+      !mounted.current ||
+      audio.current !== player ||
+      liveClip.current !== currentClip ||
+      run !== wordRun.current
+    )
+      return;
+    setPlaying(false);
+    audio.current.currentTime = detail.offset;
+    wordEnd.current = detail.offset + detail.duration;
+    try {
+      await player.play();
+      if (run !== wordRun.current || !mounted.current) return;
+      wordTimer.current = setTimeout(
+        () => {
+          if (run === wordRun.current) player.pause();
+        },
+        Math.max(
+          0,
+          ((detail.offset + detail.duration - player.currentTime) /
+            player.playbackRate) *
+            1000,
+        ),
+      );
+    } catch (e) {
+      setError(cleanError(e));
+    }
+  }
   return (
     <>
       <div className="studio-breadcrumb">
@@ -299,11 +348,9 @@ export function Studio({
       </div>
       <div className="page-heading studio-heading">
         <div>
-          <span className="kicker">A LITTLE PRACTICE, A LITTLE BRAVER</span>
           <h1>
             One sentence at a time<span className="text-sun">.</span>
           </h1>
-          <p>듣고, 따라 말하고, 내 목소리와 조금 더 친해져 보세요.</p>
         </div>
         <div className="sentence-pager">
           <button
@@ -373,7 +420,6 @@ export function Studio({
           <div className="recording-card">
             <div className="reference-label">
               <span className={`pill ${lesson.color}`}>{lesson.category}</span>
-              <span>SAY IT YOUR WAY</span>
             </div>
             <h2 lang="en">{sentence.text}</h2>
             {settings.showKorean && (
@@ -432,25 +478,38 @@ export function Studio({
                   <Square size={16} fill="currentColor" />
                   녹음 마치기
                 </button>
-                <p>편안하게 말해보세요. Space 키로 마칠 수 있어요.</p>
+                <p>Space 키로 마칠 수 있어요.</p>
               </div>
             ) : clip ? (
               <div className="clip-player">
                 <div className="clip-player-label">
                   <span>
-                    <Check size={16} />
-                    Your voice, captured.
+                    <Check size={16} />내 녹음
                   </span>
                   <span>{clip.duration.toFixed(1)} sec</span>
                 </div>
                 <audio
-                  ref={audio}
+                  ref={attachPlayer}
                   src={clip.url}
                   controls
                   aria-label="내 녹음 재생"
                   onPlay={() => {
                     void api.stopSpeaking();
                     setPlaying(false);
+                  }}
+                  onPause={() => {
+                    wordEnd.current = null;
+                    if (wordTimer.current) clearTimeout(wordTimer.current);
+                  }}
+                  onTimeUpdate={() => {
+                    if (
+                      audio.current &&
+                      wordEnd.current !== null &&
+                      audio.current.currentTime >= wordEnd.current
+                    ) {
+                      audio.current.pause();
+                      wordEnd.current = null;
+                    }
                   }}
                 />
                 <button
@@ -472,7 +531,7 @@ export function Studio({
                   <Mic size={20} />
                   {processing ? "음성을 준비하고 있어요…" : "녹음 시작하기"}
                 </button>
-                <p>한 문장, 부담 없이. 최대 28초 동안 녹음해요.</p>
+                <p>최대 28초</p>
               </div>
             )}
             <input
@@ -516,10 +575,9 @@ export function Studio({
             <section className="review-panel">
               <div className="section-heading">
                 <div>
-                  <span className="kicker">A MOMENT TO REFLECT</span>
                   <h2>
                     {assessment
-                      ? "A little feedback for you."
+                      ? "내 발음 살펴보기"
                       : "먼저, 내 목소리를 들어보세요."}
                   </h2>
                 </div>
@@ -553,22 +611,20 @@ export function Studio({
                       </div>
                     ))}
                   </div>
-                  <p className="small muted">
-                    문장 점수는 모델 예측이고, 단어·소리 수용도(%)와 다른
-                    지표예요. 색 표시는 확정 오류가 아니라 다시 들어볼 단어를
-                    뜻해요.
-                  </p>
-                  {assessment.runtimeMs !== undefined && (
-                    <p className="small muted">
-                      맥 안에서 분석 완료 ·{" "}
-                      {(assessment.runtimeMs / 1000).toFixed(2)}초 · 인터넷 사용
-                      안 함
+                  <div className="feedback-toolbar">
+                    <p>
+                      색이 있는 단어를 눌러 다시 들어보세요. 확정 오류 표시는
+                      아니에요.
                     </p>
-                  )}
-                  <p className="small muted">
-                    아래 단어·소리의 백분율은 모델 추정 수용도예요. 색 표시를
-                    누르고 내 녹음과 비교해 보세요.
-                  </p>
+                    <button
+                      className="text-button"
+                      aria-haspopup="dialog"
+                      onClick={() => setScoreGuide(true)}
+                    >
+                      <Info size={16} />
+                      점수 안내
+                    </button>
+                  </div>
                   {previous && (
                     <p className="previous-score">
                       이 문장의 이전 발음 점수:{" "}
@@ -584,7 +640,9 @@ export function Studio({
                         aria-pressed={i === selectedWord}
                         onClick={() => {
                           setSelectedWord(i);
+                          wordRun.current += 1;
                           if (audio.current && word.duration > 0) {
+                            audio.current.pause();
                             audio.current.currentTime = word.offset;
                           }
                         }}
@@ -606,6 +664,13 @@ export function Studio({
                     <div className="phoneme-detail">
                       <strong>{detail.word}</strong>
                       <span>모델 음소 표기 · 소리별 수용도 (%)</span>
+                      <button
+                        className="button secondary word-replay"
+                        disabled={locked || detail.duration <= 0}
+                        onClick={() => void replayWord()}
+                      >
+                        <Play size={15} />이 단어 듣기
+                      </button>
                       <div>
                         {detail.phonemes.length ? (
                           detail.phonemes.map((phone, i) => (
@@ -640,14 +705,13 @@ export function Studio({
                         ? "맥에서 발음을 분석하고 있어요…"
                         : "무료 발음 평가하기"}
                     </button>
-                    <span>
-                      <LockKeyhole size={13} />내 맥에서 분석해요. 키·요금·음성
-                      전송이 없어요.
-                    </span>
                   </div>
                 </>
               )}
-              <div className="reflection">
+              <details className="reflection reflection-disclosure">
+                <summary>
+                  메모 남기기 <span>선택</span>
+                </summary>
                 <label htmlFor="reflection">
                   오늘의 작은 발견 <span>선택 사항</span>
                 </label>
@@ -660,11 +724,11 @@ export function Studio({
                   placeholder="예: please의 L 소리를 조금 더 가볍게 말해봤어요."
                   rows={2}
                 />
-              </div>
+              </details>
               <div className="save-row">
                 <span>
                   <LockKeyhole size={13} />
-                  기록과 메모만 저장해요. 녹음은 보관하지 않아요.
+                  녹음은 저장하지 않아요.
                 </span>
                 <button
                   className={`button ${saved ? "saved-button" : "primary"}`}
@@ -700,15 +764,11 @@ export function Studio({
               )}
             </section>
           )}
-          <div className="privacy-line">
-            <LockKeyhole size={14} />내 목소리는 내 맥에. 발음 평가도 무료로,
-            오프라인으로.
-          </div>
         </section>
         <aside className="coaching-panel">
           <div className="coach-heading">
             <Lightbulb size={22} />
-            <span>A LITTLE PRONUNCIATION TIP</span>
+            <span>발음 팁</span>
           </div>
           <div className={`coach-symbol ${sound.color}`}>
             {sound.symbol}
@@ -720,18 +780,9 @@ export function Studio({
             <span>이번 문장에서는</span>
             <p>{sentence.focus}</p>
           </div>
-          <div className="coach-reminder">
-            <Ear size={18} />
-            <p>
-              억양도, 목소리도 나다워도 괜찮아요. 전달하고 싶은 말이 더
-              또렷해지는 연습이에요.
-            </p>
-          </div>
-          <div className="coach-footer">
-            PROGRESS OVER PERFECTION <span>✳</span>
-          </div>
         </aside>
       </div>
+      <ScoreGuide open={scoreGuide} onClose={() => setScoreGuide(false)} />
     </>
   );
 }

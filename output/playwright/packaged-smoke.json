@@ -2,7 +2,7 @@
   "passed": true,
   "platform": "darwin",
   "architecture": "arm64",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "actualL1Candidates": {
     "wav2vec2": [
       "스페인어 영향",
@@ -17,11 +17,12 @@
   },
   "defaultAccentModel": "voxlect-small-onnx-v1",
   "l1ToVoxlectReloadVerified": true,
-  "accentFixturesElapsedMs": 1794,
+  "accentFixturesElapsedMs": 1776,
   "httpRequests": 0,
   "physicalMicrophoneTested": false,
   "checks": [
     "packaged ASAR startup",
+    "local illustration assets and native guide dialog",
     "sandbox and IPC bridge",
     "native example TTS",
     "bundled Kokoro Heart and Kitten Nano Serena",

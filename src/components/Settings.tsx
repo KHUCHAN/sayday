@@ -1,10 +1,7 @@
 import { useState } from "react";
 import {
-  ArrowUpRight,
   Check,
-  Cloud,
   Download,
-  KeyRound,
   LockKeyhole,
   Save,
   ShieldCheck,
@@ -14,6 +11,7 @@ import {
 import type { Settings } from "../lib/types";
 import { api, isDesktop } from "../lib/api";
 import { cleanError } from "../lib/audio";
+import { Dialog } from "./Dialog";
 export function SettingsPage({
   settings,
   onSave,
@@ -32,6 +30,7 @@ export function SettingsPage({
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleteError, setDeleteError] = useState("");
   async function save(e: React.FormEvent) {
     e.preventDefault();
     setError("");
@@ -54,14 +53,14 @@ export function SettingsPage({
   }
   async function remove() {
     setBusy(true);
-    setError("");
+    setDeleteError("");
     try {
       await api.deleteSessions();
       onDelete();
       setConfirmDelete(false);
       setMessage("모든 연습 기록을 삭제했어요.");
     } catch (e) {
-      setError(cleanError(e));
+      setDeleteError(cleanError(e));
     } finally {
       setBusy(false);
     }
@@ -255,18 +254,35 @@ export function SettingsPage({
           <button
             className="text-button danger-text"
             disabled={busy}
-            onClick={() => setConfirmDelete(true)}
+            onClick={() => {
+              setDeleteError("");
+              setConfirmDelete(true);
+            }}
           >
             <Trash2 size={16} />
             모든 연습 기록 삭제
           </button>
         </div>
-        {confirmDelete && (
-          <div className="delete-confirm" role="alert">
-            <p>
-              저장한 문장·메모·점수를 모두 삭제해요. 삭제한 기록은 되돌릴 수
-              없어요.
-            </p>
+        <Dialog
+          open={confirmDelete}
+          onClose={() => setConfirmDelete(false)}
+          title="연습 기록을 삭제할까요?"
+          closeLabel="삭제 확인 닫기"
+          initialFocus="[data-safe-cancel]"
+          className="delete-dialog"
+          dismissible={!busy}
+        >
+          <p>저장한 문장·메모·점수를 모두 삭제해요. 되돌릴 수 없어요.</p>
+          <div className="dialog-actions">
+            <button
+              type="button"
+              data-safe-cancel
+              className="button secondary"
+              disabled={busy}
+              onClick={() => setConfirmDelete(false)}
+            >
+              취소
+            </button>
             <button
               className="button danger"
               disabled={busy}
@@ -274,22 +290,21 @@ export function SettingsPage({
             >
               기록 모두 삭제하기
             </button>
-            <button
-              className="button secondary"
-              onClick={() => setConfirmDelete(false)}
-            >
-              취소
-            </button>
           </div>
-        )}
+        </Dialog>
       </section>
       <div className="about-line">
         <span className="small-brand">sayday.</span>
-        <span>Version 1.4.0 · Made for a little more confidence.</span>
+        <span>Version 1.5.0</span>
       </div>
       <p className="accent-footnote">
         Voxlect 악센트 분석 모델은 비상업적 이용만 지원해요.
       </p>
+      {deleteError && (
+        <p className="error-message" role="alert">
+          {deleteError}
+        </p>
+      )}
     </>
   );
 }

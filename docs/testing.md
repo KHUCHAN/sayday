@@ -1,4 +1,8 @@
-# Validation evidence — free offline v1.4.0
+# Validation evidence — free offline v1.5.0
+
+## UI / UX refresh (v1.5.0)
+
+Two new actual Electron scenarios cover image loading, keyboard focus containment and return, Escape, custom draft preservation, safe deletion focus, compact dialogs, score/word replay and the exact recording/result surviving model-comparison navigation. Existing recording, real model, voice and journal scenarios are retained. [Flow notes and evidence](ui-v1.5.md). The model weights and backend numerical benchmark remain unchanged.
 
 ## Default Voxlect accent model (v1.4.0)
 

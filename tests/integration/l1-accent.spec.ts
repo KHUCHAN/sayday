@@ -34,8 +34,20 @@ test("both real L1 models: Korean speech, switching, forced native classificatio
     });
     const input = page.getByLabel("악센트 음성 파일 가져오기");
     const model = page.getByLabel("비교할 모델");
-    await expect(button).toBeDisabled();
-    await input.setInputFiles(fixture("korean61"));
+    async function importAudio(name: string) {
+      const back = page.getByRole("button", {
+        name: "악센트 탐색으로 돌아가기",
+      });
+      if (await back.isVisible()) await back.click();
+      await input.setInputFiles(fixture(name));
+      await page
+        .getByRole("button", { name: "다른 모델과 비교", exact: true })
+        .click();
+    }
+    await expect(
+      page.getByRole("button", { name: "다른 모델과 비교", exact: true }),
+    ).toBeDisabled();
+    await importAudio("korean61");
     await button.click();
     await expect(page.locator(".l1-candidates li")).toHaveCount(3, {
       timeout: 60_000,
@@ -76,16 +88,16 @@ test("both real L1 models: Korean speech, switching, forced native classificatio
         targets: v.nodes.map((n) => n.target),
       })),
     ).toEqual([]);
-    await input.setInputFiles(fixture("english173"));
+    await importAudio("english173");
     await expect(page.locator(".l1-candidates li")).toHaveCount(0);
     await button.click();
     await expect(page.locator(".l1-candidates li")).toHaveCount(3);
     await expect(page.locator(".l1-candidates")).not.toContainText("영어 모어");
-    await input.setInputFiles(fixture("noise"));
+    await importAudio("noise");
     await button.click();
     await expect(page.getByRole("alert")).toContainText("소음");
     await expect(page.locator(".l1-candidates li")).toHaveCount(0);
-    await input.setInputFiles(fixture("korean61"));
+    await importAudio("korean61");
     await button.click();
     await expect(page.locator(".l1-candidates li")).toHaveCount(3);
     const errors = await page.evaluate(
@@ -119,9 +131,14 @@ test("both real L1 models: Korean speech, switching, forced native classificatio
       fullPage: true,
       animations: "disabled",
     });
+    await page
+      .getByRole("button", { name: "악센트 탐색으로 돌아가기" })
+      .click();
     await page.getByRole("button", { name: "악센트 녹음 지우기" }).click();
     await expect(page.locator(".l1-candidates li")).toHaveCount(0);
-    await expect(button).toBeDisabled();
+    await expect(
+      page.getByRole("button", { name: "다른 모델과 비교", exact: true }),
+    ).toBeDisabled();
     expect(
       await app.evaluate(() => (globalThis as any).__httpRequests),
     ).toEqual([]);

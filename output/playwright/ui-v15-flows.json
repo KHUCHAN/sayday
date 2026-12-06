@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "actualPronunciationAndAccentModels": true,
+  "wordReplayStoppedBeforeEnd": true,
+  "keyboardAndFocusReturn": true,
+  "customDraftPreserved": true,
+  "comparisonRecordingAndResultPreserved": true,
+  "decorativeImagesLoadedLocally": true,
+  "physicalMicrophoneTested": false
+}
