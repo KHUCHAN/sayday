@@ -61,11 +61,18 @@ test("two actual offline voices: preview, saved selection, restart, cancellation
     expect(rejected).toBe(true);
     await page.evaluate(() => {
       (window as any).__voiceDone = false;
+      (window as any).__voiceError = "";
       const text =
         "A little practice every day helps me speak more clearly. ".repeat(8);
-      void window.sayday!.speak(text, 0.5, "heart").then(() => {
-        (window as any).__voiceDone = true;
-      });
+      void window
+        .sayday!.speak(text, 0.5, "heart")
+        .then(() => {
+          (window as any).__voiceDone = true;
+        })
+        .catch((error) => {
+          (window as any).__voiceError = String(error);
+          (window as any).__voiceDone = true;
+        });
     });
     await page.evaluate(() => window.sayday!.stopSpeaking());
     await expect
@@ -73,6 +80,7 @@ test("two actual offline voices: preview, saved selection, restart, cancellation
         timeout: 20_000,
       })
       .toBe(true);
+    expect(await page.evaluate(() => (window as any).__voiceError)).toBe("");
     await page.evaluate(() =>
       window.sayday!.speak("Kevin and Paul are here.", 1, "serena"),
     );
