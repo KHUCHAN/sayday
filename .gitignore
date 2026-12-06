@@ -1,5 +1,8 @@
 node_modules/
 .venv-model/
+.venv-bench-*/
+benchmarks/vendor/
+benchmarks/cache/
 model-runtime/
 model-cache/
 benchmarks/private/

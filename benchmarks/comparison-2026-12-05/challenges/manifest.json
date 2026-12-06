@@ -1,0 +1,32 @@
+[
+  {
+    "case": "correct",
+    "text": "Could I get a small coffee, please?",
+    "audio": "benchmarks/private/challenges/speech.wav",
+    "audioSha256": "441c40712ae110530182ab0f97b404943c9b02e7c68ea64a3348f4f8adeeb885"
+  },
+  {
+    "case": "wrong-word",
+    "text": "Could I get a small tea, please?",
+    "audio": "benchmarks/private/challenges/speech.wav",
+    "audioSha256": "441c40712ae110530182ab0f97b404943c9b02e7c68ea64a3348f4f8adeeb885"
+  },
+  {
+    "case": "wrong-sentence",
+    "text": "The weather will be sunny tomorrow.",
+    "audio": "benchmarks/private/challenges/speech.wav",
+    "audioSha256": "441c40712ae110530182ab0f97b404943c9b02e7c68ea64a3348f4f8adeeb885"
+  },
+  {
+    "case": "silence",
+    "text": "Could I get a small coffee, please?",
+    "audio": "benchmarks/private/challenges/silence.wav",
+    "audioSha256": "f751fd7094be088dc785125e4a1a0222a17c2bd20469aa31728ca5e515ed5809"
+  },
+  {
+    "case": "noise",
+    "text": "Could I get a small coffee, please?",
+    "audio": "benchmarks/private/challenges/noise.wav",
+    "audioSha256": "7f55817a62c8673bebaab9c57a7c891e48b39094d3318391ec1e4fccecb2f02a"
+  }
+]

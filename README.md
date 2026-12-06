@@ -31,6 +31,12 @@ Real inference on **250 held-out learner recordings / 125 speakers / 1,558 human
 
 The corpus is Mandarin-accented English, including children. Korean-accent quality has **not** been established. This is an in-domain pilot, not a full independent validation. First evaluation in the GUI ranged from about 1.04 to 10.12 seconds across observed launches; first-use preparation is substantially slower than warm model inference. See [methodology, limitations and raw results](docs/performance.md).
 
+Seven open-source model configurations were also run on the same 250 recordings,
+with word-error precision/recall, actual mismatch/noise probes, failure coverage and
+speaker-bootstrap intervals. See the [measured comparison](docs/open-source-comparison.md)
+and [reproduction instructions](benchmarks/comparison-2026-12-05). These experiments
+do not change the engine shipped in v1.1.0.
+
 ## Build and test
 
 Developer requirements: Node 24 LTS, pnpm 11.25.0, Python 3.13, macOS 14+. The distributed app needs none of these tools.

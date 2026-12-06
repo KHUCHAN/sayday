@@ -1,0 +1,846 @@
+{
+  "pronunciada-raw": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 88.54524447246337,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.9669815483536682,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.536,
+        "speech_ratio": 1.237,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 81.20161066758563,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.25861205217343586,
+      "wordFlag": true,
+      "flaggedWords": [
+        "tea"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.344,
+        "speech_ratio": 1.4137,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 52.03992022056043,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.0002469678986031425,
+      "wordFlag": true,
+      "flaggedWords": [
+        "The",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.92,
+        "speech_ratio": 0.9896,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 40.517719356818645,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04346894556367984,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -180.0,
+        "noise_db": -120.0,
+        "speech_db": null,
+        "snr_db": null,
+        "speech_s": 0.0,
+        "speech_share": 0.0,
+        "lead_sil_s": 4.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 0.0,
+        "issues": [
+          "too_short",
+          "mostly_silence"
+        ],
+        "retry_recommended": true
+      }
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 48.363360613249654,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04944469015143991,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -20.0954,
+        "noise_db": -34.4135,
+        "speech_db": -33.982,
+        "snr_db": 0.9563,
+        "speech_s": 4.0,
+        "speech_share": 1.0,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 2.6042,
+        "issues": [
+          "too_noisy"
+        ],
+        "retry_recommended": true
+      }
+    }
+  ],
+  "pronunciada-careful": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 88.54524447246337,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.9669815483536682,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.536,
+        "speech_ratio": 1.237,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 81.20161066758563,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.25861205217343586,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.344,
+        "speech_ratio": 1.4137,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 52.03992022056043,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.0002469678986031425,
+      "wordFlag": true,
+      "flaggedWords": [
+        "The",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.92,
+        "speech_ratio": 0.9896,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 40.517719356818645,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04346894556367984,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -180.0,
+        "noise_db": -120.0,
+        "speech_db": null,
+        "snr_db": null,
+        "speech_s": 0.0,
+        "speech_share": 0.0,
+        "lead_sil_s": 4.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 0.0,
+        "issues": [
+          "too_short",
+          "mostly_silence"
+        ],
+        "retry_recommended": true
+      }
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 48.363360613249654,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04944469015143991,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -20.0954,
+        "noise_db": -34.4135,
+        "speech_db": -33.982,
+        "snr_db": 0.9563,
+        "speech_s": 4.0,
+        "speech_share": 1.0,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 2.6042,
+        "issues": [
+          "too_noisy"
+        ],
+        "retry_recommended": true
+      }
+    }
+  ],
+  "pronunciada-balanced": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 88.54524447246337,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.9669815483536682,
+      "wordFlag": false,
+      "flaggedWords": [
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.536,
+        "speech_ratio": 1.237,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 81.20161066758563,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.25861205217343586,
+      "wordFlag": false,
+      "flaggedWords": [
+        "Could",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.344,
+        "speech_ratio": 1.4137,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 52.03992022056043,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.0002469678986031425,
+      "wordFlag": true,
+      "flaggedWords": [
+        "The",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 2.181,
+        "clipped_share": 0.0,
+        "peak_dbfs": -2.3676,
+        "noise_db": -56.7885,
+        "speech_db": -21.0552,
+        "snr_db": 43.7684,
+        "speech_s": 1.9,
+        "speech_share": 0.8716,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0608,
+        "expected_s": 1.92,
+        "speech_ratio": 0.9896,
+        "issues": [],
+        "retry_recommended": false
+      }
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 40.517719356818645,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04346894556367984,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -180.0,
+        "noise_db": -120.0,
+        "speech_db": null,
+        "snr_db": null,
+        "speech_s": 0.0,
+        "speech_share": 0.0,
+        "lead_sil_s": 4.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 0.0,
+        "issues": [
+          "too_short",
+          "mostly_silence"
+        ],
+        "retry_recommended": true
+      }
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 48.363360613249654,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.04944469015143991,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": {
+        "schema_version": 1,
+        "duration_s": 4.0,
+        "clipped_share": 0.0,
+        "peak_dbfs": -20.0954,
+        "noise_db": -34.4135,
+        "speech_db": -33.982,
+        "snr_db": 0.9563,
+        "speech_s": 4.0,
+        "speech_share": 1.0,
+        "lead_sil_s": 0.0,
+        "trail_sil_s": 0.0,
+        "expected_s": 1.536,
+        "speech_ratio": 2.6042,
+        "issues": [
+          "too_noisy"
+        ],
+        "retry_recommended": true
+      }
+    }
+  ],
+  "openpronounce-student": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 78.7,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 1.0,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 56.0,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.375,
+      "wordFlag": true,
+      "flaggedWords": [
+        "tea"
+      ],
+      "reasons": null
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 13.8,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.08599999999999997,
+      "wordFlag": true,
+      "flaggedWords": [
+        "the",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": [
+        "not said: be, tomorrow"
+      ]
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 44.8,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.878,
+      "wordFlag": true,
+      "flaggedWords": [
+        "i",
+        "get",
+        "a",
+        "small",
+        "coffee"
+      ],
+      "reasons": [
+        "the recording does not match the sentence",
+        "recording silent"
+      ]
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 54.8,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.85,
+      "wordFlag": false,
+      "flaggedWords": [
+        "i"
+      ],
+      "reasons": [
+        "recording noisy"
+      ]
+    }
+  ],
+  "openpronounce-teacher": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 72.7,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.999,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 65.0,
+      "qualityWarning": false,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.908,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": 16.8,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.21699999999999997,
+      "wordFlag": true,
+      "flaggedWords": [
+        "the",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": [
+        "not said: will, tomorrow"
+      ]
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 23.7,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.8180000000000001,
+      "wordFlag": true,
+      "flaggedWords": [
+        "i",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": [
+        "the recording does not match the sentence",
+        "recording silent"
+      ]
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": 38.5,
+      "qualityWarning": true,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.856,
+      "wordFlag": false,
+      "flaggedWords": [
+        "i",
+        "a"
+      ],
+      "reasons": [
+        "not said: i, a",
+        "recording noisy"
+      ]
+    }
+  ],
+  "phonoryx-context": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.9966173768043518,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.37576824426651,
+      "wordFlag": true,
+      "flaggedWords": [
+        "tea"
+      ],
+      "reasons": null
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.29181450605392456,
+      "wordFlag": true,
+      "flaggedWords": [
+        "The",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": null
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": "ValueError('Audio is silent')",
+      "targetWord": null,
+      "wordAcceptabilityOrAccuracy": null,
+      "wordFlag": null,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.5115612149238586,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": null
+    }
+  ],
+  "phonoryx-temporal": [
+    {
+      "case": "correct",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.9988555908203125,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-word",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "tea",
+      "wordAcceptabilityOrAccuracy": 0.9648666977882385,
+      "wordFlag": false,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "wrong-sentence",
+      "audioSeconds": 2.18075,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "tomorrow",
+      "wordAcceptabilityOrAccuracy": 0.2787993252277374,
+      "wordFlag": true,
+      "flaggedWords": [
+        "The",
+        "weather",
+        "will",
+        "be",
+        "sunny",
+        "tomorrow"
+      ],
+      "reasons": null
+    },
+    {
+      "case": "silence",
+      "audioSeconds": 4.0,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": "ValueError('Audio is silent')",
+      "targetWord": null,
+      "wordAcceptabilityOrAccuracy": null,
+      "wordFlag": null,
+      "flaggedWords": [],
+      "reasons": null
+    },
+    {
+      "case": "noise",
+      "audioSeconds": 4.0,
+      "sentenceTotal": null,
+      "qualityWarning": null,
+      "error": null,
+      "targetWord": "coffee",
+      "wordAcceptabilityOrAccuracy": 0.3529576361179352,
+      "wordFlag": true,
+      "flaggedWords": [
+        "Could",
+        "I",
+        "get",
+        "a",
+        "small",
+        "coffee",
+        "please"
+      ],
+      "reasons": null
+    }
+  ]
+}

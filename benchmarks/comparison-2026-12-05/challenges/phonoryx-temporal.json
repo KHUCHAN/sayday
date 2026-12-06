@@ -1,0 +1,673 @@
+{
+  "metadata": {
+    "name": "phonoryx-temporal",
+    "loadMs": 2399.5223749952856,
+    "cpuThreads": 4,
+    "python": "3.12.14",
+    "platform": "macOS-26.7.2-arm64-arm-64bit",
+    "peakRssMBIncludingDataset": 1948.625,
+    "adapter": "Upstream evaluate_release sentence features; CMUdict first variant from text only",
+    "binaryThreshold": "Illustrative score <80, not a validated native error threshold",
+    "sentenceQualityGate": "unavailable"
+  },
+  "records": [
+    {
+      "index": 0,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "Could",
+          "accuracyScore": 99.8950183391571,
+          "acceptability": 0.998950183391571,
+          "errorScore": 0.001049816608428955,
+          "flag": false,
+          "phoneScores": [
+            97.80784606933594,
+            98.09963989257812,
+            97.83822631835938
+          ],
+          "expectedPhones": [
+            "K",
+            "UH1",
+            "D"
+          ],
+          "start": 0.0,
+          "end": 0.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "I",
+          "accuracyScore": 99.91081357002258,
+          "acceptability": 0.9991081357002258,
+          "errorScore": 0.0008918642997741699,
+          "flag": false,
+          "phoneScores": [
+            94.5716323852539
+          ],
+          "expectedPhones": [
+            "AY1"
+          ],
+          "start": 0.24,
+          "end": 0.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "accuracyScore": 99.9377191066742,
+          "acceptability": 0.9993771910667419,
+          "errorScore": 0.0006228089332580566,
+          "flag": false,
+          "phoneScores": [
+            98.26844024658203,
+            97.23368835449219,
+            98.56001281738281
+          ],
+          "expectedPhones": [
+            "G",
+            "EH1",
+            "T"
+          ],
+          "start": 0.36,
+          "end": 0.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "accuracyScore": 99.78652596473694,
+          "acceptability": 0.9978652596473694,
+          "errorScore": 0.0021347403526306152,
+          "flag": false,
+          "phoneScores": [
+            95.79766845703125
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 0.54,
+          "end": 0.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "accuracyScore": 99.59867596626282,
+          "acceptability": 0.9959867596626282,
+          "errorScore": 0.004013240337371826,
+          "flag": false,
+          "phoneScores": [
+            98.67770385742188,
+            97.86720275878906,
+            95.89947509765625,
+            96.4694595336914
+          ],
+          "expectedPhones": [
+            "S",
+            "M",
+            "AO1",
+            "L"
+          ],
+          "start": 0.6,
+          "end": 1.02,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "coffee",
+          "accuracyScore": 99.88555908203125,
+          "acceptability": 0.9988555908203125,
+          "errorScore": 0.0011444091796875,
+          "flag": false,
+          "phoneScores": [
+            98.53062438964844,
+            95.06202697753906,
+            99.04166412353516,
+            96.40020751953125
+          ],
+          "expectedPhones": [
+            "K",
+            "AA1",
+            "F",
+            "IY0"
+          ],
+          "start": 1.02,
+          "end": 1.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "accuracyScore": 81.23680353164673,
+          "acceptability": 0.8123680353164673,
+          "errorScore": 0.18763196468353271,
+          "flag": false,
+          "phoneScores": [
+            92.6385726928711,
+            97.21597290039062,
+            86.1108627319336,
+            77.69832611083984
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 1.62,
+          "end": 1.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 480.03120900830254,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 1,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small tea, please?",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "Could",
+          "accuracyScore": 99.8950183391571,
+          "acceptability": 0.998950183391571,
+          "errorScore": 0.001049816608428955,
+          "flag": false,
+          "phoneScores": [
+            97.80784606933594,
+            98.09963989257812,
+            97.83822631835938
+          ],
+          "expectedPhones": [
+            "K",
+            "UH1",
+            "D"
+          ],
+          "start": 0.0,
+          "end": 0.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "I",
+          "accuracyScore": 99.91081357002258,
+          "acceptability": 0.9991081357002258,
+          "errorScore": 0.0008918642997741699,
+          "flag": false,
+          "phoneScores": [
+            94.5716323852539
+          ],
+          "expectedPhones": [
+            "AY1"
+          ],
+          "start": 0.24,
+          "end": 0.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "accuracyScore": 99.9377191066742,
+          "acceptability": 0.9993771910667419,
+          "errorScore": 0.0006228089332580566,
+          "flag": false,
+          "phoneScores": [
+            98.26844024658203,
+            97.23368835449219,
+            98.56001281738281
+          ],
+          "expectedPhones": [
+            "G",
+            "EH1",
+            "T"
+          ],
+          "start": 0.36,
+          "end": 0.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "accuracyScore": 99.78652596473694,
+          "acceptability": 0.9978652596473694,
+          "errorScore": 0.0021347403526306152,
+          "flag": false,
+          "phoneScores": [
+            95.79766845703125
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 0.54,
+          "end": 0.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "accuracyScore": 99.49309229850769,
+          "acceptability": 0.9949309229850769,
+          "errorScore": 0.005069077014923096,
+          "flag": false,
+          "phoneScores": [
+            98.68321228027344,
+            97.86343383789062,
+            95.88848114013672,
+            95.28360748291016
+          ],
+          "expectedPhones": [
+            "S",
+            "M",
+            "AO1",
+            "L"
+          ],
+          "start": 0.6,
+          "end": 1.2,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "tea",
+          "accuracyScore": 96.48666977882385,
+          "acceptability": 0.9648666977882385,
+          "errorScore": 0.035133302211761475,
+          "flag": false,
+          "phoneScores": [
+            75.17266845703125,
+            89.87471008300781
+          ],
+          "expectedPhones": [
+            "T",
+            "IY1"
+          ],
+          "start": 1.2,
+          "end": 1.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "accuracyScore": 81.23680353164673,
+          "acceptability": 0.8123680353164673,
+          "errorScore": 0.18763196468353271,
+          "flag": false,
+          "phoneScores": [
+            92.6385726928711,
+            97.21597290039062,
+            86.1108627319336,
+            77.69832611083984
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 1.62,
+          "end": 1.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 471.20333299972117,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 2,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "The weather will be sunny tomorrow.",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 6,
+      "words": [
+        {
+          "position": 0,
+          "text": "The",
+          "accuracyScore": 36.898767948150635,
+          "acceptability": 0.36898767948150635,
+          "errorScore": 0.6310123205184937,
+          "flag": true,
+          "phoneScores": [
+            52.10862731933594,
+            17.043476104736328
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 0.0,
+          "end": 0.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "weather",
+          "accuracyScore": 65.7956063747406,
+          "acceptability": 0.657956063747406,
+          "errorScore": 0.342043936252594,
+          "flag": true,
+          "phoneScores": [
+            65.47134399414062,
+            84.9332046508789,
+            53.28459167480469,
+            80.7378921508789
+          ],
+          "expectedPhones": [
+            "W",
+            "EH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 0.3,
+          "end": 0.66,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "will",
+          "accuracyScore": 79.96020317077637,
+          "acceptability": 0.7996020317077637,
+          "errorScore": 0.20039796829223633,
+          "flag": true,
+          "phoneScores": [
+            75.0643310546875,
+            82.45783233642578,
+            93.41653442382812
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "L"
+          ],
+          "start": 0.72,
+          "end": 0.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "be",
+          "accuracyScore": 58.368510007858276,
+          "acceptability": 0.5836851000785828,
+          "errorScore": 0.41631489992141724,
+          "flag": true,
+          "phoneScores": [
+            70.89949798583984,
+            58.627933502197266
+          ],
+          "expectedPhones": [
+            "B",
+            "IY1"
+          ],
+          "start": 0.96,
+          "end": 1.08,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "sunny",
+          "accuracyScore": 69.22937631607056,
+          "acceptability": 0.6922937631607056,
+          "errorScore": 0.30770623683929443,
+          "flag": true,
+          "phoneScores": [
+            68.88407135009766,
+            56.54842758178711,
+            35.11164093017578,
+            81.8813705444336
+          ],
+          "expectedPhones": [
+            "S",
+            "AH1",
+            "N",
+            "IY0"
+          ],
+          "start": 1.08,
+          "end": 1.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "tomorrow",
+          "accuracyScore": 27.879932522773743,
+          "acceptability": 0.2787993252277374,
+          "errorScore": 0.7212006747722626,
+          "flag": true,
+          "phoneScores": [
+            65.90179443359375,
+            44.15229797363281,
+            28.726428985595703,
+            16.9959659576416,
+            4.387528419494629,
+            1.768446922302246
+          ],
+          "expectedPhones": [
+            "T",
+            "AH0",
+            "M",
+            "AA1",
+            "R",
+            "OW2"
+          ],
+          "start": 1.44,
+          "end": 1.92,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 476.64458298822865,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 3,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 4.0,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [],
+      "error": "ValueError('Audio is silent')",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/chan/Desktop/발음 교정 앱/scripts/compare-models.py\", line 170, in run_phonoryx\n    hidden, timing = engine.encoder.extract(str(sample))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/chan/Desktop/발음 교정 앱/.venv-bench-phonoryx/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 120, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/chan/Desktop/발음 교정 앱/benchmarks/vendor/phonoryx/src/sensevoice_pron/encoder.py\", line 56, in extract\n    raise ValueError(\"Audio is silent\")\nValueError: Audio is silent\n"
+    },
+    {
+      "index": 4,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 4.0,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "Could",
+          "accuracyScore": 59.92487668991089,
+          "acceptability": 0.5992487668991089,
+          "errorScore": 0.4007512331008911,
+          "flag": true,
+          "phoneScores": [
+            73.44062042236328,
+            67.7474365234375,
+            42.84733963012695
+          ],
+          "expectedPhones": [
+            "K",
+            "UH1",
+            "D"
+          ],
+          "start": 0.24,
+          "end": 0.42,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "I",
+          "accuracyScore": 40.5292809009552,
+          "acceptability": 0.405292809009552,
+          "errorScore": 0.594707190990448,
+          "flag": true,
+          "phoneScores": [
+            53.306243896484375
+          ],
+          "expectedPhones": [
+            "AY1"
+          ],
+          "start": 1.32,
+          "end": 1.38,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "accuracyScore": 41.64316654205322,
+          "acceptability": 0.4164316654205322,
+          "errorScore": 0.5835683345794678,
+          "flag": true,
+          "phoneScores": [
+            56.13591003417969,
+            39.19349670410156,
+            29.765085220336914
+          ],
+          "expectedPhones": [
+            "G",
+            "EH1",
+            "T"
+          ],
+          "start": 1.62,
+          "end": 1.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "accuracyScore": 59.41067337989807,
+          "acceptability": 0.5941067337989807,
+          "errorScore": 0.4058932662010193,
+          "flag": true,
+          "phoneScores": [
+            63.480567932128906
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 1.98,
+          "end": 2.04,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "accuracyScore": 37.23300397396088,
+          "acceptability": 0.37233003973960876,
+          "errorScore": 0.6276699602603912,
+          "flag": true,
+          "phoneScores": [
+            54.276119232177734,
+            33.500492095947266,
+            37.126461029052734,
+            53.61910629272461
+          ],
+          "expectedPhones": [
+            "S",
+            "M",
+            "AO1",
+            "L"
+          ],
+          "start": 2.16,
+          "end": 2.52,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "coffee",
+          "accuracyScore": 35.29576361179352,
+          "acceptability": 0.3529576361179352,
+          "errorScore": 0.6470423638820648,
+          "flag": true,
+          "phoneScores": [
+            24.026493072509766,
+            40.94806671142578,
+            41.350406646728516,
+            41.76433563232422
+          ],
+          "expectedPhones": [
+            "K",
+            "AA1",
+            "F",
+            "IY0"
+          ],
+          "start": 2.52,
+          "end": 3.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "accuracyScore": 38.61302137374878,
+          "acceptability": 0.3861302137374878,
+          "errorScore": 0.6138697862625122,
+          "flag": true,
+          "phoneScores": [
+            54.13483428955078,
+            60.85771179199219,
+            51.4787483215332,
+            36.45771026611328
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 3.48,
+          "end": 3.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 487.4821669945959,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    }
+  ]
+}

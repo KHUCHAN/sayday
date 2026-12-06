@@ -1,0 +1,5 @@
+{
+  "speechAudioSeconds": 2.18075,
+  "inputValidation": "speech >1 sec, peak >.01; all inputs nonempty",
+  "discardedAttempt": "Initial sandbox-restricted macOS TTS generated an empty file. Those probe results were invalidated; regenerated via host speech service and reran all engines."
+}

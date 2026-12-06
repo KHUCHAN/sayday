@@ -1,5 +1,9 @@
 # Measured offline pronunciation performance
 
+For the later seven-configuration experiment, see the
+[open-source comparison](open-source-comparison.md). This page describes the engine
+actually shipped in Sayday v1.1.0.
+
 These are our actual model outputs, not fixtures or an upstream headline. Engine: Pronunciada 1.1.7 + ZIPA q4, CPU, 4 threads, nativeness adjustment disabled. All raw derived outputs and source/model hashes are in [benchmarks/local-1.1.7](../benchmarks/local-1.1.7).
 
 ## Human-scored learner speech

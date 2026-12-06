@@ -1,0 +1,1893 @@
+{
+  "protocol": "protocol.md",
+  "humanErrorThreshold": "word accuracy <8/10",
+  "commonWordCount": 1546,
+  "models": {
+    "pronunciada-raw": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1558,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 1.0,
+      "wordScoreVsHumanAccuracyPearson": 0.5772520150903754,
+      "wordErrorDetection": {
+        "tp": 84,
+        "fp": 109,
+        "fn": 51,
+        "tn": 1314,
+        "precision": 0.43523316062176165,
+        "recall": 0.6222222222222222,
+        "f1": 0.5121951219512195,
+        "falsePositiveRate": 0.07659873506676036,
+        "flaggedWords": 193,
+        "humanBadWords": 135,
+        "rocAuc": 0.9053798703833841
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.3101419983416252,
+          0.5555555555555556
+        ],
+        "recall": [
+          0.5044174650771593,
+          0.7290648785791951
+        ],
+        "f1": [
+          0.3917919799498747,
+          0.6158250039044196
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 117.38037498435006,
+        "warmP50": 52.165708009852096,
+        "warmP95": 81.54846681281924
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1552,
+        "detection": {
+          "tp": 80,
+          "fp": 109,
+          "fn": 49,
+          "tn": 1314,
+          "precision": 0.42328042328042326,
+          "recall": 0.6201550387596899,
+          "f1": 0.5031446540880503,
+          "falsePositiveRate": 0.07659873506676036,
+          "flaggedWords": 189,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "pronunciada-careful": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1558,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 1.0,
+      "wordScoreVsHumanAccuracyPearson": 0.5772520150903754,
+      "wordErrorDetection": {
+        "tp": 88,
+        "fp": 105,
+        "fn": 47,
+        "tn": 1318,
+        "precision": 0.45595854922279794,
+        "recall": 0.6518518518518519,
+        "f1": 0.5365853658536586,
+        "falsePositiveRate": 0.07378777231201687,
+        "flaggedWords": 193,
+        "humanBadWords": 135,
+        "rocAuc": 0.9053798703833841
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.33543010752688174,
+          0.5635364968630021
+        ],
+        "recall": [
+          0.5303030303030303,
+          0.7590383431536364
+        ],
+        "f1": [
+          0.41778704196718136,
+          0.6350342027174761
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 118.8784999831114,
+        "warmP50": 52.409500000067055,
+        "warmP95": 82.33369960798882
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1552,
+        "detection": {
+          "tp": 84,
+          "fp": 105,
+          "fn": 45,
+          "tn": 1318,
+          "precision": 0.4444444444444444,
+          "recall": 0.6511627906976745,
+          "f1": 0.5283018867924528,
+          "falsePositiveRate": 0.07378777231201687,
+          "flaggedWords": 189,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "pronunciada-balanced": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1558,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 1.0,
+      "wordScoreVsHumanAccuracyPearson": 0.5772520150903754,
+      "wordErrorDetection": {
+        "tp": 104,
+        "fp": 226,
+        "fn": 31,
+        "tn": 1197,
+        "precision": 0.3151515151515151,
+        "recall": 0.7703703703703704,
+        "f1": 0.44731182795698926,
+        "falsePositiveRate": 0.15881939564300773,
+        "flaggedWords": 330,
+        "humanBadWords": 135,
+        "rocAuc": 0.9053798703833841
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.2296896114864865,
+          0.400538199150628
+        ],
+        "recall": [
+          0.676923076923077,
+          0.8560015151515151
+        ],
+        "f1": [
+          0.3484791949344188,
+          0.536496505273072
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 121.60108398529701,
+        "warmP50": 52.382249996298924,
+        "warmP95": 82.37011681194417
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1552,
+        "detection": {
+          "tp": 100,
+          "fp": 226,
+          "fn": 29,
+          "tn": 1197,
+          "precision": 0.3067484662576687,
+          "recall": 0.7751937984496124,
+          "f1": 0.43956043956043955,
+          "falsePositiveRate": 0.15881939564300773,
+          "flaggedWords": 326,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "openpronounce-student": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1558,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 1.0,
+      "wordScoreVsHumanAccuracyPearson": 0.6576522951363378,
+      "wordErrorDetection": {
+        "tp": 57,
+        "fp": 29,
+        "fn": 78,
+        "tn": 1394,
+        "precision": 0.6627906976744186,
+        "recall": 0.4222222222222222,
+        "f1": 0.5158371040723982,
+        "falsePositiveRate": 0.020379479971890373,
+        "flaggedWords": 86,
+        "humanBadWords": 135,
+        "rocAuc": 0.8804403841649098
+      },
+      "sentenceTotalPearson": 0.826354948820204,
+      "sentenceTotalSpearman": 0.7057169071178188,
+      "sentenceMAEOutOf100": 6.8764,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.48682383040935673,
+          0.7795393700787401
+        ],
+        "recall": [
+          0.27356346483704974,
+          0.5472002434570905
+        ],
+        "f1": [
+          0.3567135774828083,
+          0.632662422767272
+        ],
+        "sentencePearson": [
+          0.7389976190357035,
+          0.8825143822971363
+        ]
+      },
+      "latencyMs": {
+        "load": 5195.122792007169,
+        "first": 5053.347708977526,
+        "warmP50": 107.82466700766236,
+        "warmP95": 158.11974100070074
+      },
+      "peakRssMBIncludingDataset": 2156.03125,
+      "recordingsWithQualityWarnings": 6,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 244,
+        "wordsAvailable": 1524,
+        "detection": {
+          "tp": 37,
+          "fp": 24,
+          "fn": 78,
+          "tn": 1385,
+          "precision": 0.6065573770491803,
+          "recall": 0.3217391304347826,
+          "f1": 0.42045454545454547,
+          "falsePositiveRate": 0.017033356990773598,
+          "flaggedWords": 61,
+          "humanBadWords": 115
+        }
+      }
+    },
+    "openpronounce-teacher": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1558,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 1.0,
+      "wordScoreVsHumanAccuracyPearson": 0.6383707469433106,
+      "wordErrorDetection": {
+        "tp": 60,
+        "fp": 29,
+        "fn": 75,
+        "tn": 1394,
+        "precision": 0.6741573033707865,
+        "recall": 0.4444444444444444,
+        "f1": 0.5357142857142857,
+        "falsePositiveRate": 0.020379479971890373,
+        "flaggedWords": 89,
+        "humanBadWords": 135,
+        "rocAuc": 0.8856224460581453
+      },
+      "sentenceTotalPearson": 0.8139235769460726,
+      "sentenceTotalSpearman": 0.7109043212132282,
+      "sentenceMAEOutOf100": 6.8772,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.5066506024096386,
+          0.7894899285250162
+        ],
+        "recall": [
+          0.2966931216931217,
+          0.5614568188426865
+        ],
+        "f1": [
+          0.3837087453000975,
+          0.6413825634352635
+        ],
+        "sentencePearson": [
+          0.7293357761688221,
+          0.87163192457994
+        ]
+      },
+      "latencyMs": {
+        "load": 2046.6757499962114,
+        "first": 1972.3154999956023,
+        "warmP50": 206.96829099324532,
+        "warmP95": 331.4382166019641
+      },
+      "peakRssMBIncludingDataset": 4108.984375,
+      "recordingsWithQualityWarnings": 7,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 243,
+        "wordsAvailable": 1519,
+        "detection": {
+          "tp": 38,
+          "fp": 23,
+          "fn": 73,
+          "tn": 1385,
+          "precision": 0.6229508196721312,
+          "recall": 0.34234234234234234,
+          "f1": 0.4418604651162791,
+          "falsePositiveRate": 0.016335227272727272,
+          "flaggedWords": 61,
+          "humanBadWords": 111
+        }
+      }
+    },
+    "phonoryx-context": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 248,
+      "failedRecordings": 2,
+      "failureTypes": [
+        "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+        "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+      ],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.7089985562022441,
+      "wordErrorDetection": {
+        "tp": 86,
+        "fp": 46,
+        "fn": 49,
+        "tn": 1365,
+        "precision": 0.6515151515151515,
+        "recall": 0.6370370370370371,
+        "f1": 0.6441947565543071,
+        "falsePositiveRate": 0.03260099220411056,
+        "flaggedWords": 132,
+        "humanBadWords": 135,
+        "rocAuc": 0.9298422447961782
+      },
+      "sentenceTotalPearson": null,
+      "sentenceTotalSpearman": null,
+      "sentenceMAEOutOf100": null,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.5071225135623869,
+          0.7633390494855462
+        ],
+        "recall": [
+          0.5206548321808062,
+          0.7337313895781638
+        ],
+        "f1": [
+          0.5262767066180302,
+          0.7303908947568009
+        ],
+        "sentencePearson": null
+      },
+      "latencyMs": {
+        "load": 28079.23158298945,
+        "first": 926.3860000064597,
+        "warmP50": 605.6112910155207,
+        "warmP95": 764.5293375069741
+      },
+      "peakRssMBIncludingDataset": 2644.234375,
+      "recordingsWithQualityWarnings": null,
+      "afterNativeQualityGate": null
+    },
+    "phonoryx-temporal": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 248,
+      "failedRecordings": 2,
+      "failureTypes": [
+        "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+        "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+      ],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.720073878917521,
+      "wordErrorDetection": {
+        "tp": 99,
+        "fp": 75,
+        "fn": 36,
+        "tn": 1336,
+        "precision": 0.5689655172413793,
+        "recall": 0.7333333333333333,
+        "f1": 0.6407766990291263,
+        "falsePositiveRate": 0.05315379163713678,
+        "flaggedWords": 174,
+        "humanBadWords": 135,
+        "rocAuc": 0.9422421712995774
+      },
+      "sentenceTotalPearson": null,
+      "sentenceTotalSpearman": null,
+      "sentenceMAEOutOf100": null,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.4620930045132173,
+          0.6567304323453156
+        ],
+        "recall": [
+          0.6333256880733945,
+          0.8109494195688225
+        ],
+        "f1": [
+          0.5413489606368863,
+          0.716255416893604
+        ],
+        "sentencePearson": null
+      },
+      "latencyMs": {
+        "load": 28079.23158298945,
+        "first": 515.7220000110101,
+        "warmP50": 497.4880829977337,
+        "warmP95": 576.0250671039103
+      },
+      "peakRssMBIncludingDataset": 2644.234375,
+      "recordingsWithQualityWarnings": null,
+      "afterNativeQualityGate": null
+    }
+  },
+  "commonMatchedWords": {
+    "pronunciada-raw": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.5848999770954032,
+      "wordErrorDetection": {
+        "tp": 84,
+        "fp": 105,
+        "fn": 51,
+        "tn": 1306,
+        "precision": 0.4444444444444444,
+        "recall": 0.6222222222222222,
+        "f1": 0.5185185185185185,
+        "falsePositiveRate": 0.0744153082919915,
+        "flaggedWords": 189,
+        "humanBadWords": 135,
+        "rocAuc": 0.9072052917552563
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.3193628946776732,
+          0.5614231474207907
+        ],
+        "recall": [
+          0.5044174650771593,
+          0.7290648785791951
+        ],
+        "f1": [
+          0.3999250936329588,
+          0.621628344762673
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 117.38037498435006,
+        "warmP50": 52.165708009852096,
+        "warmP95": 81.54846681281924
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1540,
+        "detection": {
+          "tp": 80,
+          "fp": 105,
+          "fn": 49,
+          "tn": 1306,
+          "precision": 0.43243243243243246,
+          "recall": 0.6201550387596899,
+          "f1": 0.5095541401273885,
+          "falsePositiveRate": 0.0744153082919915,
+          "flaggedWords": 185,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "pronunciada-careful": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.5848999770954032,
+      "wordErrorDetection": {
+        "tp": 88,
+        "fp": 102,
+        "fn": 47,
+        "tn": 1309,
+        "precision": 0.4631578947368421,
+        "recall": 0.6518518518518519,
+        "f1": 0.5415384615384615,
+        "falsePositiveRate": 0.07228915662650602,
+        "flaggedWords": 190,
+        "humanBadWords": 135,
+        "rocAuc": 0.9072052917552563
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.3422818791946309,
+          0.5707925636007827
+        ],
+        "recall": [
+          0.5303030303030303,
+          0.7590383431536364
+        ],
+        "f1": [
+          0.4225160486729903,
+          0.6404274128907539
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 118.8784999831114,
+        "warmP50": 52.409500000067055,
+        "warmP95": 82.33369960798882
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1540,
+        "detection": {
+          "tp": 84,
+          "fp": 102,
+          "fn": 45,
+          "tn": 1309,
+          "precision": 0.45161290322580644,
+          "recall": 0.6511627906976745,
+          "f1": 0.5333333333333333,
+          "falsePositiveRate": 0.07228915662650602,
+          "flaggedWords": 186,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "pronunciada-balanced": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.5848999770954032,
+      "wordErrorDetection": {
+        "tp": 104,
+        "fp": 220,
+        "fn": 31,
+        "tn": 1191,
+        "precision": 0.32098765432098764,
+        "recall": 0.7703703703703704,
+        "f1": 0.4531590413943355,
+        "falsePositiveRate": 0.1559177888022679,
+        "flaggedWords": 324,
+        "humanBadWords": 135,
+        "rocAuc": 0.9072052917552563
+      },
+      "sentenceTotalPearson": 0.8003902073377298,
+      "sentenceTotalSpearman": 0.7662474216858024,
+      "sentenceMAEOutOf100": 6.980242872941569,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.2344800646551724,
+          0.40634005763688763
+        ],
+        "recall": [
+          0.676923076923077,
+          0.8560015151515151
+        ],
+        "f1": [
+          0.35420689754337026,
+          0.5424599692290157
+        ],
+        "sentencePearson": [
+          0.7418889818174064,
+          0.8504748625920179
+        ]
+      },
+      "latencyMs": {
+        "load": 445.41137499618344,
+        "first": 121.60108398529701,
+        "warmP50": 52.382249996298924,
+        "warmP95": 82.37011681194417
+      },
+      "peakRssMBIncludingDataset": 1565.625,
+      "recordingsWithQualityWarnings": 1,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 249,
+        "wordsAvailable": 1540,
+        "detection": {
+          "tp": 100,
+          "fp": 220,
+          "fn": 29,
+          "tn": 1191,
+          "precision": 0.3125,
+          "recall": 0.7751937984496124,
+          "f1": 0.44543429844098,
+          "falsePositiveRate": 0.1559177888022679,
+          "flaggedWords": 320,
+          "humanBadWords": 129
+        }
+      }
+    },
+    "openpronounce-student": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.6574670700740256,
+      "wordErrorDetection": {
+        "tp": 57,
+        "fp": 29,
+        "fn": 78,
+        "tn": 1382,
+        "precision": 0.6627906976744186,
+        "recall": 0.4222222222222222,
+        "f1": 0.5158371040723982,
+        "falsePositiveRate": 0.020552799433026223,
+        "flaggedWords": 86,
+        "humanBadWords": 135,
+        "rocAuc": 0.8806310208152873
+      },
+      "sentenceTotalPearson": 0.826354948820204,
+      "sentenceTotalSpearman": 0.7057169071178188,
+      "sentenceMAEOutOf100": 6.8764,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.48682383040935673,
+          0.7795393700787401
+        ],
+        "recall": [
+          0.27356346483704974,
+          0.5472002434570905
+        ],
+        "f1": [
+          0.3567135774828083,
+          0.632662422767272
+        ],
+        "sentencePearson": [
+          0.7389976190357035,
+          0.8825143822971363
+        ]
+      },
+      "latencyMs": {
+        "load": 5195.122792007169,
+        "first": 5053.347708977526,
+        "warmP50": 107.82466700766236,
+        "warmP95": 158.11974100070074
+      },
+      "peakRssMBIncludingDataset": 2156.03125,
+      "recordingsWithQualityWarnings": 6,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 244,
+        "wordsAvailable": 1512,
+        "detection": {
+          "tp": 37,
+          "fp": 24,
+          "fn": 78,
+          "tn": 1373,
+          "precision": 0.6065573770491803,
+          "recall": 0.3217391304347826,
+          "f1": 0.42045454545454547,
+          "falsePositiveRate": 0.01717967072297781,
+          "flaggedWords": 61,
+          "humanBadWords": 115
+        }
+      }
+    },
+    "openpronounce-teacher": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 250,
+      "failedRecordings": 0,
+      "failureTypes": [],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.6387078655618956,
+      "wordErrorDetection": {
+        "tp": 60,
+        "fp": 29,
+        "fn": 75,
+        "tn": 1382,
+        "precision": 0.6741573033707865,
+        "recall": 0.4444444444444444,
+        "f1": 0.5357142857142857,
+        "falsePositiveRate": 0.020552799433026223,
+        "flaggedWords": 89,
+        "humanBadWords": 135,
+        "rocAuc": 0.886413628369688
+      },
+      "sentenceTotalPearson": 0.8139235769460726,
+      "sentenceTotalSpearman": 0.7109043212132282,
+      "sentenceMAEOutOf100": 6.8772,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.5066506024096386,
+          0.7894899285250162
+        ],
+        "recall": [
+          0.2966931216931217,
+          0.5614568188426865
+        ],
+        "f1": [
+          0.3837087453000975,
+          0.6413825634352635
+        ],
+        "sentencePearson": [
+          0.7293357761688221,
+          0.87163192457994
+        ]
+      },
+      "latencyMs": {
+        "load": 2046.6757499962114,
+        "first": 1972.3154999956023,
+        "warmP50": 206.96829099324532,
+        "warmP95": 331.4382166019641
+      },
+      "peakRssMBIncludingDataset": 4108.984375,
+      "recordingsWithQualityWarnings": 7,
+      "afterNativeQualityGate": {
+        "recordingsAvailable": 243,
+        "wordsAvailable": 1507,
+        "detection": {
+          "tp": 38,
+          "fp": 23,
+          "fn": 73,
+          "tn": 1373,
+          "precision": 0.6229508196721312,
+          "recall": 0.34234234234234234,
+          "f1": 0.4418604651162791,
+          "falsePositiveRate": 0.0164756446991404,
+          "flaggedWords": 61,
+          "humanBadWords": 111
+        }
+      }
+    },
+    "phonoryx-context": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 248,
+      "failedRecordings": 2,
+      "failureTypes": [
+        "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+        "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+      ],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.7089985562022441,
+      "wordErrorDetection": {
+        "tp": 86,
+        "fp": 46,
+        "fn": 49,
+        "tn": 1365,
+        "precision": 0.6515151515151515,
+        "recall": 0.6370370370370371,
+        "f1": 0.6441947565543071,
+        "falsePositiveRate": 0.03260099220411056,
+        "flaggedWords": 132,
+        "humanBadWords": 135,
+        "rocAuc": 0.9298422447961782
+      },
+      "sentenceTotalPearson": null,
+      "sentenceTotalSpearman": null,
+      "sentenceMAEOutOf100": null,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.5071225135623869,
+          0.7633390494855462
+        ],
+        "recall": [
+          0.5206548321808062,
+          0.7337313895781638
+        ],
+        "f1": [
+          0.5262767066180302,
+          0.7303908947568009
+        ],
+        "sentencePearson": null
+      },
+      "latencyMs": {
+        "load": 28079.23158298945,
+        "first": 926.3860000064597,
+        "warmP50": 605.6112910155207,
+        "warmP95": 764.5293375069741
+      },
+      "peakRssMBIncludingDataset": 2644.234375,
+      "recordingsWithQualityWarnings": null,
+      "afterNativeQualityGate": null
+    },
+    "phonoryx-temporal": {
+      "attemptedRecordings": 250,
+      "successfulRecordings": 248,
+      "failedRecordings": 2,
+      "failureTypes": [
+        "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+        "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+      ],
+      "wordsEvaluated": 1546,
+      "humanWordsTotal": 1558,
+      "wordCoverage": 0.9922978177150192,
+      "wordScoreVsHumanAccuracyPearson": 0.720073878917521,
+      "wordErrorDetection": {
+        "tp": 99,
+        "fp": 75,
+        "fn": 36,
+        "tn": 1336,
+        "precision": 0.5689655172413793,
+        "recall": 0.7333333333333333,
+        "f1": 0.6407766990291263,
+        "falsePositiveRate": 0.05315379163713678,
+        "flaggedWords": 174,
+        "humanBadWords": 135,
+        "rocAuc": 0.9422421712995774
+      },
+      "sentenceTotalPearson": null,
+      "sentenceTotalSpearman": null,
+      "sentenceMAEOutOf100": null,
+      "speakerClusterBootstrap95CI": {
+        "precision": [
+          0.4620930045132173,
+          0.6567304323453156
+        ],
+        "recall": [
+          0.6333256880733945,
+          0.8109494195688225
+        ],
+        "f1": [
+          0.5413489606368863,
+          0.716255416893604
+        ],
+        "sentencePearson": null
+      },
+      "latencyMs": {
+        "load": 28079.23158298945,
+        "first": 515.7220000110101,
+        "warmP50": 497.4880829977337,
+        "warmP95": 576.0250671039103
+      },
+      "peakRssMBIncludingDataset": 2644.234375,
+      "recordingsWithQualityWarnings": null,
+      "afterNativeQualityGate": null
+    }
+  },
+  "pairedBootstrapDifferenceVsRaw95CI": {
+    "pronunciada-raw": {
+      "precision": [
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.0,
+        0.0
+      ],
+      "f1": [
+        0.0,
+        0.0
+      ]
+    },
+    "pronunciada-careful": {
+      "precision": [
+        -0.03888339345311059,
+        0.07280496458517786
+      ],
+      "recall": [
+        -0.03922735760971052,
+        0.09482915932544678
+      ],
+      "f1": [
+        -0.03070678066981096,
+        0.07297965528201998
+      ]
+    },
+    "pronunciada-balanced": {
+      "precision": [
+        -0.1874216044896454,
+        -0.06158138921072872
+      ],
+      "recall": [
+        0.08161886376172088,
+        0.22857748184019364
+      ],
+      "f1": [
+        -0.12081608206353205,
+        -0.008162773485586578
+      ]
+    },
+    "openpronounce-student": {
+      "precision": [
+        0.10959340146292808,
+        0.31746811290406607
+      ],
+      "recall": [
+        -0.3265372815792984,
+        -0.098202537593985
+      ],
+      "f1": [
+        -0.109003550630918,
+        0.08571808287097836
+      ]
+    },
+    "openpronounce-teacher": {
+      "precision": [
+        0.13350307189904248,
+        0.32234449981543006
+      ],
+      "recall": [
+        -0.2954625480153649,
+        -0.08460280373831774
+      ],
+      "f1": [
+        -0.07547315718533214,
+        0.09283669218514091
+      ]
+    },
+    "phonoryx-context": {
+      "precision": [
+        0.11513094526297636,
+        0.29738620739077787
+      ],
+      "recall": [
+        -0.0720794807965861,
+        0.10072244725228223
+      ],
+      "f1": [
+        0.05054474421347485,
+        0.2021583647034209
+      ]
+    },
+    "phonoryx-temporal": {
+      "precision": [
+        0.039142887339829395,
+        0.21072771676855623
+      ],
+      "recall": [
+        0.0157449557086615,
+        0.21679841897233193
+      ],
+      "f1": [
+        0.04816215023720342,
+        0.20088062215842803
+      ]
+    }
+  },
+  "descriptiveAgeSubgroups": {
+    "adult": {
+      "pronunciada-raw": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5677256156340635,
+        "wordErrorDetection": {
+          "tp": 51,
+          "fp": 58,
+          "fn": 38,
+          "tn": 697,
+          "precision": 0.46788990825688076,
+          "recall": 0.5730337078651685,
+          "f1": 0.5151515151515151,
+          "falsePositiveRate": 0.07682119205298013,
+          "flaggedWords": 109,
+          "humanBadWords": 89,
+          "rocAuc": 0.8996949177766203
+        },
+        "sentenceTotalPearson": 0.869696430297076,
+        "sentenceTotalSpearman": 0.8688878769820989,
+        "sentenceMAEOutOf100": 6.857650629897158,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.3148015873015873,
+            0.6111111111111112
+          ],
+          "recall": [
+            0.41974313022700116,
+            0.6972477064220184
+          ],
+          "f1": [
+            0.36899864376130204,
+            0.6263477983746746
+          ],
+          "sentencePearson": [
+            0.8119689731186913,
+            0.9165289249618027
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 117.38037498435006,
+          "warmP50": 54.76479200297035,
+          "warmP95": 89.0324589854572
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 0,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 122,
+          "wordsAvailable": 844,
+          "detection": {
+            "tp": 51,
+            "fp": 58,
+            "fn": 38,
+            "tn": 697,
+            "precision": 0.46788990825688076,
+            "recall": 0.5730337078651685,
+            "f1": 0.5151515151515151,
+            "falsePositiveRate": 0.07682119205298013,
+            "flaggedWords": 109,
+            "humanBadWords": 89
+          }
+        }
+      },
+      "pronunciada-careful": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5677256156340635,
+        "wordErrorDetection": {
+          "tp": 58,
+          "fp": 59,
+          "fn": 31,
+          "tn": 696,
+          "precision": 0.49572649572649574,
+          "recall": 0.651685393258427,
+          "f1": 0.5631067961165048,
+          "falsePositiveRate": 0.0781456953642384,
+          "flaggedWords": 117,
+          "humanBadWords": 89,
+          "rocAuc": 0.8996949177766203
+        },
+        "sentenceTotalPearson": 0.869696430297076,
+        "sentenceTotalSpearman": 0.8688878769820989,
+        "sentenceMAEOutOf100": 6.857650629897158,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.356432798452259,
+            0.6153963414634146
+          ],
+          "recall": [
+            0.5070285348454362,
+            0.7777777777777778
+          ],
+          "f1": [
+            0.42944611971855395,
+            0.6640632541023166
+          ],
+          "sentencePearson": [
+            0.8119689731186913,
+            0.9165289249618027
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 118.8784999831114,
+          "warmP50": 55.10820803465322,
+          "warmP95": 90.1438339788001
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 0,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 122,
+          "wordsAvailable": 844,
+          "detection": {
+            "tp": 58,
+            "fp": 59,
+            "fn": 31,
+            "tn": 696,
+            "precision": 0.49572649572649574,
+            "recall": 0.651685393258427,
+            "f1": 0.5631067961165048,
+            "falsePositiveRate": 0.0781456953642384,
+            "flaggedWords": 117,
+            "humanBadWords": 89
+          }
+        }
+      },
+      "pronunciada-balanced": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5677256156340635,
+        "wordErrorDetection": {
+          "tp": 67,
+          "fp": 120,
+          "fn": 22,
+          "tn": 635,
+          "precision": 0.3582887700534759,
+          "recall": 0.7528089887640449,
+          "f1": 0.4855072463768116,
+          "falsePositiveRate": 0.15894039735099338,
+          "flaggedWords": 187,
+          "humanBadWords": 89,
+          "rocAuc": 0.8996949177766203
+        },
+        "sentenceTotalPearson": 0.869696430297076,
+        "sentenceTotalSpearman": 0.8688878769820989,
+        "sentenceMAEOutOf100": 6.857650629897158,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.25471269296740995,
+            0.4626885519212448
+          ],
+          "recall": [
+            0.6219512195121951,
+            0.8658739837398373
+          ],
+          "f1": [
+            0.3700429515418502,
+            0.5870389636753491
+          ],
+          "sentencePearson": [
+            0.8119689731186913,
+            0.9165289249618027
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 121.60108398529701,
+          "warmP50": 55.09945802623406,
+          "warmP95": 90.10150097310543
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 0,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 122,
+          "wordsAvailable": 844,
+          "detection": {
+            "tp": 67,
+            "fp": 120,
+            "fn": 22,
+            "tn": 635,
+            "precision": 0.3582887700534759,
+            "recall": 0.7528089887640449,
+            "f1": 0.4855072463768116,
+            "falsePositiveRate": 0.15894039735099338,
+            "flaggedWords": 187,
+            "humanBadWords": 89
+          }
+        }
+      },
+      "openpronounce-student": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.635374274139793,
+        "wordErrorDetection": {
+          "tp": 36,
+          "fp": 21,
+          "fn": 53,
+          "tn": 734,
+          "precision": 0.631578947368421,
+          "recall": 0.4044943820224719,
+          "f1": 0.4931506849315068,
+          "falsePositiveRate": 0.02781456953642384,
+          "flaggedWords": 57,
+          "humanBadWords": 89,
+          "rocAuc": 0.8692313416176799
+        },
+        "sentenceTotalPearson": 0.8466135911962207,
+        "sentenceTotalSpearman": 0.8382812663450232,
+        "sentenceMAEOutOf100": 7.028688524590163,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.4871621621621621,
+            0.7446862787668258
+          ],
+          "recall": [
+            0.2711776129943503,
+            0.5053823849220732
+          ],
+          "f1": [
+            0.35714285714285715,
+            0.5833333333333334
+          ],
+          "sentencePearson": [
+            0.7715889352819242,
+            0.9034975333869982
+          ]
+        },
+        "latencyMs": {
+          "load": 5195.122792007169,
+          "first": 5053.347708977526,
+          "warmP50": 112.97891597496346,
+          "warmP95": 170.7067920069676
+        },
+        "peakRssMBIncludingDataset": 2156.03125,
+        "recordingsWithQualityWarnings": 2,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 120,
+          "wordsAvailable": 832,
+          "detection": {
+            "tp": 34,
+            "fp": 17,
+            "fn": 53,
+            "tn": 728,
+            "precision": 0.6666666666666666,
+            "recall": 0.39080459770114945,
+            "f1": 0.4927536231884058,
+            "falsePositiveRate": 0.022818791946308724,
+            "flaggedWords": 51,
+            "humanBadWords": 87
+          }
+        }
+      },
+      "openpronounce-teacher": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.6652612998694828,
+        "wordErrorDetection": {
+          "tp": 40,
+          "fp": 18,
+          "fn": 49,
+          "tn": 737,
+          "precision": 0.6896551724137931,
+          "recall": 0.449438202247191,
+          "f1": 0.54421768707483,
+          "falsePositiveRate": 0.02384105960264901,
+          "flaggedWords": 58,
+          "humanBadWords": 89,
+          "rocAuc": 0.8841134012947391
+        },
+        "sentenceTotalPearson": 0.8481102688864319,
+        "sentenceTotalSpearman": 0.8473266159792862,
+        "sentenceMAEOutOf100": 6.675409836065573,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.5333064516129032,
+            0.8101320384111741
+          ],
+          "recall": [
+            0.301547619047619,
+            0.5517241379310345
+          ],
+          "f1": [
+            0.4,
+            0.6320824084350721
+          ],
+          "sentencePearson": [
+            0.7726904525286628,
+            0.9061678393647911
+          ]
+        },
+        "latencyMs": {
+          "load": 2046.6757499962114,
+          "first": 1972.3154999956023,
+          "warmP50": 213.5720000078436,
+          "warmP95": 353.5320419759955
+        },
+        "peakRssMBIncludingDataset": 4108.984375,
+        "recordingsWithQualityWarnings": 2,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 120,
+          "wordsAvailable": 834,
+          "detection": {
+            "tp": 38,
+            "fp": 14,
+            "fn": 49,
+            "tn": 733,
+            "precision": 0.7307692307692307,
+            "recall": 0.4367816091954023,
+            "f1": 0.5467625899280576,
+            "falsePositiveRate": 0.018741633199464525,
+            "flaggedWords": 52,
+            "humanBadWords": 87
+          }
+        }
+      },
+      "phonoryx-context": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.7196926902332385,
+        "wordErrorDetection": {
+          "tp": 54,
+          "fp": 18,
+          "fn": 35,
+          "tn": 737,
+          "precision": 0.75,
+          "recall": 0.6067415730337079,
+          "f1": 0.6708074534161491,
+          "falsePositiveRate": 0.02384105960264901,
+          "flaggedWords": 72,
+          "humanBadWords": 89,
+          "rocAuc": 0.9285512314904383
+        },
+        "sentenceTotalPearson": null,
+        "sentenceTotalSpearman": null,
+        "sentenceMAEOutOf100": null,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.6,
+            0.8591604313380281
+          ],
+          "recall": [
+            0.4852904775771695,
+            0.7108433734939759
+          ],
+          "f1": [
+            0.5490109318063509,
+            0.7630095832065713
+          ],
+          "sentencePearson": null
+        },
+        "latencyMs": {
+          "load": 28079.23158298945,
+          "first": 926.3860000064597,
+          "warmP50": 607.0788330107462,
+          "warmP95": 759.9023329967167
+        },
+        "peakRssMBIncludingDataset": 2644.234375,
+        "recordingsWithQualityWarnings": null,
+        "afterNativeQualityGate": null
+      },
+      "phonoryx-temporal": {
+        "attemptedRecordings": 122,
+        "successfulRecordings": 122,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 844,
+        "humanWordsTotal": 844,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.7250348330660604,
+        "wordErrorDetection": {
+          "tp": 65,
+          "fp": 37,
+          "fn": 24,
+          "tn": 718,
+          "precision": 0.6372549019607843,
+          "recall": 0.7303370786516854,
+          "f1": 0.680628272251309,
+          "falsePositiveRate": 0.04900662251655629,
+          "flaggedWords": 102,
+          "humanBadWords": 89,
+          "rocAuc": 0.9376144058337674
+        },
+        "sentenceTotalPearson": null,
+        "sentenceTotalSpearman": null,
+        "sentenceMAEOutOf100": null,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.5302477017364657,
+            0.7297364864864865
+          ],
+          "recall": [
+            0.6056092368162462,
+            0.8207621648460774
+          ],
+          "f1": [
+            0.577174754775426,
+            0.7548647669184405
+          ],
+          "sentencePearson": null
+        },
+        "latencyMs": {
+          "load": 28079.23158298945,
+          "first": 515.7220000110101,
+          "warmP50": 503.72345800860785,
+          "warmP95": 584.8708339908626
+        },
+        "peakRssMBIncludingDataset": 2644.234375,
+        "recordingsWithQualityWarnings": null,
+        "afterNativeQualityGate": null
+      }
+    },
+    "child": {
+      "pronunciada-raw": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 128,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 714,
+        "humanWordsTotal": 714,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5893423286138684,
+        "wordErrorDetection": {
+          "tp": 33,
+          "fp": 51,
+          "fn": 13,
+          "tn": 617,
+          "precision": 0.39285714285714285,
+          "recall": 0.717391304347826,
+          "f1": 0.5076923076923077,
+          "falsePositiveRate": 0.07634730538922156,
+          "flaggedWords": 84,
+          "humanBadWords": 46,
+          "rocAuc": 0.9194871127310597
+        },
+        "sentenceTotalPearson": 0.6961104459464409,
+        "sentenceTotalSpearman": 0.6006044417998242,
+        "sentenceMAEOutOf100": 7.0970886045932735,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.19402985074626866,
+            0.5686617647058821
+          ],
+          "recall": [
+            0.5,
+            0.8513638638638638
+          ],
+          "f1": [
+            0.2831816663883787,
+            0.6666666666666666
+          ],
+          "sentencePearson": [
+            0.461084259713931,
+            0.8112510564803757
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 44.751458015525714,
+          "warmP50": 50.13762498856522,
+          "warmP95": 70.91022951353803
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 1,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 127,
+          "wordsAvailable": 708,
+          "detection": {
+            "tp": 29,
+            "fp": 51,
+            "fn": 11,
+            "tn": 617,
+            "precision": 0.3625,
+            "recall": 0.725,
+            "f1": 0.48333333333333334,
+            "falsePositiveRate": 0.07634730538922156,
+            "flaggedWords": 80,
+            "humanBadWords": 40
+          }
+        }
+      },
+      "pronunciada-careful": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 128,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 714,
+        "humanWordsTotal": 714,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5893423286138684,
+        "wordErrorDetection": {
+          "tp": 30,
+          "fp": 46,
+          "fn": 16,
+          "tn": 622,
+          "precision": 0.39473684210526316,
+          "recall": 0.6521739130434783,
+          "f1": 0.4918032786885246,
+          "falsePositiveRate": 0.0688622754491018,
+          "flaggedWords": 76,
+          "humanBadWords": 46,
+          "rocAuc": 0.9194871127310597
+        },
+        "sentenceTotalPearson": 0.6961104459464409,
+        "sentenceTotalSpearman": 0.6006044417998242,
+        "sentenceMAEOutOf100": 7.0970886045932735,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.16666666666666666,
+            0.5739269195189639
+          ],
+          "recall": [
+            0.36363636363636365,
+            0.8077054794520547
+          ],
+          "f1": [
+            0.23157894736842105,
+            0.65600625
+          ],
+          "sentencePearson": [
+            0.461084259713931,
+            0.8112510564803757
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 44.97700001229532,
+          "warmP50": 50.497375981649384,
+          "warmP95": 71.31156700488641
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 1,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 127,
+          "wordsAvailable": 708,
+          "detection": {
+            "tp": 26,
+            "fp": 46,
+            "fn": 14,
+            "tn": 622,
+            "precision": 0.3611111111111111,
+            "recall": 0.65,
+            "f1": 0.4642857142857143,
+            "falsePositiveRate": 0.0688622754491018,
+            "flaggedWords": 72,
+            "humanBadWords": 40
+          }
+        }
+      },
+      "pronunciada-balanced": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 128,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 714,
+        "humanWordsTotal": 714,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.5893423286138684,
+        "wordErrorDetection": {
+          "tp": 37,
+          "fp": 106,
+          "fn": 9,
+          "tn": 562,
+          "precision": 0.25874125874125875,
+          "recall": 0.8043478260869565,
+          "f1": 0.3915343915343915,
+          "falsePositiveRate": 0.15868263473053892,
+          "flaggedWords": 143,
+          "humanBadWords": 46,
+          "rocAuc": 0.9194871127310597
+        },
+        "sentenceTotalPearson": 0.6961104459464409,
+        "sentenceTotalSpearman": 0.6006044417998242,
+        "sentenceMAEOutOf100": 7.0970886045932735,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.12657306132481258,
+            0.39375
+          ],
+          "recall": [
+            0.6363636363636364,
+            0.9090909090909091
+          ],
+          "f1": [
+            0.21476510067114093,
+            0.5368220015278837
+          ],
+          "sentencePearson": [
+            0.461084259713931,
+            0.8112510564803757
+          ]
+        },
+        "latencyMs": {
+          "load": 445.41137499618344,
+          "first": 45.42699901503511,
+          "warmP50": 50.639708002563566,
+          "warmP95": 71.27437951567113
+        },
+        "peakRssMBIncludingDataset": 1565.625,
+        "recordingsWithQualityWarnings": 1,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 127,
+          "wordsAvailable": 708,
+          "detection": {
+            "tp": 33,
+            "fp": 106,
+            "fn": 7,
+            "tn": 562,
+            "precision": 0.23741007194244604,
+            "recall": 0.825,
+            "f1": 0.3687150837988827,
+            "falsePositiveRate": 0.15868263473053892,
+            "flaggedWords": 139,
+            "humanBadWords": 40
+          }
+        }
+      },
+      "openpronounce-student": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 128,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 714,
+        "humanWordsTotal": 714,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.6986206031883743,
+        "wordErrorDetection": {
+          "tp": 21,
+          "fp": 8,
+          "fn": 25,
+          "tn": 660,
+          "precision": 0.7241379310344828,
+          "recall": 0.45652173913043476,
+          "f1": 0.56,
+          "falsePositiveRate": 0.011976047904191617,
+          "flaggedWords": 29,
+          "humanBadWords": 46,
+          "rocAuc": 0.894151913564176
+        },
+        "sentenceTotalPearson": 0.7934272733657699,
+        "sentenceTotalSpearman": 0.4829164287787607,
+        "sentenceMAEOutOf100": 6.731250000000001,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.0,
+            0.9167635658914728
+          ],
+          "recall": [
+            0.0,
+            0.7017543859649122
+          ],
+          "f1": [
+            0.0,
+            0.7681438127090299
+          ],
+          "sentencePearson": [
+            0.4255879707368033,
+            0.893280744886705
+          ]
+        },
+        "latencyMs": {
+          "load": 5195.122792007169,
+          "first": 98.59162499196827,
+          "warmP50": 104.14108299301006,
+          "warmP95": 141.36673761240672
+        },
+        "peakRssMBIncludingDataset": 2156.03125,
+        "recordingsWithQualityWarnings": 4,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 124,
+          "wordsAvailable": 692,
+          "detection": {
+            "tp": 3,
+            "fp": 7,
+            "fn": 25,
+            "tn": 657,
+            "precision": 0.3,
+            "recall": 0.10714285714285714,
+            "f1": 0.15789473684210525,
+            "falsePositiveRate": 0.010542168674698794,
+            "flaggedWords": 10,
+            "humanBadWords": 28
+          }
+        }
+      },
+      "openpronounce-teacher": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 128,
+        "failedRecordings": 0,
+        "failureTypes": [],
+        "wordsEvaluated": 714,
+        "humanWordsTotal": 714,
+        "wordCoverage": 1.0,
+        "wordScoreVsHumanAccuracyPearson": 0.6003346204673261,
+        "wordErrorDetection": {
+          "tp": 20,
+          "fp": 11,
+          "fn": 26,
+          "tn": 657,
+          "precision": 0.6451612903225806,
+          "recall": 0.43478260869565216,
+          "f1": 0.5194805194805194,
+          "falsePositiveRate": 0.016467065868263474,
+          "flaggedWords": 31,
+          "humanBadWords": 46,
+          "rocAuc": 0.8843074720124967
+        },
+        "sentenceTotalPearson": 0.7638914199112179,
+        "sentenceTotalSpearman": 0.4959722364264361,
+        "sentenceMAEOutOf100": 7.06953125,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.0,
+            0.8421637426900581
+          ],
+          "recall": [
+            0.0,
+            0.6666666666666666
+          ],
+          "f1": [
+            0.0,
+            0.7299270072992701
+          ],
+          "sentencePearson": [
+            0.4190217839695786,
+            0.8715397157390452
+          ]
+        },
+        "latencyMs": {
+          "load": 2046.6757499962114,
+          "first": 180.93624999164604,
+          "warmP50": 203.38416699087247,
+          "warmP95": 284.3622456945013
+        },
+        "peakRssMBIncludingDataset": 4108.984375,
+        "recordingsWithQualityWarnings": 5,
+        "afterNativeQualityGate": {
+          "recordingsAvailable": 123,
+          "wordsAvailable": 685,
+          "detection": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 24,
+            "tn": 652,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "falsePositiveRate": 0.01361573373676248,
+            "flaggedWords": 9,
+            "humanBadWords": 24
+          }
+        }
+      },
+      "phonoryx-context": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 126,
+        "failedRecordings": 2,
+        "failureTypes": [
+          "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+          "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+        ],
+        "wordsEvaluated": 702,
+        "humanWordsTotal": 714,
+        "wordCoverage": 0.9831932773109243,
+        "wordScoreVsHumanAccuracyPearson": 0.6971002597559253,
+        "wordErrorDetection": {
+          "tp": 32,
+          "fp": 28,
+          "fn": 14,
+          "tn": 628,
+          "precision": 0.5333333333333333,
+          "recall": 0.6956521739130435,
+          "f1": 0.6037735849056604,
+          "falsePositiveRate": 0.042682926829268296,
+          "flaggedWords": 60,
+          "humanBadWords": 46,
+          "rocAuc": 0.9396540296924708
+        },
+        "sentenceTotalPearson": null,
+        "sentenceTotalSpearman": null,
+        "sentenceMAEOutOf100": null,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.2682926829268293,
+            0.7301739926739925
+          ],
+          "recall": [
+            0.4,
+            0.84375
+          ],
+          "f1": [
+            0.3333333333333333,
+            0.7636363636363637
+          ],
+          "sentencePearson": null
+        },
+        "latencyMs": {
+          "load": 28079.23158298945,
+          "first": 610.2751660218928,
+          "warmP50": 598.2035840279423,
+          "warmP95": 801.5472494065762
+        },
+        "peakRssMBIncludingDataset": 2644.234375,
+        "recordingsWithQualityWarnings": null,
+        "afterNativeQualityGate": null
+      },
+      "phonoryx-temporal": {
+        "attemptedRecordings": 128,
+        "successfulRecordings": 126,
+        "failedRecordings": 2,
+        "failureTypes": [
+          "ValueError(\"Word 'dv' is outside CMUdict; supply explicit ARPAbet phones\")",
+          "ValueError(\"Word 'grift' is outside CMUdict; supply explicit ARPAbet phones\")"
+        ],
+        "wordsEvaluated": 702,
+        "humanWordsTotal": 714,
+        "wordCoverage": 0.9831932773109243,
+        "wordScoreVsHumanAccuracyPearson": 0.7155587577637078,
+        "wordErrorDetection": {
+          "tp": 34,
+          "fp": 38,
+          "fn": 12,
+          "tn": 618,
+          "precision": 0.4722222222222222,
+          "recall": 0.7391304347826086,
+          "f1": 0.576271186440678,
+          "falsePositiveRate": 0.057926829268292686,
+          "flaggedWords": 72,
+          "humanBadWords": 46,
+          "rocAuc": 0.9601007423117709
+        },
+        "sentenceTotalPearson": null,
+        "sentenceTotalSpearman": null,
+        "sentenceMAEOutOf100": null,
+        "speakerClusterBootstrap95CI": {
+          "precision": [
+            0.25,
+            0.6428571428571429
+          ],
+          "recall": [
+            0.5142490842490842,
+            0.8732438937421999
+          ],
+          "f1": [
+            0.3372489959839357,
+            0.7230790960451977
+          ],
+          "sentencePearson": null
+        },
+        "latencyMs": {
+          "load": 28079.23158298945,
+          "first": 504.2794169858098,
+          "warmP50": 494.1713339940179,
+          "warmP95": 557.8725498111453
+        },
+        "peakRssMBIncludingDataset": 2644.234375,
+        "recordingsWithQualityWarnings": null,
+        "afterNativeQualityGate": null
+      }
+    }
+  }
+}

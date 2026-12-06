@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "identicalPilotInputs": true,
+  "models": {
+    "pronunciada-raw": {
+      "attempts": 250,
+      "successes": 250,
+      "wordCoverage": 1.0,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "pronunciada-careful": {
+      "attempts": 250,
+      "successes": 250,
+      "wordCoverage": 1.0,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "pronunciada-balanced": {
+      "attempts": 250,
+      "successes": 250,
+      "wordCoverage": 1.0,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "openpronounce-student": {
+      "attempts": 250,
+      "successes": 250,
+      "wordCoverage": 1.0,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "openpronounce-teacher": {
+      "attempts": 250,
+      "successes": 250,
+      "wordCoverage": 1.0,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "phonoryx-context": {
+      "attempts": 250,
+      "successes": 248,
+      "wordCoverage": 0.9922978177150192,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    },
+    "phonoryx-temporal": {
+      "attempts": 250,
+      "successes": 248,
+      "wordCoverage": 0.9922978177150192,
+      "identicalInputOrder": true,
+      "scoreRangesValid": true
+    }
+  },
+  "commonWords": 1546,
+  "headHashesVerified": true,
+  "functionalProbeAudioHashesVerified": true,
+  "functionalConfigurations": 7,
+  "casesPerConfiguration": 5,
+  "baselineScoreNormalizationMatchesPriorBenchmark": true,
+  "limits": "Checks validate experimental integrity, not Korean-accent accuracy or product readiness."
+}

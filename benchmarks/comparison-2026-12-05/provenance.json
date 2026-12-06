@@ -1,0 +1,86 @@
+{
+  "machine": {
+    "chip": "Apple M5 Pro",
+    "memoryGiB": 24,
+    "os": "macOS 26.7.2 arm64"
+  },
+  "sources": {
+    "openpronounce": {
+      "url": "https://github.com/OpenPronounce/OpenPronounce",
+      "commit": "d1be23a959205150433f8282983b7251fa62c9ec"
+    },
+    "phonoryx": {
+      "url": "https://github.com/zhihz/Phonoryx",
+      "commit": "e875968163e20fd411415ae31d90afed6c31f143"
+    }
+  },
+  "models": {
+    "openpronounce-teacher": {
+      "repo": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+      "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+      "sha256": {
+        "config.json": "4609fb49b7e1d28aecb2840da1926c40bd915bc6f1120a940afacf7159bbfb13",
+        "README.md": "81a55816a87034bcf0828d6181fa88abad32a0cbfcebc2ebc8b336664b69ba60",
+        "pytorch_model.bin": "3173bde9e9ce490fa0f989e413c42f25bc1820c020adc1e6b9b87025b3cfcc5e",
+        "vocab.json": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0",
+        "preprocessor_config.json": "a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335"
+      }
+    },
+    "SenseVoiceSmall": {
+      "model_id": "FunAudioLLM/SenseVoiceSmall",
+      "revision": "3847d57b6bdf2dd8875cb1508d2af43d80a16bf7",
+      "downloaded_at": "2026-12-06T00:59:07.005314+00:00",
+      "sha256": {
+        "model.pt": "833ca2dcfdf8ec91bd4f31cfac36d6124e0c459074d5e909aec9cabe6204a3ea",
+        "am.mvn": "29b3c740a2c0cfc6b308126d31d7f265fa2be74f3bb095cd2f143ea970896ae5",
+        "config.yaml": "f71e239ba36705564b5bf2d2ffd07eece07b8e3f2bbf6d2c99d8df856339ac19",
+        "README.md": "6add90487ea3d685b6604ad0932b565fc5cf7e9daaf8aebc674de49da4560958",
+        "configuration.json": "02810a7f8e9e8aee10370a265f7e799728ce25b4c00cdbf4602b303ee395a38e",
+        "README_zh.md": "e1c1fd67870bc40603523a4162043ea3a3933e0082339fe43a2c60f799c4bfed",
+        "chn_jpn_yue_eng_ko_spectok.bpe.model": "aa87f86064c3730d799ddf7af3c04659151102cba548bce325cf06ba4da4e6a8"
+      }
+    },
+    "openpronounce-student": {
+      "repo": "OpenPronounce/wav2vec2-base-phones-en",
+      "revision": "2e12ec2f203c8bf6019647add921482fa593da21",
+      "sha256": {
+        "model.safetensors": "8143feb71b594346ef4de2688d80812cafda4086f84f61c4cafc775e37fc238a",
+        "config.json": "8b68797d91c35c64dca574c663a031ee94dcab478d5ce17beca23d857f674b2a",
+        "hidden_projection.safetensors": "b788176f8be10b984649ec3abfa69c846595e081eb6a1e69917de132fb8295e1",
+        "README.md": "566d1ee98234b991595de13360948b2e428cbc9e8217559fa7579ee74781abfe",
+        "vocab.json": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0",
+        "preprocessor_config.json": "a2254a5b58f72cd4de3632f8eee64f3f098b7c1402128d2f419e7d00ae13e335"
+      }
+    },
+    "pronunciada": {
+      "engine": "Pronunciada",
+      "engineVersion": "1.1.7",
+      "backbone": "ZIPA small q4",
+      "sourceUrl": "https://huggingface.co/kimitonatsu/pronunciada/resolve/5859863ba5b627e5690c5ac707be723af2ea2f7f/zipa-small-crctc-500k/model.q4.onnx",
+      "downloadSha256": "17156f4e9342140d795fc24f65637a51109a0c5f4958771801f5fbfa4dc042d5",
+      "device": "cpu",
+      "threads": 4,
+      "nativenessAdjustment": false,
+      "loadSeconds": 0.347
+    },
+    "phonoryx-heads": {
+      "status": "research_preview_not_production",
+      "base_model": "FunAudioLLM/SenseVoiceSmall",
+      "base_revision": "3847d57b6bdf2dd8875cb1508d2af43d80a16bf7",
+      "weight_terms": "FunASR Model Open Source License Agreement 1.1; see MODEL_LICENSE.md and licenses/FunASR-MODEL_LICENSE",
+      "files": {
+        "context-v1.pt": "ce579e4fc729374476b8d295a1938d7a7b1e51664cb85ba56e85dec67dc64de5",
+        "pilot-phone.pt": "b66ef64023e5e2e131f12db400d71f368ea217f8205974eb79d7e6bf09c88aaa",
+        "temporal-v2b.pt": "7441047d79c0085c9c6800e46516d9419e58249c678af5b552ecf8aec58b1d25"
+      }
+    }
+  },
+  "dataset": {
+    "dataset": "mispeech/speechocean762",
+    "split": "test",
+    "datasetSha256": "c951056c8bbc52f776b571c0d02f46b6753f49774a8526f130fcf89400736e98",
+    "seed": 20261205
+  },
+  "selectionFrom": "benchmarks/local-1.1.7/predictions.json",
+  "baselineAppCommit": "2bef7a3eb5a67428c3b1c168a4af23a9fdb8ce33"
+}

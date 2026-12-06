@@ -1,0 +1,1293 @@
+{
+  "metadata": {
+    "name": "openpronounce-student",
+    "loadMs": 1543.2290000026114,
+    "cpuThreads": 4,
+    "python": "3.12.14",
+    "platform": "macOS-26.7.2-arm64-arm-64bit",
+    "peakRssMBIncludingDataset": 1104.296875
+  },
+  "records": [
+    {
+      "index": 0,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "could",
+          "errorScore": 0.001,
+          "acceptability": 0.999,
+          "flag": false,
+          "omitted": false,
+          "start": 0.02,
+          "end": 0.16,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.007,
+              "start": 0.02,
+              "end": 0.04
+            },
+            {
+              "expected": "ʊ",
+              "heard": "ʊ",
+              "confidence": 0.005,
+              "start": 0.06,
+              "end": 0.08
+            },
+            {
+              "expected": "d",
+              "heard": "d",
+              "confidence": 0.015,
+              "start": 0.14,
+              "end": 0.16
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "i",
+          "errorScore": 0.001,
+          "acceptability": 0.999,
+          "flag": false,
+          "omitted": false,
+          "start": 0.2,
+          "end": 0.22,
+          "phones": [
+            {
+              "expected": "aɪ",
+              "heard": "aɪ",
+              "confidence": 0.005,
+              "start": 0.2,
+              "end": 0.22
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "errorScore": 0.001,
+          "acceptability": 0.999,
+          "flag": false,
+          "omitted": false,
+          "start": 0.36,
+          "end": 0.52,
+          "phones": [
+            {
+              "expected": "ɡ",
+              "heard": "ɡ",
+              "confidence": 0.002,
+              "start": 0.36,
+              "end": 0.38
+            },
+            {
+              "expected": "ɛ",
+              "heard": "ɛ",
+              "confidence": 0.017,
+              "start": 0.42,
+              "end": 0.44
+            },
+            {
+              "expected": "t",
+              "heard": "t",
+              "confidence": 0.014,
+              "start": 0.5,
+              "end": 0.52
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "errorScore": 0.004,
+          "acceptability": 0.996,
+          "flag": false,
+          "omitted": false,
+          "start": 0.54,
+          "end": 0.56,
+          "phones": [
+            {
+              "expected": "ə",
+              "heard": "ə",
+              "confidence": 0.079,
+              "start": 0.54,
+              "end": 0.56
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "errorScore": 0.001,
+          "acceptability": 0.999,
+          "flag": false,
+          "omitted": false,
+          "start": 0.62,
+          "end": 0.92,
+          "phones": [
+            {
+              "expected": "s",
+              "heard": "s",
+              "confidence": 0.003,
+              "start": 0.62,
+              "end": 0.64
+            },
+            {
+              "expected": "m",
+              "heard": "m",
+              "confidence": 0.011,
+              "start": 0.72,
+              "end": 0.76
+            },
+            {
+              "expected": "ɑ",
+              "heard": "ɑ",
+              "confidence": 0.108,
+              "start": 0.78,
+              "end": 0.8
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.013,
+              "start": 0.9,
+              "end": 0.92
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "coffee",
+          "errorScore": 0.0,
+          "acceptability": 1.0,
+          "flag": false,
+          "omitted": false,
+          "start": 1.0,
+          "end": 1.34,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.001,
+              "start": 1.0,
+              "end": 1.02
+            },
+            {
+              "expected": "ɑ",
+              "heard": "ɑ",
+              "confidence": 0.015,
+              "start": 1.08,
+              "end": 1.1
+            },
+            {
+              "expected": "f",
+              "heard": "f",
+              "confidence": 0.0,
+              "start": 1.24,
+              "end": 1.26
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.016,
+              "start": 1.3,
+              "end": 1.34
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "errorScore": 0.001,
+          "acceptability": 0.999,
+          "flag": false,
+          "omitted": false,
+          "start": 1.68,
+          "end": 2.06,
+          "phones": [
+            {
+              "expected": "p",
+              "heard": "p",
+              "confidence": 0.005,
+              "start": 1.68,
+              "end": 1.7
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.003,
+              "start": 1.74,
+              "end": 1.78
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.026,
+              "start": 1.8,
+              "end": 1.82
+            },
+            {
+              "expected": "z",
+              "heard": "",
+              "confidence": 0.843,
+              "start": 2.04,
+              "end": 2.06
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 1756.1200829804875,
+      "sentenceTotal": 78.7,
+      "qualityWarning": false,
+      "reasons": [],
+      "alignment": {
+        "log_likelihood_per_phone": -0.393,
+        "plausible_phone_ratio": 0.85,
+        "reliable": true,
+        "sentence_probability": 1.0
+      }
+    },
+    {
+      "index": 1,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small tea, please?",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "could",
+          "errorScore": 0.003,
+          "acceptability": 0.997,
+          "flag": false,
+          "omitted": false,
+          "start": 0.02,
+          "end": 0.16,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.026,
+              "start": 0.02,
+              "end": 0.04
+            },
+            {
+              "expected": "ʊ",
+              "heard": "ʊ",
+              "confidence": 0.003,
+              "start": 0.06,
+              "end": 0.08
+            },
+            {
+              "expected": "d",
+              "heard": "d",
+              "confidence": 0.044,
+              "start": 0.14,
+              "end": 0.16
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "i",
+          "errorScore": 0.002,
+          "acceptability": 0.998,
+          "flag": false,
+          "omitted": false,
+          "start": 0.2,
+          "end": 0.22,
+          "phones": [
+            {
+              "expected": "aɪ",
+              "heard": "aɪ",
+              "confidence": 0.016,
+              "start": 0.2,
+              "end": 0.22
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "errorScore": 0.007,
+          "acceptability": 0.993,
+          "flag": false,
+          "omitted": false,
+          "start": 0.36,
+          "end": 0.52,
+          "phones": [
+            {
+              "expected": "ɡ",
+              "heard": "ɡ",
+              "confidence": 0.008,
+              "start": 0.36,
+              "end": 0.38
+            },
+            {
+              "expected": "ɛ",
+              "heard": "ɛ",
+              "confidence": 0.026,
+              "start": 0.42,
+              "end": 0.44
+            },
+            {
+              "expected": "t",
+              "heard": "t",
+              "confidence": 0.033,
+              "start": 0.5,
+              "end": 0.52
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "errorScore": 0.071,
+          "acceptability": 0.929,
+          "flag": false,
+          "omitted": false,
+          "start": 0.54,
+          "end": 0.56,
+          "phones": [
+            {
+              "expected": "ə",
+              "heard": "ə",
+              "confidence": 0.112,
+              "start": 0.54,
+              "end": 0.56
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "errorScore": 0.019,
+          "acceptability": 0.981,
+          "flag": false,
+          "omitted": false,
+          "start": 0.62,
+          "end": 0.92,
+          "phones": [
+            {
+              "expected": "s",
+              "heard": "s",
+              "confidence": 0.031,
+              "start": 0.62,
+              "end": 0.64
+            },
+            {
+              "expected": "m",
+              "heard": "m",
+              "confidence": 0.038,
+              "start": 0.72,
+              "end": 0.76
+            },
+            {
+              "expected": "ɑ",
+              "heard": "ɑ",
+              "confidence": 0.114,
+              "start": 0.78,
+              "end": 0.8
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.022,
+              "start": 0.9,
+              "end": 0.92
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "tea",
+          "errorScore": 0.625,
+          "acceptability": 0.375,
+          "flag": true,
+          "omitted": false,
+          "start": 1.0,
+          "end": 1.1,
+          "phones": [
+            {
+              "expected": "t",
+              "heard": "t",
+              "confidence": 0.368,
+              "start": 1.0,
+              "end": 1.02
+            },
+            {
+              "expected": "i",
+              "heard": "ɑ",
+              "confidence": 0.849,
+              "start": 1.08,
+              "end": 1.1
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "errorScore": 0.006,
+          "acceptability": 0.994,
+          "flag": false,
+          "omitted": false,
+          "start": 1.68,
+          "end": 2.06,
+          "phones": [
+            {
+              "expected": "p",
+              "heard": "p",
+              "confidence": 0.069,
+              "start": 1.68,
+              "end": 1.7
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.011,
+              "start": 1.74,
+              "end": 1.78
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.04,
+              "start": 1.8,
+              "end": 1.82
+            },
+            {
+              "expected": "z",
+              "heard": "",
+              "confidence": 0.857,
+              "start": 2.04,
+              "end": 2.06
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 86.22154200566001,
+      "sentenceTotal": 56.0,
+      "qualityWarning": false,
+      "reasons": [],
+      "alignment": {
+        "log_likelihood_per_phone": -1.933,
+        "plausible_phone_ratio": 0.722,
+        "reliable": true,
+        "sentence_probability": 0.995
+      }
+    },
+    {
+      "index": 2,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "The weather will be sunny tomorrow.",
+      "audioSeconds": 2.18075,
+      "humanTotal": null,
+      "humanWords": 6,
+      "words": [
+        {
+          "position": 0,
+          "text": "the",
+          "errorScore": 0.42,
+          "acceptability": 0.5800000000000001,
+          "flag": true,
+          "omitted": false,
+          "start": 0.14,
+          "end": 0.22,
+          "phones": [
+            {
+              "expected": "ð",
+              "heard": "d",
+              "confidence": 0.604,
+              "start": 0.14,
+              "end": 0.16
+            },
+            {
+              "expected": "ə",
+              "heard": "aɪ",
+              "confidence": 0.655,
+              "start": 0.2,
+              "end": 0.22
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "weather",
+          "errorScore": 0.613,
+          "acceptability": 0.387,
+          "flag": true,
+          "omitted": false,
+          "start": 0.36,
+          "end": 0.56,
+          "phones": [
+            {
+              "expected": "w",
+              "heard": "ɡ",
+              "confidence": 0.718,
+              "start": 0.36,
+              "end": 0.38
+            },
+            {
+              "expected": "ɛ",
+              "heard": "ɛ",
+              "confidence": 0.29,
+              "start": 0.42,
+              "end": 0.44
+            },
+            {
+              "expected": "ð",
+              "heard": "t",
+              "confidence": 0.811,
+              "start": 0.5,
+              "end": 0.52
+            },
+            {
+              "expected": "ɚ",
+              "heard": "ə",
+              "confidence": 0.967,
+              "start": 0.54,
+              "end": 0.56
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "will",
+          "errorScore": 0.852,
+          "acceptability": 0.14800000000000002,
+          "flag": true,
+          "omitted": false,
+          "start": 0.72,
+          "end": 0.92,
+          "phones": [
+            {
+              "expected": "w",
+              "heard": "m",
+              "confidence": 0.955,
+              "start": 0.72,
+              "end": 0.74
+            },
+            {
+              "expected": "ɪ",
+              "heard": "ɑ",
+              "confidence": 0.924,
+              "start": 0.78,
+              "end": 0.8
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.112,
+              "start": 0.9,
+              "end": 0.92
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "be",
+          "errorScore": 0.933,
+          "acceptability": 0.06699999999999995,
+          "flag": true,
+          "omitted": true,
+          "start": 0.92,
+          "end": 1.02,
+          "phones": [
+            {
+              "expected": "b",
+              "heard": "",
+              "confidence": 0.988,
+              "start": 0.92,
+              "end": 0.94
+            },
+            {
+              "expected": "i",
+              "heard": "k",
+              "confidence": 0.976,
+              "start": 1.0,
+              "end": 1.02
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "sunny",
+          "errorScore": 0.92,
+          "acceptability": 0.07999999999999996,
+          "flag": true,
+          "omitted": false,
+          "start": 1.04,
+          "end": 1.34,
+          "phones": [
+            {
+              "expected": "s",
+              "heard": "",
+              "confidence": 0.897,
+              "start": 1.04,
+              "end": 1.06
+            },
+            {
+              "expected": "ʌ",
+              "heard": "ɑ",
+              "confidence": 0.701,
+              "start": 1.08,
+              "end": 1.1
+            },
+            {
+              "expected": "n",
+              "heard": "f",
+              "confidence": 0.979,
+              "start": 1.24,
+              "end": 1.26
+            },
+            {
+              "expected": "i",
+              "heard": "",
+              "confidence": 0.967,
+              "start": 1.3,
+              "end": 1.34
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "tomorrow",
+          "errorScore": 0.914,
+          "acceptability": 0.08599999999999997,
+          "flag": true,
+          "omitted": true,
+          "start": 1.68,
+          "end": 2.08,
+          "phones": [
+            {
+              "expected": "t",
+              "heard": "p",
+              "confidence": 0.602,
+              "start": 1.68,
+              "end": 1.7
+            },
+            {
+              "expected": "ə",
+              "heard": "l",
+              "confidence": 0.933,
+              "start": 1.74,
+              "end": 1.76
+            },
+            {
+              "expected": "m",
+              "heard": "l",
+              "confidence": 0.986,
+              "start": 1.76,
+              "end": 1.78
+            },
+            {
+              "expected": "ɑ",
+              "heard": "i",
+              "confidence": 0.996,
+              "start": 1.8,
+              "end": 1.82
+            },
+            {
+              "expected": "ɹ",
+              "heard": "z",
+              "confidence": 0.986,
+              "start": 2.04,
+              "end": 2.06
+            },
+            {
+              "expected": "oʊ",
+              "heard": "z",
+              "confidence": 0.988,
+              "start": 2.06,
+              "end": 2.08
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 78.44016700983047,
+      "sentenceTotal": 13.8,
+      "qualityWarning": true,
+      "reasons": [
+        "not said: be, tomorrow"
+      ],
+      "alignment": {
+        "log_likelihood_per_phone": -8.165,
+        "plausible_phone_ratio": 0.143,
+        "reliable": false,
+        "sentence_probability": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 4.0,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "could",
+          "errorScore": 0.061,
+          "acceptability": 0.9390000000000001,
+          "flag": false,
+          "omitted": false,
+          "start": 0.06,
+          "end": 2.4,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.176,
+              "start": 0.06,
+              "end": 0.08
+            },
+            {
+              "expected": "ʊ",
+              "heard": "ʊ",
+              "confidence": 0.215,
+              "start": 2.36,
+              "end": 2.38
+            },
+            {
+              "expected": "d",
+              "heard": "d",
+              "confidence": 0.403,
+              "start": 2.38,
+              "end": 2.4
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "i",
+          "errorScore": 0.046,
+          "acceptability": 0.954,
+          "flag": true,
+          "omitted": true,
+          "start": 2.4,
+          "end": 2.42,
+          "phones": [
+            {
+              "expected": "aɪ",
+              "heard": "aɪ",
+              "confidence": 0.351,
+              "start": 2.4,
+              "end": 2.42
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "errorScore": 0.129,
+          "acceptability": 0.871,
+          "flag": true,
+          "omitted": true,
+          "start": 2.42,
+          "end": 2.48,
+          "phones": [
+            {
+              "expected": "ɡ",
+              "heard": "ɡ",
+              "confidence": 0.118,
+              "start": 2.42,
+              "end": 2.44
+            },
+            {
+              "expected": "ɛ",
+              "heard": "",
+              "confidence": 0.646,
+              "start": 2.44,
+              "end": 2.46
+            },
+            {
+              "expected": "t",
+              "heard": "t",
+              "confidence": 0.346,
+              "start": 2.46,
+              "end": 2.48
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "errorScore": 0.045,
+          "acceptability": 0.955,
+          "flag": true,
+          "omitted": true,
+          "start": 2.48,
+          "end": 2.5,
+          "phones": [
+            {
+              "expected": "ə",
+              "heard": "ə",
+              "confidence": 0.156,
+              "start": 2.48,
+              "end": 2.5
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "errorScore": 0.133,
+          "acceptability": 0.867,
+          "flag": true,
+          "omitted": true,
+          "start": 2.5,
+          "end": 2.58,
+          "phones": [
+            {
+              "expected": "s",
+              "heard": "s",
+              "confidence": 0.094,
+              "start": 2.5,
+              "end": 2.52
+            },
+            {
+              "expected": "m",
+              "heard": "m",
+              "confidence": 0.447,
+              "start": 2.52,
+              "end": 2.54
+            },
+            {
+              "expected": "ɑ",
+              "heard": "",
+              "confidence": 0.847,
+              "start": 2.54,
+              "end": 2.56
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.181,
+              "start": 2.56,
+              "end": 2.58
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "coffee",
+          "errorScore": 0.122,
+          "acceptability": 0.878,
+          "flag": true,
+          "omitted": true,
+          "start": 2.58,
+          "end": 2.66,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.34,
+              "start": 2.58,
+              "end": 2.6
+            },
+            {
+              "expected": "ɑ",
+              "heard": "",
+              "confidence": 0.87,
+              "start": 2.6,
+              "end": 2.62
+            },
+            {
+              "expected": "f",
+              "heard": "f",
+              "confidence": 0.282,
+              "start": 2.62,
+              "end": 2.64
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.18,
+              "start": 2.64,
+              "end": 2.66
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "errorScore": 0.062,
+          "acceptability": 0.938,
+          "flag": false,
+          "omitted": false,
+          "start": 2.66,
+          "end": 3.98,
+          "phones": [
+            {
+              "expected": "p",
+              "heard": "p",
+              "confidence": 0.16,
+              "start": 2.66,
+              "end": 2.68
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.1,
+              "start": 2.68,
+              "end": 2.7
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.33,
+              "start": 2.7,
+              "end": 2.72
+            },
+            {
+              "expected": "z",
+              "heard": "",
+              "confidence": 0.618,
+              "start": 3.96,
+              "end": 3.98
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 106.41333300736733,
+      "sentenceTotal": 44.8,
+      "qualityWarning": true,
+      "reasons": [
+        "the recording does not match the sentence",
+        "recording silent"
+      ],
+      "alignment": {
+        "log_likelihood_per_phone": -5.256,
+        "plausible_phone_ratio": 0.0,
+        "reliable": false,
+        "sentence_probability": 0.252
+      }
+    },
+    {
+      "index": 4,
+      "speaker": "synthetic-mac-samantha",
+      "age": -1,
+      "text": "Could I get a small coffee, please?",
+      "audioSeconds": 4.0,
+      "humanTotal": null,
+      "humanWords": 7,
+      "words": [
+        {
+          "position": 0,
+          "text": "could",
+          "errorScore": 0.058,
+          "acceptability": 0.942,
+          "flag": false,
+          "omitted": false,
+          "start": 0.88,
+          "end": 1.04,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.251,
+              "start": 0.88,
+              "end": 0.9
+            },
+            {
+              "expected": "ʊ",
+              "heard": "ʊ",
+              "confidence": 0.177,
+              "start": 0.94,
+              "end": 0.96
+            },
+            {
+              "expected": "d",
+              "heard": "",
+              "confidence": 0.505,
+              "start": 1.02,
+              "end": 1.04
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "i",
+          "errorScore": 0.046,
+          "acceptability": 0.954,
+          "flag": true,
+          "omitted": true,
+          "start": 1.04,
+          "end": 1.06,
+          "phones": [
+            {
+              "expected": "aɪ",
+              "heard": "aɪ",
+              "confidence": 0.373,
+              "start": 1.04,
+              "end": 1.06
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "get",
+          "errorScore": 0.133,
+          "acceptability": 0.867,
+          "flag": false,
+          "omitted": false,
+          "start": 1.2,
+          "end": 1.42,
+          "phones": [
+            {
+              "expected": "ɡ",
+              "heard": "ɡ",
+              "confidence": 0.128,
+              "start": 1.2,
+              "end": 1.22
+            },
+            {
+              "expected": "ɛ",
+              "heard": "",
+              "confidence": 0.691,
+              "start": 1.24,
+              "end": 1.26
+            },
+            {
+              "expected": "t",
+              "heard": "t",
+              "confidence": 0.311,
+              "start": 1.4,
+              "end": 1.42
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "a",
+          "errorScore": 0.044,
+          "acceptability": 0.956,
+          "flag": false,
+          "omitted": false,
+          "start": 1.54,
+          "end": 1.56,
+          "phones": [
+            {
+              "expected": "ə",
+              "heard": "ə",
+              "confidence": 0.189,
+              "start": 1.54,
+              "end": 1.56
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "small",
+          "errorScore": 0.15,
+          "acceptability": 0.85,
+          "flag": false,
+          "omitted": false,
+          "start": 1.62,
+          "end": 1.9,
+          "phones": [
+            {
+              "expected": "s",
+              "heard": "s",
+              "confidence": 0.102,
+              "start": 1.62,
+              "end": 1.64
+            },
+            {
+              "expected": "m",
+              "heard": "",
+              "confidence": 0.535,
+              "start": 1.76,
+              "end": 1.78
+            },
+            {
+              "expected": "ɑ",
+              "heard": "",
+              "confidence": 0.895,
+              "start": 1.8,
+              "end": 1.82
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.192,
+              "start": 1.88,
+              "end": 1.9
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "coffee",
+          "errorScore": 0.15,
+          "acceptability": 0.85,
+          "flag": false,
+          "omitted": false,
+          "start": 1.98,
+          "end": 2.52,
+          "phones": [
+            {
+              "expected": "k",
+              "heard": "k",
+              "confidence": 0.343,
+              "start": 1.98,
+              "end": 2.0
+            },
+            {
+              "expected": "ɑ",
+              "heard": "",
+              "confidence": 0.889,
+              "start": 2.28,
+              "end": 2.3
+            },
+            {
+              "expected": "f",
+              "heard": "f",
+              "confidence": 0.321,
+              "start": 2.44,
+              "end": 2.46
+            },
+            {
+              "expected": "i",
+              "heard": "i",
+              "confidence": 0.175,
+              "start": 2.5,
+              "end": 2.52
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "please",
+          "errorScore": 0.163,
+          "acceptability": 0.837,
+          "flag": false,
+          "omitted": false,
+          "start": 2.64,
+          "end": 2.96,
+          "phones": [
+            {
+              "expected": "p",
+              "heard": "p",
+              "confidence": 0.209,
+              "start": 2.64,
+              "end": 2.66
+            },
+            {
+              "expected": "l",
+              "heard": "l",
+              "confidence": 0.144,
+              "start": 2.66,
+              "end": 2.68
+            },
+            {
+              "expected": "i",
+              "heard": "",
+              "confidence": 0.668,
+              "start": 2.86,
+              "end": 2.88
+            },
+            {
+              "expected": "z",
+              "heard": "",
+              "confidence": 0.834,
+              "start": 2.94,
+              "end": 2.96
+            }
+          ],
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 105.31679200357758,
+      "sentenceTotal": 54.8,
+      "qualityWarning": true,
+      "reasons": [
+        "recording noisy"
+      ],
+      "alignment": {
+        "log_likelihood_per_phone": -5.391,
+        "plausible_phone_ratio": 0.0,
+        "reliable": true,
+        "sentence_probability": 0.887
+      }
+    }
+  ]
+}
