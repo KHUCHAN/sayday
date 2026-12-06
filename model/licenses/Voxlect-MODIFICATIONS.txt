@@ -1,0 +1,28 @@
+Voxlect Small — attributed modified inference distribution
+
+Original: Tiantian Feng et al., Voxlect (2025), arXiv:2508.01691.
+https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small
+Weight revision: 86fef94538084e67319b85c997e8a1f167df7a93
+Source: https://github.com/tiantiaf0627/voxlect
+Source commit: 271ae21e8d54947941874a172d32ed2ea2ebf479
+
+The model card designates OpenRAIL, prohibits commercial use and identifies
+surveillance, privacy-invasive, clinical and diagnostic uses as out of scope.
+Keep the complete original model card and Responsible AI Source Code License
+1.1 with this distribution. App MIT does not relicense these weights or code.
+This free app is for voluntary personal, noncommercial learning.
+
+Sayday modifications: CPU-only offline encoder construction; existing trained
+LoRA folded into weights; ONNX encoder/head export; NumPy Whisper log-mel
+frontend; real-frame mean pooling; input-quality gates; 16 stable UI label keys;
+10–30s support via one 10–15s or first/last15s windows with mean logits.
+No training, optimizer, added fine-tuning or new base-weight download.
+The exact export, numerical equivalence checks and hashes are in the repository.
+
+Whisper is by OpenAI, MIT (Whisper-LICENSE.txt). The frontend formula follows
+Hugging Face Transformers 4.46.3, Apache 2.0 (Transformers-LICENSE.txt).
+Neither Torch nor Transformers is needed in the installed app.
+
+Labels are broad acoustic accent families. North America includes US/Canada;
+East Asia does not distinguish Korean/Mandarin/Japanese. Other is a learned
+category, not a reliable unknown detector. Scores are not nationality probability.

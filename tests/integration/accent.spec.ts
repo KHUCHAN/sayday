@@ -47,7 +47,7 @@ test("real offline accent explorer: US, UK, short/noisy input, accessibility and
       .getByRole("button", { name: "악센트 살펴보기", exact: true })
       .click();
     await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
-      "미국식 영어",
+      "북미 영어 계열",
       { timeout: 60_000 },
     );
     const firstMs = Date.now() - firstStart;
@@ -74,7 +74,7 @@ test("real offline accent explorer: US, UK, short/noisy input, accessibility and
       .getByRole("button", { name: "악센트 살펴보기", exact: true })
       .click();
     await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
-      "영국 잉글랜드 계열",
+      "잉글랜드 영어 계열",
     );
     await page.locator("#main-content").evaluate((node) => node.scrollTo(0, 0));
     await page.screenshot({
@@ -96,7 +96,22 @@ test("real offline accent explorer: US, UK, short/noisy input, accessibility and
       .getByRole("button", { name: "악센트 살펴보기", exact: true })
       .click();
     await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
-      "미국식 영어",
+      "북미 영어 계열",
+    );
+    await input.setInputFiles(fixture("partial-noise"));
+    await page
+      .getByRole("button", { name: "악센트 살펴보기", exact: true })
+      .click();
+    await expect(page.locator(".accent-candidates li")).toHaveCount(3);
+    await expect(page.locator(".accent-consistency")).toContainText(
+      "잘 들리는 구간의 후보만",
+    );
+    await input.setInputFiles(fixture("english173"));
+    await page
+      .getByRole("button", { name: "악센트 살펴보기", exact: true })
+      .click();
+    await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
+      "북미 영어 계열",
     );
     await page.setViewportSize({ width: 900, height: 760 });
     await page.locator("#main-content").evaluate((node) => node.scrollTo(0, 0));
@@ -119,8 +134,8 @@ test("real offline accent explorer: US, UK, short/noisy input, accessibility and
         {
           actualModel: true,
           firstClickToResultMs: firstMs,
-          usTopLabel: "us",
-          ukTopLabel: "england",
+          usTopLabel: "north_america",
+          ukTopLabel: "english",
           shortInputRejected: true,
           noiseRejectedWithoutCandidates: true,
           recoveredAfterNoise: true,
@@ -219,7 +234,7 @@ test("accent recording auto-stops within 30 seconds using an injected real speec
     );
     expect(sectionResult.durationSeconds).toBe(20);
     expect(sectionResult.segments).toHaveLength(2);
-    expect(sectionResult.segments.map((s) => s.startSeconds)).toEqual([0, 10]);
+    expect(sectionResult.segments.map((s) => s.startSeconds)).toEqual([0, 5]);
     expect(["consistent", "varied"]).toContain(sectionResult.segmentCheck);
     await writeFile(
       "output/playwright/accent-recording.json",
@@ -265,7 +280,7 @@ test("accent microphone permission denial recovers by importing real speech", as
       .getByRole("button", { name: "악센트 살펴보기", exact: true })
       .click();
     await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
-      "영국 잉글랜드 계열",
+      "잉글랜드 영어 계열",
       { timeout: 60_000 },
     );
   } finally {
@@ -300,7 +315,8 @@ test("accent IPC rejects malformed, short and silent audio, then recovers", asyn
       outcomes.errors.every((e) => !e.includes("unexpected success")),
     ).toBe(true);
     expect(outcomes.errors[1]).toContain("10~30초");
-    expect(outcomes.recovered.candidates[0].label).toBe("us");
+    expect(outcomes.recovered.candidates[0].label).toBe("north_america");
+    expect(outcomes.recovered.modelVersion).toBe("voxlect-small-onnx-v1");
     expect(outcomes.recovered).not.toHaveProperty("nationality");
     expect(outcomes.recovered).not.toHaveProperty("americanPercentage");
   } finally {

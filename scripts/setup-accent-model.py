@@ -9,7 +9,15 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-namespace = "l1" if "--l1" in sys.argv else "tts" if "--tts" in sys.argv else "accent"
+namespace = (
+    "l1"
+    if "--l1" in sys.argv
+    else "tts"
+    if "--tts" in sys.argv
+    else "accent"
+    if "--legacy-accent" in sys.argv
+    else "voxlect"
+)
 manifest = json.loads((ROOT / f"model/{namespace}-manifest.json").read_text())
 folder = ROOT / f"model-cache/{namespace}"
 

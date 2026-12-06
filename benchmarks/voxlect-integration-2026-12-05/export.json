@@ -1,0 +1,26 @@
+{
+  "loader": {
+    "parameters": 90434077,
+    "strictLoadMissingKeys": [],
+    "strictLoadUnexpectedKeys": [],
+    "sourceSha256": "56e24f530b1d3002d8378ddd6a3a067b286131dcec4dab4ee04e181eb31f8ecb",
+    "cpuPatchedSourceSha256": "ec036ac7cd859897a81644a07dd647b80318fd95704a2edf7f8df4333e193de1",
+    "changes": [
+      "Two .cuda() casts use input tensor device",
+      "Offline encoder-only construction; every published tensor strictly loaded",
+      "Published Transformers 4.46.3 and loralib 0.1.2 used"
+    ],
+    "extraBaseWeightsDownloaded": false,
+    "trainingSteps": 0,
+    "restoredTensorAliasesFromCheckpointMetadata": {
+      "embed_positions": "backbone_model.encoder.embed_positions.weight"
+    }
+  },
+  "trainingSteps": 0,
+  "files": {
+    "q8-per-tensor.onnx": 97119321,
+    "q8-per-channel.onnx": 97581695,
+    "fp32.onnx": 352010105,
+    "frontend.npz": 66424
+  }
+}

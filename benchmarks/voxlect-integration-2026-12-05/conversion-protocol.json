@@ -1,0 +1,19 @@
+{
+  "declaredBeforeExport": true,
+  "trainingSteps": 0,
+  "sourceRevision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "variants": [
+    "fp32",
+    "q8-per-tensor",
+    "q8-per-channel"
+  ],
+  "quantization": "Dynamic QUInt8 MatMul/Gemm weights; no calibration/training",
+  "fidelityCohort": "All 339 accepted 10/15s human views in native-attempt2.json; exact WAV hashes rechecked",
+  "thresholds": {
+    "minTop1": 0.98,
+    "minTop3Set": 0.98,
+    "maxSoftmaxDelta": 0.03
+  },
+  "selection": "Smallest passing model; FP32 fallback. No task-accuracy tuning.",
+  "longInput": "10\u201315s one window; >15\u201330s first/last15s, mean logits, quality gate per window, no silent truncation"
+}

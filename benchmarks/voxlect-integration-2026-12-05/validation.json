@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "trainingSteps": 0,
+  "defaultModel": "voxlect-small-onnx-v1",
+  "selectedPrecision": "fp32",
+  "humanFidelityViews": 339,
+  "originalNativeReceiptUnchanged": true,
+  "originalNativeAdapterUnchanged": true,
+  "cacheFrozenAndPackagedFilesAllMatch": true,
+  "torchOrTransformersInProductionEnvironment": false,
+  "sourceAccentCases": 13,
+  "frozenAccentCases": 13,
+  "packagedSmokePassed": true,
+  "rendererHttpRequests": 0,
+  "localArchiveSha256": "e81ff25a2f54806085e7844960e188cb28ee9be1b4e0cce8b09fe58040c931a1",
+  "scope": "Audits the locally tested build. The downloadable release is rebuilt and tested on GitHub macOS; its own checksum is in the release notes."
+}

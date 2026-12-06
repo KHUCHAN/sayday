@@ -1,0 +1,309 @@
+{
+  "passed": true,
+  "runtime": "source",
+  "cases": [
+    {
+      "case": "english173",
+      "id": 1,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 353.0,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9819873509242012
+          },
+          {
+            "label": "romance",
+            "score": 0.009731859763811496
+          },
+          {
+            "label": "other",
+            "score": 0.004995371437642755
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run",
+        "workerPeakRssMB": 695.2
+      }
+    },
+    {
+      "case": "english460",
+      "id": 2,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 120.4,
+        "candidates": [
+          {
+            "label": "english",
+            "score": 0.9695420217413561
+          },
+          {
+            "label": "scottish",
+            "score": 0.012797987727492448
+          },
+          {
+            "label": "welsh",
+            "score": 0.010648434284993001
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run",
+        "workerPeakRssMB": 757.9
+      }
+    },
+    {
+      "case": "korean61",
+      "id": 3,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 112.8,
+        "candidates": [
+          {
+            "label": "east_asia",
+            "score": 0.7144671122490623
+          },
+          {
+            "label": "southeast_asia",
+            "score": 0.17524263253631048
+          },
+          {
+            "label": "romance",
+            "score": 0.07968464601701362
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run",
+        "workerPeakRssMB": 761.3
+      }
+    },
+    {
+      "case": "english173-15s",
+      "id": 4,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 15.0,
+        "runtimeMs": 114.5,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9597011575248567
+          },
+          {
+            "label": "romance",
+            "score": 0.01955176192694489
+          },
+          {
+            "label": "other",
+            "score": 0.01746629829789329
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run",
+        "workerPeakRssMB": 763.4
+      }
+    },
+    {
+      "case": "english173-20s",
+      "id": 5,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 20.0,
+        "runtimeMs": 223.5,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9461647506315828
+          },
+          {
+            "label": "romance",
+            "score": 0.02992779856949783
+          },
+          {
+            "label": "other",
+            "score": 0.018802554875171792
+          }
+        ],
+        "segments": [
+          {
+            "startSeconds": 0.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          },
+          {
+            "startSeconds": 5.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          }
+        ],
+        "segmentCheck": "consistent",
+        "workerPeakRssMB": 769.1
+      }
+    },
+    {
+      "case": "english173-repeated-30s",
+      "id": 6,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 30.0,
+        "runtimeMs": 224.7,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9749057800219166
+          },
+          {
+            "label": "romance",
+            "score": 0.015533110481726637
+          },
+          {
+            "label": "other",
+            "score": 0.006105227873602477
+          }
+        ],
+        "segments": [
+          {
+            "startSeconds": 0.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          },
+          {
+            "startSeconds": 15.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          }
+        ],
+        "segmentCheck": "consistent",
+        "workerPeakRssMB": 774.9
+      }
+    },
+    {
+      "case": "partial-silence",
+      "id": 7,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 30.0,
+        "runtimeMs": 117.3,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9597011575248567
+          },
+          {
+            "label": "romance",
+            "score": 0.01955176192694489
+          },
+          {
+            "label": "other",
+            "score": 0.01746629829789329
+          }
+        ],
+        "segments": [
+          {
+            "startSeconds": 0.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          }
+        ],
+        "segmentCheck": "insufficient",
+        "workerPeakRssMB": 775.1
+      }
+    },
+    {
+      "case": "partial-noise",
+      "id": 8,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 30.0,
+        "runtimeMs": 115.6,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9597011575248567
+          },
+          {
+            "label": "romance",
+            "score": 0.01955176192694489
+          },
+          {
+            "label": "other",
+            "score": 0.01746629829789329
+          }
+        ],
+        "segments": [
+          {
+            "startSeconds": 0.0,
+            "durationSeconds": 15.0,
+            "label": "north_america"
+          }
+        ],
+        "segmentCheck": "insufficient",
+        "workerPeakRssMB": 775.1
+      }
+    },
+    {
+      "case": "short",
+      "id": 9,
+      "error": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "silence",
+      "id": 10,
+      "error": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "noise",
+      "id": 11,
+      "error": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "clipped",
+      "id": 12,
+      "error": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "english173",
+      "id": 13,
+      "result": {
+        "provider": "local",
+        "modelVersion": "voxlect-small-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 115.7,
+        "candidates": [
+          {
+            "label": "north_america",
+            "score": 0.9819873509242012
+          },
+          {
+            "label": "romance",
+            "score": 0.009731859763811496
+          },
+          {
+            "label": "other",
+            "score": 0.004995371437642755
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run",
+        "workerPeakRssMB": 775.2
+      }
+    }
+  ],
+  "interruptedAccentCacheRecovered": false,
+  "limits": "Real public recordings and synthesized invalid inputs; no model response is mocked. Does not establish nationality or physical microphone operation."
+}

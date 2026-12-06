@@ -1,5 +1,7 @@
 # Offline architecture
 
+Since v1.4.0, the default accent path uses Voxlect Small under a separate hash-verified `voxlect` namespace. NumPy reproduces the Whisper frontend; ONNX Runtime runs the encoder and classifier on four CPU threads. 10–15s uses one window; >15–30s uses first/last15s (full coverage), per-window quality checks and mean logits. If only one window is usable the UI explicitly says so; no usable windows yields an error. The assessment worker drops the cached Voxlect session when switching to L1 and vice versa. The old CommonAccent adapter/manifest remain for historical research; its weights and manifest are no longer bundled. The shared input gate is still imported from the accent module.
+
 Since v1.3.0, `voice:l1` validates a fixed model ID plus bounded PCM WAV, then uses the same global assessment busy guard and private assessment worker as pronunciation/regional accent. Both L1 encoders are bundled as hash-verified ONNX under the disjoint `l1` cache namespace. They initialize lazily; switching drops the previous L1 session before loading the next. The runtime downloads nothing. Their output schema exposes only three supported ranked labels, never nationality or calibrated confidence. Invalid quality inputs return no candidates. The renderer clears results when the input/model changes. See [measured limitations](l1-accent-check.md).
 
 ```mermaid
@@ -11,7 +13,7 @@ flowchart LR
     E --> F[ZIPA acoustic model and Pronunciada]
     D --> J[Optional accent request: 10–30 sec]
     J --> E
-    E --> K[CommonAccent ONNX and exact frontend]
+    E --> K[Voxlect ONNX and NumPy Whisper frontend]
     K --> L[Ranked supported accent families]
     L --> H
     F --> G[Word and phoneme feedback]
@@ -25,7 +27,7 @@ The standalone runtime ships outside ASAR. First use copies its model cache into
 
 The optional accent model is initialized lazily and shares the global assessment
 guard with pronunciation. Strict input/output schemas bound WAV bytes, duration,
-candidate labels, finite cosine scores and segment results. Accent assets and
+candidate labels, finite internal ranking scores and segment results. Accent assets and
 licenses are checked against a trusted bundled manifest. Separate cache versioning
 avoids reusing an older app's incomplete model cache. Accent audio and results are
 transient; they are not added to the pronunciation journal or progress averages.

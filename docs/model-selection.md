@@ -1,10 +1,16 @@
 # Model selection and frozen benchmark — 2026-12-05
 
+## v1.4.0 current decision
+
+Accent explorer now uses **Voxlect Small FP32 ONNX**, at the user’s selection, to add broad East Asia support. Pronunciada/ZIPA and the two example voices are unchanged; the two older L1 classifiers remain optional comparisons. Both Q8 conversions failed numerical fidelity, so they are excluded. All 339 accepted human views matched original native top-1/top-3 sets in the FP32 port. North America and East Asia are broad acoustic labels, not nationality or Korean-vs-Chinese judgments. The model is noncommercial only. See [integration and validation](voxlect-integration.md), [original native evaluation](voxlect-small-check.md), and [pinned runtime manifest](../model/voxlect-manifest.json).
+
+The decisions and frozen benchmark below describe earlier versions and remain intact for reproducibility.
+
 ## v1.3.0 L1 comparison
 
 The requested Wav2Vec2 11-label and DistilHuBERT 6-label classifiers are added as optional experiments. Actual saved-audio tests on 215 speakers found Korean top-1 recall of 15/30 (possible Wav2Vec2 training overlap) and 0/30; external Mandarin recall was 23/125 and 6/125. These results do not justify a nationality detector or a reliable L1 claim. DistilHuBERT is explicitly comparison-only, without native-English/unknown support. Wav2Vec2 8-bit failed the predefined fidelity limits, so its float32 export ships; DistilHuBERT's smaller quantized export passed those limits. Original-version inference reproduces all 90 top labels per model. See the [full L1 evidence and limits](l1-accent-check.md). The original pronunciation/regional decisions below and frozen references are retained.
 
-## Decision
+## Historical v1.2.0 decision
 
 Ship **Pronunciada 1.1.7 / ZIPA small q4** for reference-text word/phone feedback,
 and **CommonAccent ECAPA, exported to ONNX**, for the optional Accent explorer.

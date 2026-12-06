@@ -1,0 +1,2406 @@
+{
+  "passed": true,
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "onnxruntime": "1.32.0",
+  "numpy": "2.5.5",
+  "device": "CPUExecutionProvider",
+  "threads": 4,
+  "precision": "fp32",
+  "loadMsIncludingImportsAndChecksums": 345.64633399713784,
+  "peakRssMiB": 615.21875,
+  "timing": {
+    "10": {
+      "count": 232,
+      "medianMs": 113.38897950190585,
+      "p95Ms": 131.4682065407396
+    },
+    "15": {
+      "count": 107,
+      "medianMs": 112.81237500952557,
+      "p95Ms": 115.25305430404842
+    }
+  },
+  "timingScope": "WAV decoding, NumPy frontend, ONNX encoder/pooling/head; after warmup, excludes quality gate, checksum, Electron and Pronunciada. Whole assessment worker measured separately.",
+  "nativeTop1Matches": 339,
+  "trainingSteps": 0,
+  "networkBlocked": true,
+  "torchLoaded": false,
+  "transformersLoaded": false,
+  "records": [
+    {
+      "caseId": "SAA90:english173:10",
+      "seconds": 10,
+      "sha256": "3e2af821f923c692d0139a4ea0a463fd8fd30812b8f36b871ff2ddaaf3e60db0",
+      "label": "north_america",
+      "runtimeMs": 120.33716699806973
+    },
+    {
+      "caseId": "SAA90:english460:10",
+      "seconds": 10,
+      "sha256": "d3e356c8e42a0b47efe143cccca81919c6c99ea16dbdee79af906623ef703dc8",
+      "label": "english",
+      "runtimeMs": 111.97516700485721
+    },
+    {
+      "caseId": "SAA90:english374:10",
+      "seconds": 10,
+      "sha256": "2ea060063a4cdedb05356be2eab8073ee5d196517806a6b022d1cb8d060dd7eb",
+      "label": "welsh",
+      "runtimeMs": 111.68041598284617
+    },
+    {
+      "caseId": "SAA90:english114:10",
+      "seconds": 10,
+      "sha256": "e734f4c1722847e040f3b834f38155b29f997802bf6b229cfab6d0e6a73c62ed",
+      "label": "north_america",
+      "runtimeMs": 111.83158401399851
+    },
+    {
+      "caseId": "SAA90:korean61:10",
+      "seconds": 10,
+      "sha256": "cffdc5cafe45754a38696ce2824daf5023813edff4536f8752367173f1151612",
+      "label": "east_asia",
+      "runtimeMs": 112.96708299778402
+    },
+    {
+      "caseId": "SAA90:korean54:10",
+      "seconds": 10,
+      "sha256": "ab4da9ab8d3e29b51e1fcb7943b8c8f01b1a0c7a86472ca87e5ad70d80571c72",
+      "label": "east_asia",
+      "runtimeMs": 113.10520800179802
+    },
+    {
+      "caseId": "SAA90:english487:10",
+      "seconds": 10,
+      "sha256": "e3db38bc35f6a25454ab98344c83e2276012e6d6026617a18da2eec641e9954f",
+      "label": "scottish",
+      "runtimeMs": 110.47600000165403
+    },
+    {
+      "caseId": "SAA90:korean53:10",
+      "seconds": 10,
+      "sha256": "e4ac5e8e3959010a342d3aa4a52b6a5ab9fbef83ba76099ae4cd2454a57b35b9",
+      "label": "east_asia",
+      "runtimeMs": 109.72808301448822
+    },
+    {
+      "caseId": "SAA90:english417:10",
+      "seconds": 10,
+      "sha256": "311a13f7920470a9f74e9e6cf6cc36562c105734ee2d1207520934918d2e08c4",
+      "label": "english",
+      "runtimeMs": 110.30441601178609
+    },
+    {
+      "caseId": "SAA90:korean95:10",
+      "seconds": 10,
+      "sha256": "a49b6e6ed3aa086fb6773c68cb3e7278d9c30c4b7f5c30a8a2f8f2ff5982d904",
+      "label": "romance",
+      "runtimeMs": 110.31087499577552
+    },
+    {
+      "caseId": "SAA90:english213:10",
+      "seconds": 10,
+      "sha256": "b582d073d42e1981d877fddcd462b1086e0d2329d0fc697792900cf58170adf5",
+      "label": "north_america",
+      "runtimeMs": 109.75695800152607
+    },
+    {
+      "caseId": "SAA90:english456:10",
+      "seconds": 10,
+      "sha256": "3cff58c1c775e5679f8b2cad41810b697ba57ff3eacdcc77f4be4b4a8007ff69",
+      "label": "english",
+      "runtimeMs": 110.2493750222493
+    },
+    {
+      "caseId": "SAA90:english66:10",
+      "seconds": 10,
+      "sha256": "48c8f5e90cdb1260c15ffb6570ba0a5c5b4cc4c11cddb58037d6bb502e08ef10",
+      "label": "north_america",
+      "runtimeMs": 110.81687500700355
+    },
+    {
+      "caseId": "SAA90:korean29:10",
+      "seconds": 10,
+      "sha256": "bd0db5b9bc9d89841558816b634eedb623c83e2c8d3a4cbf2a285105b880e196",
+      "label": "romance",
+      "runtimeMs": 110.19641699385829
+    },
+    {
+      "caseId": "SAA90:english643:10",
+      "seconds": 10,
+      "sha256": "a0faee0e16bcff1f21f57b6c02e6ba98a277b5b59976151a99258e79084a182c",
+      "label": "north_america",
+      "runtimeMs": 113.75925000174902
+    },
+    {
+      "caseId": "SAA90:english9:10",
+      "seconds": 10,
+      "sha256": "8f9a2391364e21737bdcbec20316de314ebb7e6e176fb1f9771780bcf5467ef9",
+      "label": "north_america",
+      "runtimeMs": 110.1812919951044
+    },
+    {
+      "caseId": "SAA90:english363:10",
+      "seconds": 10,
+      "sha256": "983bd8cf4155596650adcd4fdb5b4b422d40eddf7bb41e94c7f367fa6cf7b6e8",
+      "label": "english",
+      "runtimeMs": 110.67154101328924
+    },
+    {
+      "caseId": "SAA90:korean69:10",
+      "seconds": 10,
+      "sha256": "89dc3ea373545aa2c5da751700bf89ec33faf6fabbd68e0433c68845410e0d95",
+      "label": "romance",
+      "runtimeMs": 110.5095410021022
+    },
+    {
+      "caseId": "SAA90:english284:10",
+      "seconds": 10,
+      "sha256": "5c73d68465d60d82483df03d36503bcb664521500be6d54a024a646a518a8d23",
+      "label": "north_america",
+      "runtimeMs": 110.62820799998008
+    },
+    {
+      "caseId": "SAA90:english433:10",
+      "seconds": 10,
+      "sha256": "ba4a80ed44dbe155bff685860f7e125203f61af13a16dcef13fb70732bca937c",
+      "label": "scottish",
+      "runtimeMs": 111.1312500142958
+    },
+    {
+      "caseId": "SAA90:english493:10",
+      "seconds": 10,
+      "sha256": "04226377cc49fbe027cf93f2faec883c6b9c66a1b9d797c8e65040152bf8981a",
+      "label": "north_america",
+      "runtimeMs": 110.34295801073313
+    },
+    {
+      "caseId": "SAA90:korean1:10",
+      "seconds": 10,
+      "sha256": "6936ec3d2f3c4ec37d17402d55cb02f0b07a3e86373844f344570d0299a0b185",
+      "label": "east_asia",
+      "runtimeMs": 110.43337499722838
+    },
+    {
+      "caseId": "SAA90:english393:10",
+      "seconds": 10,
+      "sha256": "215de6f79fe2320aaefdba9af8dda7b130a4d55f7980a814426bacec04dae1c0",
+      "label": "north_america",
+      "runtimeMs": 110.295499995118
+    },
+    {
+      "caseId": "SAA90:english413:10",
+      "seconds": 10,
+      "sha256": "35a75d9515048189f2433d4c202404e88c76be20a260c207a5b51a3ae57b9379",
+      "label": "english",
+      "runtimeMs": 111.07070799334906
+    },
+    {
+      "caseId": "SAA90:english191:10",
+      "seconds": 10,
+      "sha256": "e73e18395e7c655fa2f536bd67a569f26f506b0255185d394261f638706d1a4b",
+      "label": "irish",
+      "runtimeMs": 110.26541600585915
+    },
+    {
+      "caseId": "SAA90:korean89:10",
+      "seconds": 10,
+      "sha256": "d26edcc987c6939a764d5dc66b0c02050d4513c55bd37c9515bad421f023fe0b",
+      "label": "east_asia",
+      "runtimeMs": 112.56083400803618
+    },
+    {
+      "caseId": "SAA90:english367:10",
+      "seconds": 10,
+      "sha256": "b70f7faf75849061d32d3583b5c9b7bebf0785471caffcfa173c16a75718b483",
+      "label": "welsh",
+      "runtimeMs": 125.40870899101719
+    },
+    {
+      "caseId": "SAA90:english11:10",
+      "seconds": 10,
+      "sha256": "6c58fc0beeb2f4989deb58b4a833c178c8c10f4674b76b0772a8d540f7b1f440",
+      "label": "english",
+      "runtimeMs": 114.50362499454059
+    },
+    {
+      "caseId": "SAA90:english529:10",
+      "seconds": 10,
+      "sha256": "5427f6bc84a7a8fdcfab7900bc19e2da83c3b436b8491d425debc49999065556",
+      "label": "north_america",
+      "runtimeMs": 114.1686660121195
+    },
+    {
+      "caseId": "SAA90:korean11:10",
+      "seconds": 10,
+      "sha256": "78797be42244e4b4239a93f414a999933b8875b7c856c1206b05593d10f9e485",
+      "label": "east_asia",
+      "runtimeMs": 113.76433400437236
+    },
+    {
+      "caseId": "SAA90:korean92:10",
+      "seconds": 10,
+      "sha256": "3c5c3e3e0e639d6e278917c3a8c61b75aee95ff91daa62293a4422b06a2b55e3",
+      "label": "east_asia",
+      "runtimeMs": 113.82720799883828
+    },
+    {
+      "caseId": "SAA90:english182:10",
+      "seconds": 10,
+      "sha256": "c40ca1c76f7286b3ee62386eb0d2d6cccee03d596bb179ca532d7a910e4d6b49",
+      "label": "north_america",
+      "runtimeMs": 111.33512502419762
+    },
+    {
+      "caseId": "SAA90:english589:10",
+      "seconds": 10,
+      "sha256": "3dcb397273b5e3afded2dc31b44418fbb1d160a33b19a8479c8d4961f000f5b1",
+      "label": "welsh",
+      "runtimeMs": 112.72708300384693
+    },
+    {
+      "caseId": "SAA90:english164:10",
+      "seconds": 10,
+      "sha256": "13f07015936268381a0af84a1c27d55037f562bd714a59702dbb4eea7faa7f70",
+      "label": "welsh",
+      "runtimeMs": 111.6989579750225
+    },
+    {
+      "caseId": "SAA90:korean12:10",
+      "seconds": 10,
+      "sha256": "6c0501c94bdd9d2e6d1332a6c59de26049de2f6441eb08e9433d6b8b56c78126",
+      "label": "east_asia",
+      "runtimeMs": 111.10116599593312
+    },
+    {
+      "caseId": "SAA90:korean65:10",
+      "seconds": 10,
+      "sha256": "ec7284f203f354e3baa3898d5f8f991dbaf1685b9319c4f12fea6841cc65308c",
+      "label": "east_asia",
+      "runtimeMs": 111.22983301174827
+    },
+    {
+      "caseId": "SAA90:korean18:10",
+      "seconds": 10,
+      "sha256": "99d459e0c37f0057b9e0e57326e4c2674129762e1c7967e8558706c42e6e6b5c",
+      "label": "east_asia",
+      "runtimeMs": 112.17066700919531
+    },
+    {
+      "caseId": "SAA90:korean7:10",
+      "seconds": 10,
+      "sha256": "7fa64c46b9cf3c8868e091e4bd78f30f46f9374381b7127179df738e1c756c88",
+      "label": "north_america",
+      "runtimeMs": 111.25066698878072
+    },
+    {
+      "caseId": "SAA90:korean45:10",
+      "seconds": 10,
+      "sha256": "ceba99f1b47ac294d3d5fe68e5cdf09ce3f333127f6f39b128deadda08a59687",
+      "label": "east_asia",
+      "runtimeMs": 110.6044159969315
+    },
+    {
+      "caseId": "SAA90:english473:10",
+      "seconds": 10,
+      "sha256": "dc35a7c1e4c7eab1e4818e7c59238c6ccaeaba3d10e92d24cb22eb3bdc7f28cc",
+      "label": "english",
+      "runtimeMs": 114.19200000818819
+    },
+    {
+      "caseId": "SAA90:english341:10",
+      "seconds": 10,
+      "sha256": "0e2c40b790a55322c1f2f86460115907da9849a0ae845c44959381640a2e1652",
+      "label": "north_america",
+      "runtimeMs": 112.4256249750033
+    },
+    {
+      "caseId": "SAA90:english98:10",
+      "seconds": 10,
+      "sha256": "8c3dee4736078e787b60e576e9125aca2008578af34812b7a88fe14c90de6dea",
+      "label": "north_america",
+      "runtimeMs": 115.93766699661501
+    },
+    {
+      "caseId": "SAA90:english365:10",
+      "seconds": 10,
+      "sha256": "ae3b4c3ef6ab7ed74f63495f316405bbabad3a51d8dfb98fa0d51eddde4566ce",
+      "label": "english",
+      "runtimeMs": 113.74445899855345
+    },
+    {
+      "caseId": "SAA90:english366:10",
+      "seconds": 10,
+      "sha256": "ec7f54296e6965e219bd37c9a0b9744b9576bbab3968df70730de185a28c1516",
+      "label": "english",
+      "runtimeMs": 113.26262500369921
+    },
+    {
+      "caseId": "SAA90:english575:10",
+      "seconds": 10,
+      "sha256": "2419172146b6667647ef49f5e31abe0fb5214c455e13c7ff8c4ad839488bfb4c",
+      "label": "north_america",
+      "runtimeMs": 113.45204198732972
+    },
+    {
+      "caseId": "SAA90:english618:10",
+      "seconds": 10,
+      "sha256": "9fe2a73e6fa88627e29ed7e275e9dff38d8a857f4747c41d4c38e8bb106bb063",
+      "label": "north_america",
+      "runtimeMs": 114.68279198743403
+    },
+    {
+      "caseId": "SAA90:english76:10",
+      "seconds": 10,
+      "sha256": "4efafb403eab385768dea3a970130d91eec5dbfe3d6a417b7a281e5f3938d36a",
+      "label": "romance",
+      "runtimeMs": 114.12329197628424
+    },
+    {
+      "caseId": "SAA90:english656:10",
+      "seconds": 10,
+      "sha256": "f4cc893420e45795df54207af62bb503e4c006166f33a5b49398e71f8b98a6da",
+      "label": "north_america",
+      "runtimeMs": 114.25683301058598
+    },
+    {
+      "caseId": "SAA90:korean24:10",
+      "seconds": 10,
+      "sha256": "c222381128477a750214bcfad436d842d97ab6e3cb3e059aec070152930c1fc6",
+      "label": "east_asia",
+      "runtimeMs": 118.20100000477396
+    },
+    {
+      "caseId": "SAA90:english252:10",
+      "seconds": 10,
+      "sha256": "f6850f5413c57a2030a18b28ac3590314460ae89b32976ae1a91a85bc9c8333b",
+      "label": "romance",
+      "runtimeMs": 122.40033398848027
+    },
+    {
+      "caseId": "SAA90:english134:10",
+      "seconds": 10,
+      "sha256": "95678fa1b03e9c5929f109c7092d69bf1e96af49e2b1d0125633598e9bbccd71",
+      "label": "romance",
+      "runtimeMs": 127.40658401162364
+    },
+    {
+      "caseId": "SAA90:korean57:10",
+      "seconds": 10,
+      "sha256": "4f4369c5c2830c6e2006c4768547f7f5e4b9a3a0b01d5fff31b7b63f5e6fbb82",
+      "label": "east_asia",
+      "runtimeMs": 132.24533398170024
+    },
+    {
+      "caseId": "SAA90:english110:10",
+      "seconds": 10,
+      "sha256": "4aeaa32014fea70ffffe22a0b1fd6fb9332aeae1a31eb783e7083e1b5641d06c",
+      "label": "welsh",
+      "runtimeMs": 124.91962499916553
+    },
+    {
+      "caseId": "SAA90:korean51:10",
+      "seconds": 10,
+      "sha256": "9c5ef7d1dfa469b5af320966436ab5576852faf6260c3de8b89e1a8ef0fffca3",
+      "label": "east_asia",
+      "runtimeMs": 143.02833401598036
+    },
+    {
+      "caseId": "SAA90:english465:10",
+      "seconds": 10,
+      "sha256": "4485257c0a6a0a88976b31e44ac5ae747173e667d1081cfbe00d7a9453d7928e",
+      "label": "welsh",
+      "runtimeMs": 133.58770799823105
+    },
+    {
+      "caseId": "SAA90:korean21:10",
+      "seconds": 10,
+      "sha256": "d368bf87db584a1dfb770ab295cb5e2e23538f076615dd58f26537d151f688ef",
+      "label": "east_asia",
+      "runtimeMs": 125.0233750033658
+    },
+    {
+      "caseId": "SAA90:english376:10",
+      "seconds": 10,
+      "sha256": "1de78a5ed183923c9821626cdd9b8bbe200711a59b7a7009cb7363454e4b58a8",
+      "label": "north_america",
+      "runtimeMs": 119.78245800128207
+    },
+    {
+      "caseId": "SAA90:english612:10",
+      "seconds": 10,
+      "sha256": "9e101f6749fc8c258f2cd50ef75a5e54259900d5c145c30b3794146e64316110",
+      "label": "welsh",
+      "runtimeMs": 119.57533299573697
+    },
+    {
+      "caseId": "SAA90:english396:10",
+      "seconds": 10,
+      "sha256": "b63aff9548a0958b2be2eec72ba942ea1fb61c7c9eef87b870b4b0ad27899a7f",
+      "label": "north_america",
+      "runtimeMs": 118.02666599396616
+    },
+    {
+      "caseId": "SAA90:korean10:10",
+      "seconds": 10,
+      "sha256": "b6350ce640e360160e14bc37b914d1f3994af1c1f2dae4a3dea3351950f44bbc",
+      "label": "east_asia",
+      "runtimeMs": 117.85237499861978
+    },
+    {
+      "caseId": "SAA90:english40:10",
+      "seconds": 10,
+      "sha256": "74c166f70f163e35ef9c5c51db971c9226c255b35e2541312b3511b6a2faedcc",
+      "label": "welsh",
+      "runtimeMs": 116.39466599444859
+    },
+    {
+      "caseId": "SAA90:english237:10",
+      "seconds": 10,
+      "sha256": "b5c090650729bb3f76426f18f2406572d06571196491700c8b9a8464672e6cca",
+      "label": "north_america",
+      "runtimeMs": 114.26816700259224
+    },
+    {
+      "caseId": "SAA90:english653:10",
+      "seconds": 10,
+      "sha256": "3c562c3cdff458fe6984c7d9821451c296738ae61531316f27eaed5d147fc4b2",
+      "label": "welsh",
+      "runtimeMs": 121.50508299237117
+    },
+    {
+      "caseId": "SAA90:english194:10",
+      "seconds": 10,
+      "sha256": "a62c4207c7fe2124eb33139964617930adddbf97c2f34b5a03770c9209b9e661",
+      "label": "english",
+      "runtimeMs": 193.31941701238975
+    },
+    {
+      "caseId": "SAA90:english38:10",
+      "seconds": 10,
+      "sha256": "bc9b94a73b04ef1a9acbc42ab229663d29200dae0fa858083eaf9aec953a4fa7",
+      "label": "english",
+      "runtimeMs": 118.48750000353903
+    },
+    {
+      "caseId": "SAA90:korean55:10",
+      "seconds": 10,
+      "sha256": "bc5dfdee8176ea4a2d5e249dd67e006193ee3b59d8d57dcdf33f1f4a9dddccac",
+      "label": "southeast_asia",
+      "runtimeMs": 113.50866599241272
+    },
+    {
+      "caseId": "SAA90:korean60:10",
+      "seconds": 10,
+      "sha256": "cf26f81a7542c560ded397ba47fb8e7bb8a58302a7713cbe1afa96e8aa7b47d6",
+      "label": "east_asia",
+      "runtimeMs": 113.05304200504906
+    },
+    {
+      "caseId": "SAA90:korean86:10",
+      "seconds": 10,
+      "sha256": "7be78395fe64edad313117769782af4a171b14965e9171e23e76cd4ad8487bfd",
+      "label": "east_asia",
+      "runtimeMs": 114.89600001368672
+    },
+    {
+      "caseId": "SAA90:english2:10",
+      "seconds": 10,
+      "sha256": "683aeecc395c134a87d34f8ce25e4f47ca1360b2a29f5f00509742612c81a30f",
+      "label": "english",
+      "runtimeMs": 116.71887498232536
+    },
+    {
+      "caseId": "SAA90:korean83:10",
+      "seconds": 10,
+      "sha256": "78ac88e2b85f797b3c0dd1c793935743782bdcb74ce13a299354cb2a088f7268",
+      "label": "east_asia",
+      "runtimeMs": 128.328834020067
+    },
+    {
+      "caseId": "SAA90:english350:10",
+      "seconds": 10,
+      "sha256": "893059e007868961fbe215acc944c522821a0624b2140dd9e69aa16760452d4f",
+      "label": "welsh",
+      "runtimeMs": 175.55641598301008
+    },
+    {
+      "caseId": "SAA90:english104:10",
+      "seconds": 10,
+      "sha256": "9b0e40d96a1204cf821770edd4e3353f8f195615db06beb4e8e680e8ac5517ac",
+      "label": "north_america",
+      "runtimeMs": 128.97054199129343
+    },
+    {
+      "caseId": "SAA90:korean32:10",
+      "seconds": 10,
+      "sha256": "c66367b026ae6dd5ab46d214b8db55a00eb90cff8fb02748f14342d9e3342d73",
+      "label": "southeast_asia",
+      "runtimeMs": 128.34716701763682
+    },
+    {
+      "caseId": "SAA90:english628:10",
+      "seconds": 10,
+      "sha256": "ac64673de9856c66cb0103646526e989e454273ca39f5afb233f8d9efcdb399b",
+      "label": "north_america",
+      "runtimeMs": 134.4440829998348
+    },
+    {
+      "caseId": "SAA90:korean84:10",
+      "seconds": 10,
+      "sha256": "6937ec4df3a64e79f3a2d0b9d67c569b4beb93444a28140d965b057536cd2323",
+      "label": "east_asia",
+      "runtimeMs": 151.58199999132194
+    },
+    {
+      "caseId": "SAA90:korean17:10",
+      "seconds": 10,
+      "sha256": "8360b9d2f47fdaa00b60d56c336cde3af3f7c478a40e056de5b9fe5f3355b955",
+      "label": "east_asia",
+      "runtimeMs": 121.77800000063144
+    },
+    {
+      "caseId": "SAA90:english496:10",
+      "seconds": 10,
+      "sha256": "b9888b423ca2eaecf302ec79a63ac60a14c51bb171db333e136379ca15ae185d",
+      "label": "english",
+      "runtimeMs": 115.78733401256613
+    },
+    {
+      "caseId": "SAA90:english236:10",
+      "seconds": 10,
+      "sha256": "711f529c1b9fa452602f9049bf44639fc657ddfd0d9331fa0150a2e48664727c",
+      "label": "irish",
+      "runtimeMs": 134.0046249970328
+    },
+    {
+      "caseId": "SAA90:english290:10",
+      "seconds": 10,
+      "sha256": "70841cea80500579a322878dbe705c507eff53a3b2be820986c36697d62c7fb2",
+      "label": "north_america",
+      "runtimeMs": 132.31454099877737
+    },
+    {
+      "caseId": "SAA90:english450:10",
+      "seconds": 10,
+      "sha256": "51d934a70606761fc884c6bcc40ae5b95a43920796c79b37758677353ce766bb",
+      "label": "south_african",
+      "runtimeMs": 136.5187499905005
+    },
+    {
+      "caseId": "SAA90:english582:10",
+      "seconds": 10,
+      "sha256": "2b00c43189d7ea1af05af184e1f105c98516370ee4705e77e6bb26dee4f04ed8",
+      "label": "scottish",
+      "runtimeMs": 129.08708298346028
+    },
+    {
+      "caseId": "SAA90:english142:10",
+      "seconds": 10,
+      "sha256": "77f873a9d08fd16b202e76087000fdd5fc0918823b5bea1d910784d0d7e3fec9",
+      "label": "north_america",
+      "runtimeMs": 156.34508299990557
+    },
+    {
+      "caseId": "SAA90:korean27:10",
+      "seconds": 10,
+      "sha256": "28552c931e1460d232a42fdf512a267855ab6e78a911a0dde1007318e42bfb77",
+      "label": "southeast_asia",
+      "runtimeMs": 130.8323749981355
+    },
+    {
+      "caseId": "SAA90:english334:10",
+      "seconds": 10,
+      "sha256": "50ff702fc7605287ff7369d9192287b263121e0beba46df8714db683f14ef541",
+      "label": "welsh",
+      "runtimeMs": 123.07341600535437
+    },
+    {
+      "caseId": "SAA90:korean87:10",
+      "seconds": 10,
+      "sha256": "6bb513ebe1c39cd6bf9467d5d9a13a3e811283ac3f069610a61b02bc6aba26c6",
+      "label": "east_asia",
+      "runtimeMs": 121.6923330212012
+    },
+    {
+      "caseId": "SAA90:english459:10",
+      "seconds": 10,
+      "sha256": "ccb012d4e68eba85706ad3334c4b31fe88926ac3d1730cf4e74a0c8639004442",
+      "label": "north_america",
+      "runtimeMs": 116.99829198187217
+    },
+    {
+      "caseId": "SAA90:korean66:10",
+      "seconds": 10,
+      "sha256": "562f03b6de30aad33887d9c7d93a0eeeb2333cd2850c8b05178ec6ea04125a97",
+      "label": "other",
+      "runtimeMs": 123.95070897764526
+    },
+    {
+      "caseId": "SAA90:english62:10",
+      "seconds": 10,
+      "sha256": "82cae90d0f7af1d5449ec45cbe1ce87d1621e6d51be209d1b72f0518261fd43b",
+      "label": "north_america",
+      "runtimeMs": 120.7939590094611
+    },
+    {
+      "caseId": "SAA90:english188:10",
+      "seconds": 10,
+      "sha256": "2a421e2dcf1d09df37046db600e3fcf04dc014d4680ff10669bebf9e774e3229",
+      "label": "scottish",
+      "runtimeMs": 119.91904198657721
+    },
+    {
+      "caseId": "SpeechOcean762:0003:10",
+      "seconds": 10,
+      "sha256": "5cb573e661ba9620745b07bb3f58be59f40cc76a5a5a78ce1283a74a36f502d7",
+      "label": "east_asia",
+      "runtimeMs": 114.61579101160169
+    },
+    {
+      "caseId": "SpeechOcean762:0024:10",
+      "seconds": 10,
+      "sha256": "c2c74484178fe088a33a8bcb7c290ceddee775a31ca7ceb462010c8b4afbe558",
+      "label": "east_asia",
+      "runtimeMs": 114.05529102194123
+    },
+    {
+      "caseId": "SpeechOcean762:0044:10",
+      "seconds": 10,
+      "sha256": "8442222505f3b42ad7bfe7c6c096bc8915ec553632fd2d29deaa02e726a2c590",
+      "label": "east_asia",
+      "runtimeMs": 117.42762502399273
+    },
+    {
+      "caseId": "SpeechOcean762:0049:10",
+      "seconds": 10,
+      "sha256": "2c2489ae9e3f67b220d6f0df1386f0b1688a047120f1154751cc4c8703a1c829",
+      "label": "east_asia",
+      "runtimeMs": 116.65954199270345
+    },
+    {
+      "caseId": "SpeechOcean762:0092:10",
+      "seconds": 10,
+      "sha256": "0761efb1dca2a2287ca2ea03e741d62c882a940770f03c3c4d12b6654ad12b4a",
+      "label": "southeast_asia",
+      "runtimeMs": 124.95891700382344
+    },
+    {
+      "caseId": "SpeechOcean762:0093:10",
+      "seconds": 10,
+      "sha256": "96cc7adf95490b30dcbae73fced93fe301c98957e92e3c74f28ed3a1f183a169",
+      "label": "east_asia",
+      "runtimeMs": 116.8320830038283
+    },
+    {
+      "caseId": "SpeechOcean762:0094:10",
+      "seconds": 10,
+      "sha256": "0fda97bfbf2ab387156f004a926c5dcb7453d87a955ab7c99f3258f4a381ce09",
+      "label": "east_asia",
+      "runtimeMs": 115.59549998492002
+    },
+    {
+      "caseId": "SpeechOcean762:0096:10",
+      "seconds": 10,
+      "sha256": "797793ef1e1a655eff91a400ed5a656f270a7c02532242c3f9cd25e0132f6bdb",
+      "label": "east_asia",
+      "runtimeMs": 117.80441700830124
+    },
+    {
+      "caseId": "SpeechOcean762:0111:10",
+      "seconds": 10,
+      "sha256": "fd87e6a49dfe64f4fdf83c3e01db88dfa4907e2154c8fe64daea375b8df4e6cf",
+      "label": "east_asia",
+      "runtimeMs": 116.56912497710437
+    },
+    {
+      "caseId": "SpeechOcean762:0112:10",
+      "seconds": 10,
+      "sha256": "c60e37cd0b3844e8936bcc5cbc0f9452d3b21eddb1f99b3d208db2749c427b36",
+      "label": "east_asia",
+      "runtimeMs": 115.86241601617076
+    },
+    {
+      "caseId": "SpeechOcean762:0113:10",
+      "seconds": 10,
+      "sha256": "c886502f2df81ec8108235616373c400ae99ce568d00e199dbe5ceab1cfa1138",
+      "label": "east_asia",
+      "runtimeMs": 115.78733299393207
+    },
+    {
+      "caseId": "SpeechOcean762:0114:10",
+      "seconds": 10,
+      "sha256": "83ecc2170db6b98d10e6173f83dc51567f89fe99e858e926c5063135d2b61be6",
+      "label": "southeast_asia",
+      "runtimeMs": 117.66633301158436
+    },
+    {
+      "caseId": "SpeechOcean762:0120:10",
+      "seconds": 10,
+      "sha256": "633052a03de7d617bc22d9c927842b1c26eea69aeeda6ff55893d7508178a55f",
+      "label": "east_asia",
+      "runtimeMs": 116.51520800660364
+    },
+    {
+      "caseId": "SpeechOcean762:0122:10",
+      "seconds": 10,
+      "sha256": "2194f8dfe67ca4f4004dd54522d554254ce06760c6f57e4d1b8e0381a1f67fbe",
+      "label": "east_asia",
+      "runtimeMs": 117.5417079939507
+    },
+    {
+      "caseId": "SpeechOcean762:0133:10",
+      "seconds": 10,
+      "sha256": "1cd01b23be3536506b1b3cf27e30a5062f84d2df290eb346dac30e566a0ae5c4",
+      "label": "east_asia",
+      "runtimeMs": 115.29249997693114
+    },
+    {
+      "caseId": "SpeechOcean762:0149:10",
+      "seconds": 10,
+      "sha256": "abecf20c053c389e4e434ab997d859ca35c34e30ffc6d1f15ad6e06747fe7305",
+      "label": "east_asia",
+      "runtimeMs": 114.73258398473263
+    },
+    {
+      "caseId": "SpeechOcean762:0157:10",
+      "seconds": 10,
+      "sha256": "900687618e92524b52105efb909a1adf287399a2cc10bc3be6d17d444b382442",
+      "label": "east_asia",
+      "runtimeMs": 113.789374998305
+    },
+    {
+      "caseId": "SpeechOcean762:0306:10",
+      "seconds": 10,
+      "sha256": "e65f9cef38d65694e60e7e035e60c44e28adbf9b660f98a939be25d8221bc7d9",
+      "label": "east_asia",
+      "runtimeMs": 112.17924999073148
+    },
+    {
+      "caseId": "SpeechOcean762:0457:10",
+      "seconds": 10,
+      "sha256": "6ee7cdd171e415ba94cf283bfda279edbfaab8964d4c3b60d769e8e6de858670",
+      "label": "east_asia",
+      "runtimeMs": 111.83370900107548
+    },
+    {
+      "caseId": "SpeechOcean762:0461:10",
+      "seconds": 10,
+      "sha256": "c92d7ee477dd2d55e26d7fb47358a97eea147359b00ea92f2269d534913ac988",
+      "label": "east_asia",
+      "runtimeMs": 111.61633301526308
+    },
+    {
+      "caseId": "SpeechOcean762:0563:10",
+      "seconds": 10,
+      "sha256": "99e4792a7031586453fd717dd1f26119dcbb2a20e2da95a6bc07fccf62e3b89b",
+      "label": "east_asia",
+      "runtimeMs": 112.20670799957588
+    },
+    {
+      "caseId": "SpeechOcean762:0567:10",
+      "seconds": 10,
+      "sha256": "02be9b6f11abd7d2b5f85b4bf03f5eec65792bd7a4583309b9251c2da932774c",
+      "label": "east_asia",
+      "runtimeMs": 111.60812500747852
+    },
+    {
+      "caseId": "SpeechOcean762:0736:10",
+      "seconds": 10,
+      "sha256": "3aa7cd3130dc3fa0927b0fb99e22174800e73bd8e494cf5683d5ee03e5eecad1",
+      "label": "east_asia",
+      "runtimeMs": 112.4212080030702
+    },
+    {
+      "caseId": "SpeechOcean762:0765:10",
+      "seconds": 10,
+      "sha256": "632bd5b0c8435e036ec502b99c30d9dd5e78eb80917b9959f71f9bd1410e8a49",
+      "label": "east_asia",
+      "runtimeMs": 113.88470901874825
+    },
+    {
+      "caseId": "SpeechOcean762:0811:10",
+      "seconds": 10,
+      "sha256": "9f1e83d1407f461429f061b15e2e485f640b3d92cc1f8a12beff0c97018de3b3",
+      "label": "east_asia",
+      "runtimeMs": 114.94329199194908
+    },
+    {
+      "caseId": "SpeechOcean762:0981:10",
+      "seconds": 10,
+      "sha256": "834254afe83a8e09a78079227690513fdb5c22852c797e123b5bc61fb97f06d8",
+      "label": "east_asia",
+      "runtimeMs": 113.32141701132059
+    },
+    {
+      "caseId": "SpeechOcean762:1030:10",
+      "seconds": 10,
+      "sha256": "fb11241671b570484332c9585eca1c77abb3e9cfc953ba8c3044462339525705",
+      "label": "east_asia",
+      "runtimeMs": 112.81679198145866
+    },
+    {
+      "caseId": "SpeechOcean762:1037:10",
+      "seconds": 10,
+      "sha256": "f52f434b8e132b0b0c546acf6138e228b113bd46eb1907fa2fe57846d3fc5f68",
+      "label": "romance",
+      "runtimeMs": 113.97758300881833
+    },
+    {
+      "caseId": "SpeechOcean762:1039:10",
+      "seconds": 10,
+      "sha256": "3b4829e9e3e66ed237bbbc99a3ccb530eec11970e11664f8ca04d832ea335964",
+      "label": "romance",
+      "runtimeMs": 113.2347920211032
+    },
+    {
+      "caseId": "SpeechOcean762:1046:10",
+      "seconds": 10,
+      "sha256": "b18b8241cc17001d13a364401a420abcfe05626f8fc566ecc958f8f897e190c9",
+      "label": "east_asia",
+      "runtimeMs": 113.18729200866073
+    },
+    {
+      "caseId": "SpeechOcean762:1050:10",
+      "seconds": 10,
+      "sha256": "86dbad0267a1029a77b4b7e673207eab6e6b09b86e29bffa6c53e59244d1a45b",
+      "label": "east_asia",
+      "runtimeMs": 113.38104199967347
+    },
+    {
+      "caseId": "SpeechOcean762:1061:10",
+      "seconds": 10,
+      "sha256": "f41613b5547a529b9ecdf28e3e9d74c0f03375e816a694097345dfdc47f58dba",
+      "label": "east_asia",
+      "runtimeMs": 112.18675001873635
+    },
+    {
+      "caseId": "SpeechOcean762:1075:10",
+      "seconds": 10,
+      "sha256": "4c1d5dc1ca9ae89a44f6fc629acbf6b4eb3764ea621528236031c2892ba41248",
+      "label": "east_asia",
+      "runtimeMs": 112.93233299511485
+    },
+    {
+      "caseId": "SpeechOcean762:1076:10",
+      "seconds": 10,
+      "sha256": "f4c6c7db74dabf9c56f14b292c031f69fb9ee03e25e4b1452fa8214ac4a7bcfa",
+      "label": "east_asia",
+      "runtimeMs": 114.10891701234505
+    },
+    {
+      "caseId": "SpeechOcean762:1099:10",
+      "seconds": 10,
+      "sha256": "48b00c9bd7954f56fb09357549e9ff9bd393a8ce7ca9e08f28ceebc10e3d14be",
+      "label": "welsh",
+      "runtimeMs": 113.90975001268089
+    },
+    {
+      "caseId": "SpeechOcean762:1109:10",
+      "seconds": 10,
+      "sha256": "cc6f2d6df72291f2015ab5e0bd196c41932d218d8b273ab1e3d308df29a05106",
+      "label": "east_asia",
+      "runtimeMs": 113.85154200252146
+    },
+    {
+      "caseId": "SpeechOcean762:1135:10",
+      "seconds": 10,
+      "sha256": "24a9ab9f778e739ad5976c3fa3611cf74223472bd1f439d5f525a1bb7402dc51",
+      "label": "east_asia",
+      "runtimeMs": 112.95262500061654
+    },
+    {
+      "caseId": "SpeechOcean762:1156:10",
+      "seconds": 10,
+      "sha256": "ac800eb81b26fb4861d45f5e991476d4485256a74cb624c10843b838daf88c03",
+      "label": "east_asia",
+      "runtimeMs": 112.93908301740885
+    },
+    {
+      "caseId": "SpeechOcean762:1181:10",
+      "seconds": 10,
+      "sha256": "1578cfb8a3525d29cf7e4af6a53bcfaf9a55702d90c322e8f22b3c40ae6c0d65",
+      "label": "southeast_asia",
+      "runtimeMs": 112.87095898296684
+    },
+    {
+      "caseId": "SpeechOcean762:1186:10",
+      "seconds": 10,
+      "sha256": "c2d93e8c7da55ec2199ae2e5d3b36ad5fa0d972cd51ba7585a08a4892f8b9f3a",
+      "label": "south_asia",
+      "runtimeMs": 112.57670799386688
+    },
+    {
+      "caseId": "SpeechOcean762:1228:10",
+      "seconds": 10,
+      "sha256": "d36826e5083ad494738c2f41ecfa52a7d2e665af793da2d244d1e64f48f17b41",
+      "label": "east_asia",
+      "runtimeMs": 113.75695798778906
+    },
+    {
+      "caseId": "SpeechOcean762:1292:10",
+      "seconds": 10,
+      "sha256": "447ee570506e141959ec0174dc6ca76f0c4bda92635a6c1bebb0b5d25bcea007",
+      "label": "east_asia",
+      "runtimeMs": 113.29654199653305
+    },
+    {
+      "caseId": "SpeechOcean762:1293:10",
+      "seconds": 10,
+      "sha256": "dfa6ce96bd311881720f3bf0f8e6b74b234b2a4c5cd7777e223ab5989d32e200",
+      "label": "southeast_asia",
+      "runtimeMs": 113.23499999707565
+    },
+    {
+      "caseId": "SpeechOcean762:1334:10",
+      "seconds": 10,
+      "sha256": "6ebce3bea9f4c6ceff3066c1103b655c0b262bbb59d53e383e59c3260fd0bee7",
+      "label": "southeast_asia",
+      "runtimeMs": 115.81766701419838
+    },
+    {
+      "caseId": "SpeechOcean762:1404:10",
+      "seconds": 10,
+      "sha256": "b4c6de3d2e0c797549f6cbb0599ba2c6b1647a12fa526baef94cec059d4170de",
+      "label": "east_asia",
+      "runtimeMs": 114.43737498484552
+    },
+    {
+      "caseId": "SpeechOcean762:1408:10",
+      "seconds": 10,
+      "sha256": "dd6ba986996c6b0d2422d1005917817061e8c86670a4827cb01ed0f4746f99ab",
+      "label": "east_asia",
+      "runtimeMs": 114.20999999972992
+    },
+    {
+      "caseId": "SpeechOcean762:1420:10",
+      "seconds": 10,
+      "sha256": "6e11919278879cb50d742c6f9b753bf4e34292b482b1680bbfc8a01bf71dc0d6",
+      "label": "east_asia",
+      "runtimeMs": 113.39691700413823
+    },
+    {
+      "caseId": "SpeechOcean762:1422:10",
+      "seconds": 10,
+      "sha256": "1ce31d19755c1a7e609a2a779c90d618066f19a693b46b842959e39c45c06380",
+      "label": "east_asia",
+      "runtimeMs": 113.39708301238716
+    },
+    {
+      "caseId": "SpeechOcean762:1465:10",
+      "seconds": 10,
+      "sha256": "48357fa88786de3bded4c31ed0c7449b42fd44d53b435d5f61d18ed25a9c6e5f",
+      "label": "east_asia",
+      "runtimeMs": 112.87645800621249
+    },
+    {
+      "caseId": "SpeechOcean762:1469:10",
+      "seconds": 10,
+      "sha256": "07759b1d9df14e563066d79cc7af98c19c188833a97abaedcaa88bc5ffbb6b79",
+      "label": "east_asia",
+      "runtimeMs": 113.54374999064021
+    },
+    {
+      "caseId": "SpeechOcean762:1501:10",
+      "seconds": 10,
+      "sha256": "f5c8c363f0997adef6331cd478ea16f707944360a00c07f3bf4ad6b6afc38a9b",
+      "label": "southeast_asia",
+      "runtimeMs": 114.7097909997683
+    },
+    {
+      "caseId": "SpeechOcean762:1502:10",
+      "seconds": 10,
+      "sha256": "37318df737110de48156c5865466b6fc295ab113645d2efa1ffe52535c23396f",
+      "label": "east_asia",
+      "runtimeMs": 113.76633300096728
+    },
+    {
+      "caseId": "SpeechOcean762:1503:10",
+      "seconds": 10,
+      "sha256": "11e1afee38bfd4d52d32bd0214b49134e08a46c73bc987a05794dc6f2622225c",
+      "label": "southeast_asia",
+      "runtimeMs": 115.07208299008198
+    },
+    {
+      "caseId": "SpeechOcean762:2002:10",
+      "seconds": 10,
+      "sha256": "b7f0919dfff365a39887def02a4b89a8c2690740175b7d60c0e9191913df2b77",
+      "label": "east_asia",
+      "runtimeMs": 114.27295801695436
+    },
+    {
+      "caseId": "SpeechOcean762:2007:10",
+      "seconds": 10,
+      "sha256": "85fa3e76dcfd995096cdd2d9bc8f1fb81842bfa94fe7c656ba6e54f7bf697ad8",
+      "label": "east_asia",
+      "runtimeMs": 114.41424998338334
+    },
+    {
+      "caseId": "SpeechOcean762:2014:10",
+      "seconds": 10,
+      "sha256": "08cce4eb86635f76afa560f057136d5e479f335538ad4f0719fb3bcea6407c6e",
+      "label": "east_asia",
+      "runtimeMs": 111.55070798122324
+    },
+    {
+      "caseId": "SpeechOcean762:2016:10",
+      "seconds": 10,
+      "sha256": "5785d514c1e362b296cedf29df788d143d09a26730a51619bf5ccb093a89e042",
+      "label": "east_asia",
+      "runtimeMs": 114.24037499818951
+    },
+    {
+      "caseId": "SpeechOcean762:2027:10",
+      "seconds": 10,
+      "sha256": "348d62e380f9301df4c5cd59834606f90aa7040b7e82b4db22939f5821d77a72",
+      "label": "east_asia",
+      "runtimeMs": 113.87829200248234
+    },
+    {
+      "caseId": "SpeechOcean762:2030:10",
+      "seconds": 10,
+      "sha256": "817ceb1442cd01bf2a95cc6cd5036b2e3107f29fb08783beca2b7bfd96add0c4",
+      "label": "east_asia",
+      "runtimeMs": 113.67125000106171
+    },
+    {
+      "caseId": "SpeechOcean762:2031:10",
+      "seconds": 10,
+      "sha256": "f05e3e1c35af0e24aeec685eb50fd581e635f2c3effeaddd083abeb04441d3b7",
+      "label": "east_asia",
+      "runtimeMs": 113.50320800556801
+    },
+    {
+      "caseId": "SpeechOcean762:2112:10",
+      "seconds": 10,
+      "sha256": "8f8e3b148d6374df4d5110fed4990f2caf180df898ede11f9c4ff1f113c32fb1",
+      "label": "east_asia",
+      "runtimeMs": 113.25879200012423
+    },
+    {
+      "caseId": "SpeechOcean762:2116:10",
+      "seconds": 10,
+      "sha256": "94c910dd4574f2cdd786336b5f552aef17f6a36db29b553f29d8e6f142894c64",
+      "label": "east_asia",
+      "runtimeMs": 114.2347080167383
+    },
+    {
+      "caseId": "SpeechOcean762:2252:10",
+      "seconds": 10,
+      "sha256": "f105336219f3e05e46822b3a16abec8f48e4c546b3288572a92fcdf53d031bff",
+      "label": "east_asia",
+      "runtimeMs": 113.67904199869372
+    },
+    {
+      "caseId": "SpeechOcean762:2327:10",
+      "seconds": 10,
+      "sha256": "47a33ac09236b3be4f1d9b5d98787ed5b73cc797e2796e959a37a6858f85fc50",
+      "label": "east_asia",
+      "runtimeMs": 114.16683401330374
+    },
+    {
+      "caseId": "SpeechOcean762:2355:10",
+      "seconds": 10,
+      "sha256": "1aa7682c84b008992edb679ae634003b0d3a1d476be6dc5c8c698a6d91261fbe",
+      "label": "east_asia",
+      "runtimeMs": 113.48258299403824
+    },
+    {
+      "caseId": "SpeechOcean762:2438:10",
+      "seconds": 10,
+      "sha256": "5a96d139cde77a49fcdae6e5185f38192d8d24f23e25fcfa06769962419c536b",
+      "label": "east_asia",
+      "runtimeMs": 113.61112500890158
+    },
+    {
+      "caseId": "SpeechOcean762:2441:10",
+      "seconds": 10,
+      "sha256": "badaf6a68af7e34539360f22be9757be108172d6f19b11d2f7c82a197b2ade8c",
+      "label": "east_asia",
+      "runtimeMs": 114.2124589823652
+    },
+    {
+      "caseId": "SpeechOcean762:2448:10",
+      "seconds": 10,
+      "sha256": "25b00842bdd7b0b6c69d887a19f860de224792be7bccb9215abd66680bca309b",
+      "label": "east_asia",
+      "runtimeMs": 114.91099998238496
+    },
+    {
+      "caseId": "SpeechOcean762:2451:10",
+      "seconds": 10,
+      "sha256": "b48841cbc8d60fb2325c695193d1e1170d4b580a4d4e00e1317707c5e2c512bb",
+      "label": "east_asia",
+      "runtimeMs": 113.03966699051671
+    },
+    {
+      "caseId": "SpeechOcean762:2488:10",
+      "seconds": 10,
+      "sha256": "2694779be6b4f56db590f63711d1e5c897d0df17ed3cce6007801fc3c1975f51",
+      "label": "east_asia",
+      "runtimeMs": 173.2722499873489
+    },
+    {
+      "caseId": "SpeechOcean762:2538:10",
+      "seconds": 10,
+      "sha256": "95b88e5f91e0d06d6cd321329f6096dd5898bad70ea2004b88252b6fbe4f827d",
+      "label": "east_asia",
+      "runtimeMs": 117.16791600338183
+    },
+    {
+      "caseId": "SpeechOcean762:2740:10",
+      "seconds": 10,
+      "sha256": "f57632f7cfea721dcf5c0a395a0e033fec4981e35a985ac61c53bcf86a702d5d",
+      "label": "east_asia",
+      "runtimeMs": 113.61416699946858
+    },
+    {
+      "caseId": "SpeechOcean762:2892:10",
+      "seconds": 10,
+      "sha256": "6c31d2879e626e164dd3b26f8c2fcf9abc0752176b10af8510aa06396cd29a69",
+      "label": "east_asia",
+      "runtimeMs": 113.67662501288578
+    },
+    {
+      "caseId": "SpeechOcean762:2897:10",
+      "seconds": 10,
+      "sha256": "791c16fb735e92d2614c1bbb67376333a33021e4fd3d6d1f47a399d4ade9044c",
+      "label": "east_asia",
+      "runtimeMs": 112.95420801616274
+    },
+    {
+      "caseId": "SpeechOcean762:2917:10",
+      "seconds": 10,
+      "sha256": "d6eeedeecb77d748e066620b6f6a749a7d5dfe5b4d979d685a4d86a8ed37494e",
+      "label": "east_asia",
+      "runtimeMs": 114.63820800418034
+    },
+    {
+      "caseId": "SpeechOcean762:2937:10",
+      "seconds": 10,
+      "sha256": "a2f4006849528883b7b84465b9247b6d89d85bd3b74f4b4f536303d61007d41a",
+      "label": "east_asia",
+      "runtimeMs": 113.25266599305905
+    },
+    {
+      "caseId": "SpeechOcean762:3007:10",
+      "seconds": 10,
+      "sha256": "ebd4a719b93a7dd316ad16cb88abd36a915fa4511a3997d1f5deeadaa452b7c7",
+      "label": "southeast_asia",
+      "runtimeMs": 110.83141600829549
+    },
+    {
+      "caseId": "SpeechOcean762:3012:10",
+      "seconds": 10,
+      "sha256": "c7bdbf3a17401437113a2ef7b83c0f9e9eb9a875db1a70283c99c90f9d2dd3af",
+      "label": "east_asia",
+      "runtimeMs": 111.23874998884276
+    },
+    {
+      "caseId": "SpeechOcean762:3014:10",
+      "seconds": 10,
+      "sha256": "316fd828b210000302ba066768fbb0f5a5b1509439be79c30261b0ea0477cb40",
+      "label": "east_asia",
+      "runtimeMs": 110.32233401783742
+    },
+    {
+      "caseId": "SpeechOcean762:3027:10",
+      "seconds": 10,
+      "sha256": "918945c2f8bfaca5a7cfc5d41ac7305babeedcfa2a324d019c4c803abe925117",
+      "label": "east_asia",
+      "runtimeMs": 113.81579199223779
+    },
+    {
+      "caseId": "SpeechOcean762:3060:10",
+      "seconds": 10,
+      "sha256": "b152ceaa5d55e9cd60d99ccbeef770bec386176ca5a2d98afe49922f5abd8ef9",
+      "label": "east_asia",
+      "runtimeMs": 111.06737499358132
+    },
+    {
+      "caseId": "SpeechOcean762:3075:10",
+      "seconds": 10,
+      "sha256": "286176fc45a64385105113d03b2983283bc658dbcd26bb3f539fceb694fa76df",
+      "label": "east_asia",
+      "runtimeMs": 112.95645797508769
+    },
+    {
+      "caseId": "SpeechOcean762:3214:10",
+      "seconds": 10,
+      "sha256": "2834a457ed997f0392eaca7e8fa00ed4a075fd0b9be16606cf31be879486256b",
+      "label": "east_asia",
+      "runtimeMs": 111.85037498944439
+    },
+    {
+      "caseId": "SpeechOcean762:3412:10",
+      "seconds": 10,
+      "sha256": "14131a6266e904cdffde1b12ad16f1cf9e7d160a1a3823f33c7ca9f7c5b603c3",
+      "label": "east_asia",
+      "runtimeMs": 112.09537499235012
+    },
+    {
+      "caseId": "SpeechOcean762:3631:10",
+      "seconds": 10,
+      "sha256": "0e2b581766941e1e0d7689a59a9fb6b82ecbc56002fd168d1abbe21804bb11ff",
+      "label": "east_asia",
+      "runtimeMs": 112.69783400348388
+    },
+    {
+      "caseId": "SpeechOcean762:5015:10",
+      "seconds": 10,
+      "sha256": "583a63a077a069af1b8f0e19394f34a298f34964c035f6cf72144161e2563667",
+      "label": "east_asia",
+      "runtimeMs": 111.95108297397383
+    },
+    {
+      "caseId": "SpeechOcean762:5017:10",
+      "seconds": 10,
+      "sha256": "3e2d01dea45c811a90d3e0272a231bb3b60e06a2599d2f056ae9356b48e220dd",
+      "label": "east_asia",
+      "runtimeMs": 112.34716698527336
+    },
+    {
+      "caseId": "SpeechOcean762:5029:10",
+      "seconds": 10,
+      "sha256": "d8de1d1efe75717576b7afd487164713fb430e7bbe4270fc2102f4e0f5281871",
+      "label": "east_asia",
+      "runtimeMs": 115.06262500188313
+    },
+    {
+      "caseId": "SpeechOcean762:5039:10",
+      "seconds": 10,
+      "sha256": "e5542b1d8d47666d6febe803bb1cab50f497fe1f0bb898612f86fdce7b8c33b2",
+      "label": "east_asia",
+      "runtimeMs": 112.36966698197648
+    },
+    {
+      "caseId": "SpeechOcean762:5072:10",
+      "seconds": 10,
+      "sha256": "00e9ffe4e170127782292eab116483a35760a3d8b528938704088597fc70a285",
+      "label": "east_asia",
+      "runtimeMs": 112.54400000325404
+    },
+    {
+      "caseId": "SpeechOcean762:5220:10",
+      "seconds": 10,
+      "sha256": "f3c736ecb76ddb58480adbee37d0b83b1326686d4dc993b0de873821deb4493a",
+      "label": "east_asia",
+      "runtimeMs": 113.21558299823664
+    },
+    {
+      "caseId": "SpeechOcean762:5406:10",
+      "seconds": 10,
+      "sha256": "c9182255fecf62b5b8f3533c9683e9d4d160ff93d899096752acaf9daba4b2f6",
+      "label": "southeast_asia",
+      "runtimeMs": 112.57433402352035
+    },
+    {
+      "caseId": "SpeechOcean762:5428:10",
+      "seconds": 10,
+      "sha256": "30c0802101971145b8ed0303930b99b0d485e92bf04b8cc5d69fdaeec752fe31",
+      "label": "east_asia",
+      "runtimeMs": 111.79891700157896
+    },
+    {
+      "caseId": "SpeechOcean762:5432:10",
+      "seconds": 10,
+      "sha256": "f6113d5991d89cdb807d373ddd6a70a7c47043fce5557f32bded0ba1d01c4f6a",
+      "label": "east_asia",
+      "runtimeMs": 113.31887499545701
+    },
+    {
+      "caseId": "SpeechOcean762:5547:10",
+      "seconds": 10,
+      "sha256": "367c9b3c5feb122d5c4e39b362e3f8ddf6a8d506f5da934be8fdcfee0b8e98b6",
+      "label": "east_asia",
+      "runtimeMs": 111.47033298038878
+    },
+    {
+      "caseId": "SpeechOcean762:6067:10",
+      "seconds": 10,
+      "sha256": "ba0a731cc10feeb212a47a360a8f4cf40a766b85f35459d471d289ee82484ec9",
+      "label": "east_asia",
+      "runtimeMs": 112.35962499631569
+    },
+    {
+      "caseId": "SpeechOcean762:6099:10",
+      "seconds": 10,
+      "sha256": "2b9095b2c1665a7045c582c7c6c632cec9e92456f6677ed105be3b40bb0ab1d0",
+      "label": "east_asia",
+      "runtimeMs": 112.11175000062212
+    },
+    {
+      "caseId": "SpeechOcean762:6902:10",
+      "seconds": 10,
+      "sha256": "0258e1cc054c45ce2f1a98c928c96a8b8732b55cb2b00a4c3c27851332103a3f",
+      "label": "southeast_asia",
+      "runtimeMs": 112.45541699463502
+    },
+    {
+      "caseId": "SpeechOcean762:8063:10",
+      "seconds": 10,
+      "sha256": "1fe88223e55b5c35857f549d0de052cfef8af238f74c1c77b3aeeb276ec66d7e",
+      "label": "east_asia",
+      "runtimeMs": 112.66654200153425
+    },
+    {
+      "caseId": "SpeechOcean762:8068:10",
+      "seconds": 10,
+      "sha256": "98358c290899a671564e1c61861d13f8faa92a7dde9bdc69fd799923de4e8730",
+      "label": "east_asia",
+      "runtimeMs": 112.63495901948772
+    },
+    {
+      "caseId": "SpeechOcean762:8153:10",
+      "seconds": 10,
+      "sha256": "32092fcaf07ccd0d0e24b00ca3ce7967568da556240445c9f2f9a47a8346e758",
+      "label": "east_asia",
+      "runtimeMs": 111.08991698711179
+    },
+    {
+      "caseId": "SpeechOcean762:8581:10",
+      "seconds": 10,
+      "sha256": "85e3268aee4f5d0d92a14ccb8fa4aea224850e16c98ce466562802927bed05c2",
+      "label": "east_asia",
+      "runtimeMs": 111.44383301143534
+    },
+    {
+      "caseId": "SpeechOcean762:8584:10",
+      "seconds": 10,
+      "sha256": "0cef7adb0e69325fb69f80441641be4d7d20ac8d9e2813967017259705f0295a",
+      "label": "east_asia",
+      "runtimeMs": 111.79854199872352
+    },
+    {
+      "caseId": "SpeechOcean762:9088:10",
+      "seconds": 10,
+      "sha256": "06f9756f37de761b2111e5acd20d9b2ea19a83fd74ff80bc2be5bdb70d627a9a",
+      "label": "east_asia",
+      "runtimeMs": 112.3145830060821
+    },
+    {
+      "caseId": "SpeechOcean762:9101:10",
+      "seconds": 10,
+      "sha256": "9f9912eb217558eaf9505cd3b7b1332ccfc0aabb965da6b32cdb95b3e912d4db",
+      "label": "east_asia",
+      "runtimeMs": 112.498875008896
+    },
+    {
+      "caseId": "SpeechOcean762:9107:10",
+      "seconds": 10,
+      "sha256": "891f422ca412e0847926b2d5229bc59b280406f46753607cac0b7c194c2c9fad",
+      "label": "east_asia",
+      "runtimeMs": 111.11233301926404
+    },
+    {
+      "caseId": "SpeechOcean762:9118:10",
+      "seconds": 10,
+      "sha256": "7448460ac4192951ae5d26dcda8578ea6acc5c9255d3a4c91d7b5ee1db59681a",
+      "label": "east_asia",
+      "runtimeMs": 112.34745898400433
+    },
+    {
+      "caseId": "SpeechOcean762:9553:10",
+      "seconds": 10,
+      "sha256": "782c68fac9e5fbe43108793f30ca66924adde8da25399991c1157e397039ba90",
+      "label": "east_asia",
+      "runtimeMs": 111.6143330000341
+    },
+    {
+      "caseId": "SpeechOcean762:9555:10",
+      "seconds": 10,
+      "sha256": "3b04d264149a13c4c8917b65a69208b0e78317b7175abc77fafa05dcddb4456a",
+      "label": "southeast_asia",
+      "runtimeMs": 111.42179201124236
+    },
+    {
+      "caseId": "SpeechOcean762:9558:10",
+      "seconds": 10,
+      "sha256": "2ccb6041cc1245f9e9266136003510bebf0ab6c41c4f24526704e9a3c440b62a",
+      "label": "east_asia",
+      "runtimeMs": 113.22920801467262
+    },
+    {
+      "caseId": "SpeechOcean762:9601:10",
+      "seconds": 10,
+      "sha256": "17160bb8e7a4587330dd12a0f359f4eced6329c8b6bd269ebcbc9affb35d9ba3",
+      "label": "east_asia",
+      "runtimeMs": 111.50379202445038
+    },
+    {
+      "caseId": "SpeechOcean762:9608:10",
+      "seconds": 10,
+      "sha256": "ecf9bb8f1098df418e5b55d60e95bb8b566515095e83b407369736a0687de901",
+      "label": "east_asia",
+      "runtimeMs": 113.60566597431898
+    },
+    {
+      "caseId": "SpeechOcean762:9610:10",
+      "seconds": 10,
+      "sha256": "abf02657ef03e3686ce96fc4f08c7d2ad869fa0e9e3b565c017e0e1354220ef6",
+      "label": "east_asia",
+      "runtimeMs": 113.20758299552836
+    },
+    {
+      "caseId": "SpeechOcean762:9612:10",
+      "seconds": 10,
+      "sha256": "6abb7ae64039a618cacf89c50c0d705274e4be03e047e80118a85aa085c1b102",
+      "label": "east_asia",
+      "runtimeMs": 112.16541597968899
+    },
+    {
+      "caseId": "SpeechOcean762:9617:10",
+      "seconds": 10,
+      "sha256": "ba5b22454bdf307354aa9d1389976e9fd8a4be6153d5ac8db0ec4d23c0eaa863",
+      "label": "east_asia",
+      "runtimeMs": 112.87329197512008
+    },
+    {
+      "caseId": "SpeechOcean762:9618:10",
+      "seconds": 10,
+      "sha256": "80ce0218c052e6d19aa8a2f52bf0b4bbaeb7ac72dd155ea543d7bb22325efd4d",
+      "label": "east_asia",
+      "runtimeMs": 112.3403329984285
+    },
+    {
+      "caseId": "SpeechOcean762:9622:10",
+      "seconds": 10,
+      "sha256": "7de622835b53d88a5863b4c63f1f6474f6b954afbc022273e5d875cfefd2e7ea",
+      "label": "east_asia",
+      "runtimeMs": 116.84908298775554
+    },
+    {
+      "caseId": "SpeechOcean762:9623:10",
+      "seconds": 10,
+      "sha256": "588580a8abcc483c5be3dd962d9caf95167dcf4a242a5f160fd2df5300e154f5",
+      "label": "east_asia",
+      "runtimeMs": 112.57191700860858
+    },
+    {
+      "caseId": "SpeechOcean762:9626:10",
+      "seconds": 10,
+      "sha256": "4b49b8fbae42521cdbbad5e589d546e0b4652b2a469cdb62108c4af0d3e7b8a9",
+      "label": "east_asia",
+      "runtimeMs": 112.23629099549726
+    },
+    {
+      "caseId": "SpeechOcean762:9629:10",
+      "seconds": 10,
+      "sha256": "4398ba6c01a2b65916cc27adbf8699372fa081a63a52dd42d98379630ec454c7",
+      "label": "east_asia",
+      "runtimeMs": 112.93879197910428
+    },
+    {
+      "caseId": "SpeechOcean762:9631:10",
+      "seconds": 10,
+      "sha256": "8b6db6085652489618cf45fc94288c310e57ab18ddaaae08bf88106c0c5b438a",
+      "label": "east_asia",
+      "runtimeMs": 113.70154202450067
+    },
+    {
+      "caseId": "SpeechOcean762:9633:10",
+      "seconds": 10,
+      "sha256": "8217d1886f1cb65e2bbe96d03152f51281aea9cb187a3446c5b66847b35ce126",
+      "label": "east_asia",
+      "runtimeMs": 112.46391598251648
+    },
+    {
+      "caseId": "SpeechOcean762:9635:10",
+      "seconds": 10,
+      "sha256": "4bf2d1199d20d0539cd289a4efb8aa004533bbe1099a1a3fa5bfb1a50f8c8d3a",
+      "label": "east_asia",
+      "runtimeMs": 110.96525000175461
+    },
+    {
+      "caseId": "SpeechOcean762:9640:10",
+      "seconds": 10,
+      "sha256": "0295241053672b6bd3e04faab1fe2123f0f0e1e49224c46601bb77ff8e64ec0d",
+      "label": "east_asia",
+      "runtimeMs": 111.05916599626653
+    },
+    {
+      "caseId": "SpeechOcean762:9647:10",
+      "seconds": 10,
+      "sha256": "9bfe51991976f203e7f911d56c8d4cd485d0a3a96e6157a46bd406c5c2b2a68a",
+      "label": "east_asia",
+      "runtimeMs": 112.17470801784657
+    },
+    {
+      "caseId": "NovelKorean:korean75:10",
+      "seconds": 10,
+      "sha256": "1e0aa73bcaf003d7832bfb154e85e8bca94c73b8284a8b9cb078747c56df61b4",
+      "label": "other",
+      "runtimeMs": 114.39045899896882
+    },
+    {
+      "caseId": "NovelKorean:korean62:10",
+      "seconds": 10,
+      "sha256": "f11334018db568dc2eba8f1efc941bd04f39fd365f9ea16990c254ea3001716c",
+      "label": "romance",
+      "runtimeMs": 119.69008398591541
+    },
+    {
+      "caseId": "NovelKorean:korean81:10",
+      "seconds": 10,
+      "sha256": "52f512dc80f218245dedba2a61e2c0def6c70bbd37cfd89c3524b34ceae51835",
+      "label": "east_asia",
+      "runtimeMs": 114.04870898695663
+    },
+    {
+      "caseId": "NovelKorean:korean63:10",
+      "seconds": 10,
+      "sha256": "52800c97794916d3b14a412bffb803f1eb82e4ed87abd5ad22c2d4ed5da94b60",
+      "label": "other",
+      "runtimeMs": 112.15974998776801
+    },
+    {
+      "caseId": "NovelKorean:korean98:10",
+      "seconds": 10,
+      "sha256": "971255cc87288ee1aa27e09b71f7725eb0345e681015e1ca510f6b9e397e69b0",
+      "label": "east_asia",
+      "runtimeMs": 112.209167011315
+    },
+    {
+      "caseId": "NovelKorean:korean72:10",
+      "seconds": 10,
+      "sha256": "c094c5b98dde3bbec7e5c9f28481d9aa63038ca96cafa2ff369b493f16d48b91",
+      "label": "southeast_asia",
+      "runtimeMs": 111.73020899877883
+    },
+    {
+      "caseId": "NovelKorean:korean71:10",
+      "seconds": 10,
+      "sha256": "8f3eacdc08a2e8512721bd781747320984c4c48a016d7fb565ed7adb11bba2d8",
+      "label": "east_asia",
+      "runtimeMs": 112.31520801084116
+    },
+    {
+      "caseId": "NovelKorean:korean91:10",
+      "seconds": 10,
+      "sha256": "bcee14e98ce20ae34bd41fd97c416834dd72717aefb52acbe88dd6297a6b35fc",
+      "label": "east_asia",
+      "runtimeMs": 111.56499999924563
+    },
+    {
+      "caseId": "NovelKorean:korean96:10",
+      "seconds": 10,
+      "sha256": "b741d974e893838295bdfd7a7ddf800e5dcf5e32c41ffa73462017a1ecb87138",
+      "label": "east_asia",
+      "runtimeMs": 111.42908301553689
+    },
+    {
+      "caseId": "NovelKorean:korean82:10",
+      "seconds": 10,
+      "sha256": "d5548079ea70337a8250d42597bbfc9465946d52c52cd156e383e2d33e0b4562",
+      "label": "east_asia",
+      "runtimeMs": 111.7942499986384
+    },
+    {
+      "caseId": "NovelKorean:korean74:10",
+      "seconds": 10,
+      "sha256": "1e50ba96b0e7e61267f02ed0cd7614becafbbc30e31c231e86780563f4f88637",
+      "label": "other",
+      "runtimeMs": 114.553541992791
+    },
+    {
+      "caseId": "NovelKorean:korean97:10",
+      "seconds": 10,
+      "sha256": "e9da321e52f473d7946f7dd755b2b5b97f98b0d0896bec696919dce753fc410b",
+      "label": "east_asia",
+      "runtimeMs": 111.99145897990093
+    },
+    {
+      "caseId": "NovelKorean:korean64:10",
+      "seconds": 10,
+      "sha256": "bea445e69fefc88790e4c0bdaf6a82024b6f186d23fe3d853b3d5ed5a603de34",
+      "label": "romance",
+      "runtimeMs": 111.36295800679363
+    },
+    {
+      "caseId": "NovelKorean:korean93:10",
+      "seconds": 10,
+      "sha256": "01cbc73a807608ac2da84345bf41c8fd249474765c651f6719ec21896c935f5f",
+      "label": "east_asia",
+      "runtimeMs": 111.65025000809692
+    },
+    {
+      "caseId": "NovelKorean:korean79:10",
+      "seconds": 10,
+      "sha256": "56b914b01b724c8284f6addfe58d98733380b9ea66c49ac77f86a8ec4c414e7a",
+      "label": "east_asia",
+      "runtimeMs": 113.59812499722466
+    },
+    {
+      "caseId": "NovelKorean:korean90:10",
+      "seconds": 10,
+      "sha256": "e963974e75ac33d9d5ffd0582e89afbf0073b05de108c75a6b5e4350c9ba25ab",
+      "label": "east_asia",
+      "runtimeMs": 114.28183401585557
+    },
+    {
+      "caseId": "NovelKorean:korean56:10",
+      "seconds": 10,
+      "sha256": "c965a070423584318d6afe9c93089c26aafd05667331f2829f57edd95151130a",
+      "label": "east_asia",
+      "runtimeMs": 112.09570898790844
+    },
+    {
+      "caseId": "NovelKorean:korean59:10",
+      "seconds": 10,
+      "sha256": "c95cc8b8589d0af4261d351130984dbc630643da5ca1ee58c1fbdb78321853b5",
+      "label": "southeast_asia",
+      "runtimeMs": 112.5095000024885
+    },
+    {
+      "caseId": "SAA90:english104:15",
+      "seconds": 15,
+      "sha256": "0d2610b69c3c22ccf9aa34b2a3a7e8d5eba32d9f0c302096e6c01dc4745f3cef",
+      "label": "north_america",
+      "runtimeMs": 112.54245799500495
+    },
+    {
+      "caseId": "SAA90:english11:15",
+      "seconds": 15,
+      "sha256": "4faa496fb3f275026d2886b282f865087680db352ea94f0f3e26940b325e9448",
+      "label": "english",
+      "runtimeMs": 112.8532919974532
+    },
+    {
+      "caseId": "SAA90:english110:15",
+      "seconds": 15,
+      "sha256": "253b76479d90ee850f6149b300d94c5196fdb37963d892f2a4a5a3301531e43a",
+      "label": "english",
+      "runtimeMs": 113.77154200454243
+    },
+    {
+      "caseId": "SAA90:english114:15",
+      "seconds": 15,
+      "sha256": "ad499281236490ec01ba8af9ca0e9f7065d64d6e903bdd7eb9fcf3c0bc2cb516",
+      "label": "north_america",
+      "runtimeMs": 112.28616602602415
+    },
+    {
+      "caseId": "SAA90:english134:15",
+      "seconds": 15,
+      "sha256": "f8bb3a3bca0007ec78daface00ef09636d33dbd0859d7ac9d842b5becfdf94f6",
+      "label": "romance",
+      "runtimeMs": 112.75479200412519
+    },
+    {
+      "caseId": "SAA90:english142:15",
+      "seconds": 15,
+      "sha256": "2b677a75e1d29b3d3db8f88ff4bc5b0ea092eb6801cf3eb9f60b72097a26c315",
+      "label": "north_america",
+      "runtimeMs": 113.92308401991613
+    },
+    {
+      "caseId": "SAA90:english164:15",
+      "seconds": 15,
+      "sha256": "bb2eac618cdbf260acf81ade4d23d5e97a2f035a44f46ade403db9e31a537b6e",
+      "label": "welsh",
+      "runtimeMs": 112.79454198665917
+    },
+    {
+      "caseId": "SAA90:english173:15",
+      "seconds": 15,
+      "sha256": "14e62b245f671e0a1b2654f9e44bc26b681fc95ae24cb9f09376b1840adf8c61",
+      "label": "north_america",
+      "runtimeMs": 113.14341600518674
+    },
+    {
+      "caseId": "SAA90:english182:15",
+      "seconds": 15,
+      "sha256": "edbb9d9bb0cd392cc2914d1db7d532c2d92cb9a717c24e78579b5f77c4a21853",
+      "label": "north_america",
+      "runtimeMs": 113.14062497694977
+    },
+    {
+      "caseId": "SAA90:english188:15",
+      "seconds": 15,
+      "sha256": "dd3459421e1dae5c3a4ad8bf66a485a924797a62bf61d99b3dcf8032c06df112",
+      "label": "scottish",
+      "runtimeMs": 115.27741700410843
+    },
+    {
+      "caseId": "SAA90:english191:15",
+      "seconds": 15,
+      "sha256": "6ab1744259f1f37151e836c8b53d4ba05882b409e92282cb7c86f9b1c824b688",
+      "label": "north_america",
+      "runtimeMs": 111.56729201320559
+    },
+    {
+      "caseId": "SAA90:english194:15",
+      "seconds": 15,
+      "sha256": "2503b344497de4ceaa6ca24521cad317f571c29c611472bfe1245533f8f95357",
+      "label": "english",
+      "runtimeMs": 113.94666699925438
+    },
+    {
+      "caseId": "SAA90:english2:15",
+      "seconds": 15,
+      "sha256": "6df91cbfe22238d3327cded02395cda61b00fb9290448d45cdd1a6dfeff26a3c",
+      "label": "welsh",
+      "runtimeMs": 112.18933298368938
+    },
+    {
+      "caseId": "SAA90:english213:15",
+      "seconds": 15,
+      "sha256": "1d7f5673eac3d224dd6c4420050c6b9fdd5387040310d63087bf2f73f2cc2d21",
+      "label": "north_america",
+      "runtimeMs": 115.82491599256173
+    },
+    {
+      "caseId": "SAA90:english236:15",
+      "seconds": 15,
+      "sha256": "1dda62f6647c60c2e987d46827ed44d92c4ddb3bd288555a1119cd6caf22409a",
+      "label": "welsh",
+      "runtimeMs": 115.34054100047797
+    },
+    {
+      "caseId": "SAA90:english237:15",
+      "seconds": 15,
+      "sha256": "d82cfc380d671875207c0f89b92c33a69847457358bfb50750e368001d0182e6",
+      "label": "north_america",
+      "runtimeMs": 112.04120801994577
+    },
+    {
+      "caseId": "SAA90:english252:15",
+      "seconds": 15,
+      "sha256": "93e7e9ca2155b2d3c8caeef21c9d416ad1c56d03ffc614e12050cc66014a4488",
+      "label": "north_america",
+      "runtimeMs": 114.17187500046566
+    },
+    {
+      "caseId": "SAA90:english284:15",
+      "seconds": 15,
+      "sha256": "e17d4ba1db4204d84142a4b34c2f7c54023f24b18688e385eac4d04e1c28fb93",
+      "label": "north_america",
+      "runtimeMs": 112.73020898806863
+    },
+    {
+      "caseId": "SAA90:english290:15",
+      "seconds": 15,
+      "sha256": "3f7cb314baa38beae3f580ec81cafaf181b956505a4e0b3f54950356f75926b8",
+      "label": "north_america",
+      "runtimeMs": 111.94312499719672
+    },
+    {
+      "caseId": "SAA90:english334:15",
+      "seconds": 15,
+      "sha256": "78c4efd34ec73e82f36ad6ab16b6267826d5aa82d31cbb550d99e2434df5a676",
+      "label": "welsh",
+      "runtimeMs": 112.37599997548386
+    },
+    {
+      "caseId": "SAA90:english341:15",
+      "seconds": 15,
+      "sha256": "d1c2331e7b7fdd0d52df356eb14033b5d0e6c9317f38493a1878f7e5efcde85e",
+      "label": "north_america",
+      "runtimeMs": 111.80166600388475
+    },
+    {
+      "caseId": "SAA90:english350:15",
+      "seconds": 15,
+      "sha256": "83d48caeffbb083f0e88221877cb128de7d261593288352070a08355a94c68e5",
+      "label": "welsh",
+      "runtimeMs": 111.49587499676272
+    },
+    {
+      "caseId": "SAA90:english363:15",
+      "seconds": 15,
+      "sha256": "b43cacc885648bd430c020d609bc02254bdc22dcad04ba8c7b5c057ccb7834c6",
+      "label": "english",
+      "runtimeMs": 113.3364999841433
+    },
+    {
+      "caseId": "SAA90:english365:15",
+      "seconds": 15,
+      "sha256": "e0a21b2004c91dbd3b2191659bc65305ec28b4d9141b58acd73639a3d4d15271",
+      "label": "english",
+      "runtimeMs": 113.25304099591449
+    },
+    {
+      "caseId": "SAA90:english366:15",
+      "seconds": 15,
+      "sha256": "da5486e7ef1682085d37eaec36bf6dd0b704eb5ceea1bab99e57d6c640d6b454",
+      "label": "english",
+      "runtimeMs": 112.87716700462624
+    },
+    {
+      "caseId": "SAA90:english367:15",
+      "seconds": 15,
+      "sha256": "f3bc4027cfc72bb708a61281b732b103e3db9e86bf924f1b5e307d4b66af257d",
+      "label": "welsh",
+      "runtimeMs": 112.36616701353341
+    },
+    {
+      "caseId": "SAA90:english374:15",
+      "seconds": 15,
+      "sha256": "bb4e445eaaf39ec10d871142dc8b6a0410f4b92fd8a35a93e04b3c136999c903",
+      "label": "welsh",
+      "runtimeMs": 112.94737498974428
+    },
+    {
+      "caseId": "SAA90:english376:15",
+      "seconds": 15,
+      "sha256": "5b3bc74475968cf324bdadd4d4439a545d8daf10c9b2485e1b6f64f0d934afa3",
+      "label": "north_america",
+      "runtimeMs": 113.43533397302963
+    },
+    {
+      "caseId": "SAA90:english38:15",
+      "seconds": 15,
+      "sha256": "49ebe7cf9742073e31bb93f20282a32d13a0cc09afd700e064cf8f100c372bbc",
+      "label": "english",
+      "runtimeMs": 112.18700002063997
+    },
+    {
+      "caseId": "SAA90:english393:15",
+      "seconds": 15,
+      "sha256": "4ac6a131ae15b5602ae43bba4c9d345d6b2008bd534467f0d40171b9f149e0e8",
+      "label": "north_america",
+      "runtimeMs": 113.40237502008677
+    },
+    {
+      "caseId": "SAA90:english396:15",
+      "seconds": 15,
+      "sha256": "d23037a065cd7f6582457b645ddd2b17eb0e3699e049e975ec5d1650d6d0ec69",
+      "label": "north_america",
+      "runtimeMs": 113.15683400607668
+    },
+    {
+      "caseId": "SAA90:english40:15",
+      "seconds": 15,
+      "sha256": "0361f8e6e411cc573651452314a3c65dea7208c5aa37c8b9de327b3e63a2b42f",
+      "label": "welsh",
+      "runtimeMs": 111.1975829990115
+    },
+    {
+      "caseId": "SAA90:english413:15",
+      "seconds": 15,
+      "sha256": "3f0b53a01f5990ce47287b1b8d64349702a608344ca4201d3f75c1b622923490",
+      "label": "english",
+      "runtimeMs": 113.9966250048019
+    },
+    {
+      "caseId": "SAA90:english417:15",
+      "seconds": 15,
+      "sha256": "35c531e831efac6effcd68c391b09115af8f306d691da58ba4e0145afe71479d",
+      "label": "welsh",
+      "runtimeMs": 113.04745901725255
+    },
+    {
+      "caseId": "SAA90:english433:15",
+      "seconds": 15,
+      "sha256": "9c5c0f465b4a68a74169abbb40209e4216ef88afb75c625c216d5c63582f5103",
+      "label": "romance",
+      "runtimeMs": 111.45270799170248
+    },
+    {
+      "caseId": "SAA90:english450:15",
+      "seconds": 15,
+      "sha256": "4cb8d743da17cd25bc648a59c2e3f32f73e019b6530587568edc7ec568b0bab0",
+      "label": "south_african",
+      "runtimeMs": 111.40104199876077
+    },
+    {
+      "caseId": "SAA90:english456:15",
+      "seconds": 15,
+      "sha256": "a2c98c7f3fce2482ea70d0706666c54d42cf20085f40d494d57994a50d6b33bc",
+      "label": "english",
+      "runtimeMs": 112.33279199223034
+    },
+    {
+      "caseId": "SAA90:english459:15",
+      "seconds": 15,
+      "sha256": "59bdf4c36e50b04ed085daf4e2aea98ca0bf5d26223e61d76aae468027d282e7",
+      "label": "north_america",
+      "runtimeMs": 113.57487499481067
+    },
+    {
+      "caseId": "SAA90:english460:15",
+      "seconds": 15,
+      "sha256": "c36f8d89d1584b91d81d2efe91b6b8be117f47b0df9a137e7baf6005048049b7",
+      "label": "english",
+      "runtimeMs": 112.13766600121744
+    },
+    {
+      "caseId": "SAA90:english465:15",
+      "seconds": 15,
+      "sha256": "8297369c236e19ffd787638af7462dde5b0aa39e54a3206150c5b65e60ee4741",
+      "label": "welsh",
+      "runtimeMs": 111.66004202095792
+    },
+    {
+      "caseId": "SAA90:english473:15",
+      "seconds": 15,
+      "sha256": "2ac9f2172d910c68e45cce20cb1384caf25e1b33d9d840fb52d3719328f3f7a2",
+      "label": "english",
+      "runtimeMs": 112.10916700656526
+    },
+    {
+      "caseId": "SAA90:english487:15",
+      "seconds": 15,
+      "sha256": "6c832183dae60e6a61b9c97512cc2a6142058954fe5e041bfac935a13b077139",
+      "label": "english",
+      "runtimeMs": 112.2441670158878
+    },
+    {
+      "caseId": "SAA90:english493:15",
+      "seconds": 15,
+      "sha256": "c675e2cc306fe064d33c0cb4a5a3a084d0c36b44ceac619f075d3c0979cd60b9",
+      "label": "romance",
+      "runtimeMs": 112.821165996138
+    },
+    {
+      "caseId": "SAA90:english496:15",
+      "seconds": 15,
+      "sha256": "7264672c1f0f243c482c81578cc6a1c129cd6992b11994a4eb0472676897dc4e",
+      "label": "english",
+      "runtimeMs": 110.99358400679193
+    },
+    {
+      "caseId": "SAA90:english529:15",
+      "seconds": 15,
+      "sha256": "b0a04720cc6020458d2e39a76eb9a28008d5609a6935a90d99da0882cee010ec",
+      "label": "north_america",
+      "runtimeMs": 111.2941250030417
+    },
+    {
+      "caseId": "SAA90:english575:15",
+      "seconds": 15,
+      "sha256": "430ea623bbf92915decfe0983641fef160e38df8d833f88b47476561ad9593a4",
+      "label": "north_america",
+      "runtimeMs": 112.28525001206435
+    },
+    {
+      "caseId": "SAA90:english582:15",
+      "seconds": 15,
+      "sha256": "8b4e6670b1959a5a8de91b0e4af72f405f0f07a72dcb674829dfcd610d1a1dc5",
+      "label": "scottish",
+      "runtimeMs": 113.59629200887866
+    },
+    {
+      "caseId": "SAA90:english589:15",
+      "seconds": 15,
+      "sha256": "f9c2fc7f3eb70231d19d3250ac59257e6a0bbbb0bdfcfcd0c27fc759cca3a266",
+      "label": "welsh",
+      "runtimeMs": 113.15499999909662
+    },
+    {
+      "caseId": "SAA90:english612:15",
+      "seconds": 15,
+      "sha256": "a6f54346f2d9505976a9b780daae0597d5e7f607810a4e7491006efc86307157",
+      "label": "welsh",
+      "runtimeMs": 112.19549999805167
+    },
+    {
+      "caseId": "SAA90:english618:15",
+      "seconds": 15,
+      "sha256": "5aa6e4b42cf5a57cd480df0647df6c710c29bbf4ee8ce223b8b5d827aacd2c73",
+      "label": "north_america",
+      "runtimeMs": 112.76283298502676
+    },
+    {
+      "caseId": "SAA90:english62:15",
+      "seconds": 15,
+      "sha256": "f5db4085a0b16b63dade71a7f8920f4fa049b0cbcc7d5670e6714a9d571bd517",
+      "label": "north_america",
+      "runtimeMs": 116.7184170044493
+    },
+    {
+      "caseId": "SAA90:english628:15",
+      "seconds": 15,
+      "sha256": "6af873631af89873d9c5d4dc9968bd270d161a2fc58abaed975fba0b957dcff8",
+      "label": "north_america",
+      "runtimeMs": 116.94383400026709
+    },
+    {
+      "caseId": "SAA90:english643:15",
+      "seconds": 15,
+      "sha256": "bd1741204cae90fc465381ed7c8f537ac2a32c7603d1e6b00c93eb5c0ce438bb",
+      "label": "north_america",
+      "runtimeMs": 114.82650000834838
+    },
+    {
+      "caseId": "SAA90:english653:15",
+      "seconds": 15,
+      "sha256": "c94c858d584c5995964cfcc7e94da36fb8ec53ffc576c4a34863461b3b3a5228",
+      "label": "welsh",
+      "runtimeMs": 112.54825000651181
+    },
+    {
+      "caseId": "SAA90:english656:15",
+      "seconds": 15,
+      "sha256": "0a07530c181e574227a3a9b468ad83120b17012d2d0aa12e0feba50c7ad8a002",
+      "label": "north_america",
+      "runtimeMs": 112.73704099585302
+    },
+    {
+      "caseId": "SAA90:english66:15",
+      "seconds": 15,
+      "sha256": "692e336b9492aa50575010889b39acf47d84c67a2e749956563cf4da7cfe845f",
+      "label": "north_america",
+      "runtimeMs": 113.34654199890792
+    },
+    {
+      "caseId": "SAA90:english76:15",
+      "seconds": 15,
+      "sha256": "e6af146bf92e4543a1fb5d47d4210589cfa0dc59caf333add0198a31df187ae0",
+      "label": "north_america",
+      "runtimeMs": 113.95341699244455
+    },
+    {
+      "caseId": "SAA90:english9:15",
+      "seconds": 15,
+      "sha256": "79127f7d10c84da1963b6eb49c36b08cc32019c22d183218573f41808415fc42",
+      "label": "north_america",
+      "runtimeMs": 113.79962501814589
+    },
+    {
+      "caseId": "SAA90:english98:15",
+      "seconds": 15,
+      "sha256": "f84d164d98c13bfac449a07b31543b23f075d47e8ae5945a1a7110ee2ce1bd1d",
+      "label": "north_america",
+      "runtimeMs": 114.37716698856093
+    },
+    {
+      "caseId": "SAA90:korean1:15",
+      "seconds": 15,
+      "sha256": "148a33822ca6809bf5c96595b808cfa99b1e948654a689f15ede153fab8cf850",
+      "label": "east_asia",
+      "runtimeMs": 113.56987501494586
+    },
+    {
+      "caseId": "SAA90:korean10:15",
+      "seconds": 15,
+      "sha256": "72a32b0a51155695ee28a48287de8ad80e73a40de6bdd4d65eb89e1a6e8042fe",
+      "label": "east_asia",
+      "runtimeMs": 115.18662501475774
+    },
+    {
+      "caseId": "SAA90:korean11:15",
+      "seconds": 15,
+      "sha256": "7488d7401511574d6887ce5d3ff3804a7b0ac893d49b8921876d4d2c68617d7b",
+      "label": "east_asia",
+      "runtimeMs": 111.83483299100772
+    },
+    {
+      "caseId": "SAA90:korean12:15",
+      "seconds": 15,
+      "sha256": "05e0f4611c3a02ccbd3f383105671c7246ed428756f258c34ef76f2ef6fa6928",
+      "label": "east_asia",
+      "runtimeMs": 112.67641701851971
+    },
+    {
+      "caseId": "SAA90:korean17:15",
+      "seconds": 15,
+      "sha256": "9956d761d261a9dd707a36abe10391abe26d341df6c10f4917e216d3730bca6e",
+      "label": "east_asia",
+      "runtimeMs": 113.74662499292754
+    },
+    {
+      "caseId": "SAA90:korean18:15",
+      "seconds": 15,
+      "sha256": "badbeb910d15f819ae18f7d41148c7452ab83ab6507cf09656aa64c6e5ac19af",
+      "label": "east_asia",
+      "runtimeMs": 115.63804099569097
+    },
+    {
+      "caseId": "SAA90:korean21:15",
+      "seconds": 15,
+      "sha256": "9db90dc500a1c797907d057698c82fcebd4c73df30562a9cc967f75ab109e56f",
+      "label": "east_asia",
+      "runtimeMs": 115.0211250060238
+    },
+    {
+      "caseId": "SAA90:korean24:15",
+      "seconds": 15,
+      "sha256": "b9b8c77824d8b4c6c056c9fabd474790161ff6ad66721d1129a371862dbac541",
+      "label": "east_asia",
+      "runtimeMs": 111.4862090034876
+    },
+    {
+      "caseId": "SAA90:korean27:15",
+      "seconds": 15,
+      "sha256": "79db2ba9f7f819086d614d0790acb6b81bbed2c6abff17eef12302a3cc19c501",
+      "label": "southeast_asia",
+      "runtimeMs": 111.76004199660383
+    },
+    {
+      "caseId": "SAA90:korean29:15",
+      "seconds": 15,
+      "sha256": "1b0c64365c60fcbbc34da05bf2d700b7f6c90fd4e23b2d6ad43c25cef055b918",
+      "label": "romance",
+      "runtimeMs": 112.90970799745992
+    },
+    {
+      "caseId": "SAA90:korean32:15",
+      "seconds": 15,
+      "sha256": "1f14b760b57087e79a10f26c00f9c36eae88ba0a0553dd69abfd145861efc317",
+      "label": "east_asia",
+      "runtimeMs": 112.81237500952557
+    },
+    {
+      "caseId": "SAA90:korean45:15",
+      "seconds": 15,
+      "sha256": "c976d625369b081dc66c39170bc38932d1fdc5e552fcc1ae747688989644df5c",
+      "label": "east_asia",
+      "runtimeMs": 112.40091701620258
+    },
+    {
+      "caseId": "SAA90:korean51:15",
+      "seconds": 15,
+      "sha256": "bbc35d3645f94e52ff029b9c768ae18b75255ccb8a6dafd9c98e445c62d6cf87",
+      "label": "east_asia",
+      "runtimeMs": 113.0620840121992
+    },
+    {
+      "caseId": "SAA90:korean53:15",
+      "seconds": 15,
+      "sha256": "d71027cd0566db9b52f3e4f1c795052906bc6bc21d816d55a04cdefe2764d95d",
+      "label": "east_asia",
+      "runtimeMs": 112.2525829996448
+    },
+    {
+      "caseId": "SAA90:korean54:15",
+      "seconds": 15,
+      "sha256": "964b0cc121b34a8bb2c17ff3323676a5bf54c8cb0e7b24769c583675d2731626",
+      "label": "east_asia",
+      "runtimeMs": 112.46383300749585
+    },
+    {
+      "caseId": "SAA90:korean55:15",
+      "seconds": 15,
+      "sha256": "5627b139e3bb5a17e3882478f8c3e3aa06de576d1380afab7cb1e9a1732a572e",
+      "label": "southeast_asia",
+      "runtimeMs": 115.1962080039084
+    },
+    {
+      "caseId": "NovelKorean:korean56:15",
+      "seconds": 15,
+      "sha256": "eace1034b1439b29b6562c337e87698538480ec95688e9bed7b59041dc023219",
+      "label": "east_asia",
+      "runtimeMs": 115.123041003244
+    },
+    {
+      "caseId": "SAA90:korean57:15",
+      "seconds": 15,
+      "sha256": "a09b458f304435c9b3fdde03c215de3b7e03324dad508abf9c21ef198d4d32ff",
+      "label": "east_asia",
+      "runtimeMs": 113.8059999793768
+    },
+    {
+      "caseId": "NovelKorean:korean59:15",
+      "seconds": 15,
+      "sha256": "1002b076ff407898c09c7c6360c3e084d6a85b6fdbd91f0d5765fd64c4f6ab84",
+      "label": "southeast_asia",
+      "runtimeMs": 112.88125001010485
+    },
+    {
+      "caseId": "SAA90:korean60:15",
+      "seconds": 15,
+      "sha256": "690f94f920bd346f378ebb638c98d230e601cbc3e8583692fca1b17893954028",
+      "label": "east_asia",
+      "runtimeMs": 113.60379098914564
+    },
+    {
+      "caseId": "SAA90:korean61:15",
+      "seconds": 15,
+      "sha256": "39b2e2212ba350bd18de638be4b900fb113da30c39e968d8ed360727b5337529",
+      "label": "east_asia",
+      "runtimeMs": 113.9362080139108
+    },
+    {
+      "caseId": "NovelKorean:korean62:15",
+      "seconds": 15,
+      "sha256": "f2af9a63b02f12c1bf571dd248250d1c449ee9fe81624511d5c20ad3dca492ea",
+      "label": "romance",
+      "runtimeMs": 112.08045901730657
+    },
+    {
+      "caseId": "NovelKorean:korean63:15",
+      "seconds": 15,
+      "sha256": "3e04b5e63e9c0b60d7ecc899debb8a886d887ec045c94712ce00aa00f666eea3",
+      "label": "other",
+      "runtimeMs": 115.0351660035085
+    },
+    {
+      "caseId": "NovelKorean:korean64:15",
+      "seconds": 15,
+      "sha256": "29b2019a0845eef28988dbfa7628bb48206abfe8adc0ea598b6feafbefca7a33",
+      "label": "romance",
+      "runtimeMs": 113.54620900237933
+    },
+    {
+      "caseId": "SAA90:korean65:15",
+      "seconds": 15,
+      "sha256": "2802cb7be086c6ee1c90f387ac9d80af0b457611736b824479336ad01dc12157",
+      "label": "east_asia",
+      "runtimeMs": 113.87245799414814
+    },
+    {
+      "caseId": "SAA90:korean66:15",
+      "seconds": 15,
+      "sha256": "08bdc6140314147e024b9848846aaadc6a4056e71f223630245930767e1eb164",
+      "label": "romance",
+      "runtimeMs": 112.73374999291264
+    },
+    {
+      "caseId": "SAA90:korean69:15",
+      "seconds": 15,
+      "sha256": "3f977b7e33d56c8d14ca8b746f01840a808f58aefee12cc133bcfd1409ab5c9d",
+      "label": "romance",
+      "runtimeMs": 112.21241598832421
+    },
+    {
+      "caseId": "SAA90:korean7:15",
+      "seconds": 15,
+      "sha256": "430cecf8c4a35af6f6e2209ad80b2ab09b10be176734b06677dba75b09963775",
+      "label": "romance",
+      "runtimeMs": 112.68708301940933
+    },
+    {
+      "caseId": "NovelKorean:korean71:15",
+      "seconds": 15,
+      "sha256": "ae9a80c03a7f0b672a160577fe519d4deefbeb08e3a23fc0b89c064b3fde33e9",
+      "label": "romance",
+      "runtimeMs": 111.28691700287163
+    },
+    {
+      "caseId": "NovelKorean:korean72:15",
+      "seconds": 15,
+      "sha256": "7ff8070551c7797a174a8754c21171c89aac0613e0d1ecd87a9786aec6f1a602",
+      "label": "southeast_asia",
+      "runtimeMs": 113.51687498972751
+    },
+    {
+      "caseId": "NovelKorean:korean74:15",
+      "seconds": 15,
+      "sha256": "9868dc18feb517b1e7a7b7bfe04091b1a5de6dbbdc0eb77035b30fba8358519c",
+      "label": "east_asia",
+      "runtimeMs": 111.54870802420191
+    },
+    {
+      "caseId": "NovelKorean:korean75:15",
+      "seconds": 15,
+      "sha256": "acd66f36a0a25e13e40ad6c12fae6c7721015d55819277dc2958d9c6a68bb056",
+      "label": "other",
+      "runtimeMs": 114.15416598902084
+    },
+    {
+      "caseId": "NovelKorean:korean79:15",
+      "seconds": 15,
+      "sha256": "09c8ebc510b0681fa8110fe178df971883553fae3462d601b47bab5d24bdefcf",
+      "label": "east_asia",
+      "runtimeMs": 114.37845800537616
+    },
+    {
+      "caseId": "NovelKorean:korean81:15",
+      "seconds": 15,
+      "sha256": "a91ac3b9177f68b89884d0ec77e3eabfc737cb50d91def3850b6a3ca5f7d5d3f",
+      "label": "east_asia",
+      "runtimeMs": 111.64316700887866
+    },
+    {
+      "caseId": "NovelKorean:korean82:15",
+      "seconds": 15,
+      "sha256": "24cd2e81fa486677754b743241f4e30e750b46d75119b20c60f476837309abdf",
+      "label": "romance",
+      "runtimeMs": 111.18129198439419
+    },
+    {
+      "caseId": "SAA90:korean83:15",
+      "seconds": 15,
+      "sha256": "1d6ada6f0479ab9d5d16cbe1580f76479243e89a954c2499a03e7f78702cb6c6",
+      "label": "east_asia",
+      "runtimeMs": 112.41316600353457
+    },
+    {
+      "caseId": "SAA90:korean84:15",
+      "seconds": 15,
+      "sha256": "4bd8e7612d9105dd309384ba56b1b51dc1bc6da9e2b9b76bf7e55623d14c5c5a",
+      "label": "east_asia",
+      "runtimeMs": 112.02812500414439
+    },
+    {
+      "caseId": "SAA90:korean86:15",
+      "seconds": 15,
+      "sha256": "0774f4ce4a0c876ff41f1554ccc886ede59eae4a81e5634a0ef7b4747400673e",
+      "label": "east_asia",
+      "runtimeMs": 112.3877500067465
+    },
+    {
+      "caseId": "SAA90:korean87:15",
+      "seconds": 15,
+      "sha256": "a8817a5fa5e45d761cba28f0f3a04e5a3b5572f0bb8e4c23a1010f798c841d52",
+      "label": "east_asia",
+      "runtimeMs": 113.45833298400976
+    },
+    {
+      "caseId": "SAA90:korean89:15",
+      "seconds": 15,
+      "sha256": "16888502d5c19f9253343b1cfd93d1354eee3f2f8e687c5089b4ac2c9f78675e",
+      "label": "east_asia",
+      "runtimeMs": 112.96683401451446
+    },
+    {
+      "caseId": "NovelKorean:korean90:15",
+      "seconds": 15,
+      "sha256": "50d40065476c0a9722cd7e9505c26d71c131b9654eb0efd9f6b36bef37b2dc23",
+      "label": "east_asia",
+      "runtimeMs": 112.11929097771645
+    },
+    {
+      "caseId": "NovelKorean:korean91:15",
+      "seconds": 15,
+      "sha256": "26d487280603f64ad2e6399644e1aaf19134a0370b45e6805017f095489823e6",
+      "label": "east_asia",
+      "runtimeMs": 112.00233298586681
+    },
+    {
+      "caseId": "SAA90:korean92:15",
+      "seconds": 15,
+      "sha256": "de043d4e3a1156f1f8109dae2392e09dd81013dc4c7eb0267caeeabe38de1da7",
+      "label": "romance",
+      "runtimeMs": 112.773125001695
+    },
+    {
+      "caseId": "NovelKorean:korean93:15",
+      "seconds": 15,
+      "sha256": "e7d368d15d4a2ba6de4a4f288761be58128680c723d98b57727f07bfcbeb0b40",
+      "label": "east_asia",
+      "runtimeMs": 112.71058299462311
+    },
+    {
+      "caseId": "SAA90:korean95:15",
+      "seconds": 15,
+      "sha256": "b4dd1b2ca2d9c7dbdb26dc37d0d052000ca5a6e308b00be6a4c817da6e553a1a",
+      "label": "romance",
+      "runtimeMs": 112.25283399107866
+    },
+    {
+      "caseId": "NovelKorean:korean96:15",
+      "seconds": 15,
+      "sha256": "b6013eec8611be1bab97176a4b5479b06e3a82b036986e473edf394f4c2e9dbb",
+      "label": "east_asia",
+      "runtimeMs": 113.19862501113676
+    },
+    {
+      "caseId": "NovelKorean:korean97:15",
+      "seconds": 15,
+      "sha256": "d5f13671a7c146000560a3f104f908c81f6cb1b5511812a626acb3da246b1524",
+      "label": "romance",
+      "runtimeMs": 114.81991698383354
+    },
+    {
+      "caseId": "NovelKorean:korean98:15",
+      "seconds": 15,
+      "sha256": "a60caa82fa0d12ba5440498e4a9e7a4fa23029c65be6e38b3160f19c6d50f2ea",
+      "label": "east_asia",
+      "runtimeMs": 112.5408329826314
+    }
+  ],
+  "concurrentWork": "First attempt overlapped Electron integration tests; retain for transparency, do not quote as idle latency."
+}

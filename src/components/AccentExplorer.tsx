@@ -456,8 +456,8 @@ export function AccentExplorer({
                   : result.segmentCheck === "varied"
                     ? "구간에 따라 후보가 달라요. 다른 녹음과도 비교해 보세요."
                     : result.segmentCheck === "insufficient"
-                      ? "일부 구간의 소리가 부족해 전체 녹음의 후보를 보여드려요."
-                      : "20초 이상 녹음하면 앞뒤 구간도 비교해요."}
+                      ? "일부 구간의 소리가 부족해 잘 들리는 구간의 후보만 보여드려요."
+                      : "15초를 넘기면 앞뒤 15초 구간도 비교해요."}
               </p>
               <p className="accent-meaning">
                 이 순서는 지원되는 계열 중 가까운 후보예요. 발음의 완성도나 실제
@@ -482,8 +482,8 @@ export function AccentExplorer({
           <div className="accent-scope">
             <Info size={17} />
             <p>
-              한국어 영향 등 지원 범위 밖의 악센트도 기존 후보로 분류될 수
-              있어요. 결과는 참고용으로 살펴봐 주세요.
+              동아시아 계열은 한국어·중국어 등을, 북미 계열은 미국·캐나다 등을
+              함께 묶어요. 이 결과로 개별 국가를 구분할 수는 없어요.
             </p>
           </div>
           <details className="accent-supported">
@@ -494,6 +494,11 @@ export function AccentExplorer({
               ))}
             </div>
           </details>
+          <p className="accent-footnote">
+            Voxlect Small · 맥에서 무료로 분석 · 15초를 넘으면 두 구간을
+            종합해요. ‘기타’도 학습된 계열이며, 모르는 악센트를 거르는 판정은
+            아니에요.
+          </p>
         </aside>
       </div>
       <section className="l1-explorer" aria-labelledby="l1-heading">

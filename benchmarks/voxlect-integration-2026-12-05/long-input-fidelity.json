@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "trainingSteps": 0,
+  "loader": {
+    "parameters": 90434077,
+    "strictLoadMissingKeys": [],
+    "strictLoadUnexpectedKeys": [],
+    "sourceSha256": "56e24f530b1d3002d8378ddd6a3a067b286131dcec4dab4ee04e181eb31f8ecb",
+    "cpuPatchedSourceSha256": "ec036ac7cd859897a81644a07dd647b80318fd95704a2edf7f8df4333e193de1",
+    "changes": [
+      "Two .cuda() casts use input tensor device",
+      "Offline encoder-only construction; every published tensor strictly loaded",
+      "Published Transformers 4.46.3 and loralib 0.1.2 used"
+    ],
+    "extraBaseWeightsDownloaded": false,
+    "trainingSteps": 0,
+    "restoredTensorAliasesFromCheckpointMetadata": {
+      "embed_positions": "backbone_model.encoder.embed_positions.weight"
+    }
+  },
+  "cases": [
+    {
+      "file": "english173-20s",
+      "sha256": "6ead4ea0cc5b20fb86c22eb44c36f57132b17a33dfff884b98a1d47aa66b5889",
+      "windows": [
+        {
+          "startSeconds": 0.0,
+          "durationSeconds": 15.0,
+          "label": "north_america"
+        },
+        {
+          "startSeconds": 5.0,
+          "durationSeconds": 15.0,
+          "label": "north_america"
+        }
+      ],
+      "aggregateTop3": [
+        "north_america",
+        "romance",
+        "other"
+      ],
+      "maxSoftmaxDelta": 1.5919617196713531e-06,
+      "wholeInputCovered": true
+    },
+    {
+      "file": "english173-repeated-30s",
+      "sha256": "212ed72a0923a1553609145f7fddb76e861256ca77affd343aa31272bfc0adf0",
+      "windows": [
+        {
+          "startSeconds": 0.0,
+          "durationSeconds": 15.0,
+          "label": "north_america"
+        },
+        {
+          "startSeconds": 15.0,
+          "durationSeconds": 15.0,
+          "label": "north_america"
+        }
+      ],
+      "aggregateTop3": [
+        "north_america",
+        "romance",
+        "other"
+      ],
+      "maxSoftmaxDelta": 3.703700303114843e-07,
+      "wholeInputCovered": true
+    }
+  ],
+  "scope": "Runtime coverage and aggregate numerical fidelity; repeated 30s is not a new person or an accuracy estimate."
+}

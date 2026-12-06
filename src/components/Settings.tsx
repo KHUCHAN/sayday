@@ -285,8 +285,11 @@ export function SettingsPage({
       </section>
       <div className="about-line">
         <span className="small-brand">sayday.</span>
-        <span>Version 1.1.0 · Made for a little more confidence.</span>
+        <span>Version 1.4.0 · Made for a little more confidence.</span>
       </div>
+      <p className="accent-footnote">
+        Voxlect 악센트 분석 모델은 비상업적 이용만 지원해요.
+      </p>
     </>
   );
 }

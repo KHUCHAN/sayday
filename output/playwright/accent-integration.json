@@ -1,8 +1,8 @@
 {
   "actualModel": true,
-  "firstClickToResultMs": 1456,
-  "usTopLabel": "us",
-  "ukTopLabel": "england",
+  "firstClickToResultMs": 1580,
+  "usTopLabel": "north_america",
+  "ukTopLabel": "english",
   "shortInputRejected": true,
   "noiseRejectedWithoutCandidates": true,
   "recoveredAfterNoise": true,

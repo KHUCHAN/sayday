@@ -1,4 +1,10 @@
-# Validation evidence — free offline v1.3.0
+# Validation evidence — free offline v1.4.0
+
+## Default Voxlect accent model (v1.4.0)
+
+The actual FP32 ONNX port preserved all 339 native top-1/top-3 sets; both Q8 candidates failed and are excluded. Production CPU inference on this M5 Pro measured 110.7/112.9ms median/p95 for 10s WAV, excluding the quality gate and UI. Source and frozen workers passed 13 cases each, including 10/15/20/30s coverage, partial-noise reporting and invalid-input recovery. All 15 unit and 13 actual Electron tests passed. The packaged app passed real US/UK/Korean files, L1→Voxlect switching, word/phone feedback, both voices and restart. The new frozen build also passed 18 L1 and 50 voice requests. No physical-microphone coverage is claimed. [Full report and numerical evidence](voxlect-integration.md).
+
+Earlier evidence below describes earlier releases and remains historical.
 
 ## L1 accent comparison (v1.3.0)
 

@@ -38,10 +38,26 @@ for source in json.loads((ROOT / "tests/fixtures/accent-sources.json").read_text
         g = math.gcd(rate, 16000)
         x = resample_poly(x, 16000 // g, rate // g).astype("float32")
     sf.write(OUT / f"{source['id']}.wav", x[:160000], 16000, subtype="PCM_16")
+    if len(x) >= 240000:
+        sf.write(OUT / f"{source['id']}-15s.wav", x[:240000], 16000, subtype="PCM_16")
     if len(x) >= 320000:
         sf.write(OUT / f"{source['id']}-20s.wav", x[:320000], 16000, subtype="PCM_16")
     if source["expectedLabel"] == "us":
         sf.write(OUT / "short.wav", x[:48000], 16000, subtype="PCM_16")
+        # Same-speaker repetition checks the 30s runtime boundary, not accuracy
+        # on a new human or a naturally occurring 30s recording.
+        repeated = np.tile(x, 2)[:480000]
+        sf.write(OUT / "english173-repeated-30s.wav", repeated, 16000, subtype="PCM_16")
+        for name, tail in [
+            ("silence", np.zeros(240000, np.float32)),
+            ("noise", np.random.default_rng(20261205).normal(0, 0.02, 240000)),
+        ]:
+            sf.write(
+                OUT / f"partial-{name}.wav",
+                np.concatenate([x[:240000], tail]),
+                16000,
+                subtype="PCM_16",
+            )
 sf.write(OUT / "silence.wav", np.zeros(192000), 16000, subtype="PCM_16")
 sf.write(
     OUT / "noise.wav",

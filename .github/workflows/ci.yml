@@ -39,8 +39,8 @@ jobs:
       - run: pnpm build:model
       - run: .venv-model/bin/python scripts/prepare-accent-test-data.py
       - run: .venv-model/bin/python scripts/check-accent-runtime.py --runtime model-runtime/sayday-model/sayday-model
-      - run: .venv-model/bin/python scripts/check-l1-runtime.py --runtime model-runtime/sayday-model/sayday-model
-      - run: .venv-model/bin/python scripts/check-voice-runtime.py --runtime model-runtime/sayday-model/sayday-model
+      - run: .venv-model/bin/python scripts/check-l1-runtime.py --runtime model-runtime/sayday-model/sayday-model --output-dir benchmarks/voxlect-integration-2026-12-05/l1
+      - run: .venv-model/bin/python scripts/check-voice-runtime.py --runtime model-runtime/sayday-model/sayday-model --output-dir benchmarks/voxlect-integration-2026-12-05/voices
       - run: pnpm test:integration
       - run: pnpm package:mac
       - run: pnpm test:packaged
@@ -51,4 +51,7 @@ jobs:
           path: |
             playwright-report/
             output/playwright/
+            benchmarks/voxlect-integration-2026-12-05/frozen-accent-runtime.json
+            benchmarks/voxlect-integration-2026-12-05/l1/
+            benchmarks/voxlect-integration-2026-12-05/voices/
           retention-days: 14

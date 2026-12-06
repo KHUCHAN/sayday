@@ -7,7 +7,7 @@
   "selectionSurvivesRestart": true,
   "invalidInputRejected": true,
   "cancellationAndRecoveryPassed": true,
-  "cancellationMs": 3,
+  "cancellationMs": 2,
   "concurrentAssessmentSurvived": true,
   "httpRequests": 0,
   "physicalSpeakerAudibilityVerified": false

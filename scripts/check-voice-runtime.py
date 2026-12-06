@@ -14,6 +14,7 @@ import soundfile as sf
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("--runtime")
+parser.add_argument("--output-dir", type=Path)
 args = parser.parse_args()
 texts = json.loads((ROOT / "benchmarks/tts-2026-12-05/protocol.json").read_text())[
     "texts"
@@ -78,7 +79,7 @@ for line in process.stdout.splitlines():
     except json.JSONDecodeError:
         pass
 assert messages[0]["ready"]
-assert messages[0]['role']=='voice'
+assert messages[0]["role"] == "voice"
 messages = {m["id"]: m for m in messages if "id" in m}
 assert len(messages) == len(requests)
 groups = {voice: [] for voice in ["heart", "serena"]}
@@ -97,6 +98,8 @@ for request, (voice, index, reject) in zip(requests, descriptions):
     audio, rate = sf.read(io.BytesIO(wav), dtype="float32")
     assert rate == 24000 and 0.3 < len(audio) / rate <= 120
     namespace = f"frozen-{voice}" if args.runtime else f"production-{voice}"
+    if args.output_dir:
+        namespace = args.output_dir.name + "-" + namespace
     path = ROOT / f"benchmarks/private/tts/{namespace}/{index:02d}.wav"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(wav)
@@ -109,7 +112,8 @@ for request, (voice, index, reject) in zip(requests, descriptions):
         "durationSeconds": len(audio) / rate,
     }
     groups[voice].append(record)
-out = ROOT / "benchmarks/tts-2026-12-05"
+out = args.output_dir or ROOT / "benchmarks/tts-2026-12-05"
+out.mkdir(parents=True, exist_ok=True)
 if not args.runtime:
     for voice, records in groups.items():
         (out / f"production-{voice}-synthesis.json").write_text(

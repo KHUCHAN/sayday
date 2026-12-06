@@ -19,6 +19,12 @@ command = (
 names = [
     "english173",
     "english460",
+    "korean61",
+    "english173-15s",
+    "english173-20s",
+    "english173-repeated-30s",
+    "partial-silence",
+    "partial-noise",
     "short",
     "silence",
     "noise",
@@ -46,7 +52,7 @@ cache_test = (
 )
 if cache_test:
     env["PRONUNCIADA_CACHE"] = cache_test.name
-    broken = Path(cache_test.name) / "accent"
+    broken = Path(cache_test.name) / "voxlect"
     broken.mkdir()
     (broken / "labels.json").write_text("interrupted copy")
 process = subprocess.run(
@@ -65,16 +71,33 @@ for line in process.stdout.splitlines():
     except json.JSONDecodeError:
         pass
 assert messages[0]["ready"] is True
-assert messages[0]['role']=='assessment'
+assert messages[0]["role"] == "assessment"
 byid = {m["id"]: m for m in messages if "id" in m}
-assert set(byid) == set(range(1, 8))
-assert byid[1]["result"]["candidates"][0]["label"] == "us"
-assert byid[2]["result"]["candidates"][0]["label"] == "england"
-assert all("error" in byid[i] and "result" not in byid[i] for i in [3, 4, 5, 6])
-assert byid[7]["result"]["candidates"][0]["label"] == "us", (
+assert set(byid) == set(range(1, len(names) + 1))
+assert byid[1]["result"]["candidates"][0]["label"] == "north_america"
+assert byid[2]["result"]["candidates"][0]["label"] == "english"
+assert all("error" in byid[i] and "result" not in byid[i] for i in [9, 10, 11, 12])
+assert byid[13]["result"]["candidates"][0]["label"] == "north_america", (
     "Must recover after invalid input"
 )
-assert all(byid[i]["result"]["durationSeconds"] == 10 for i in [1, 2, 7])
+assert all(byid[i]["result"]["durationSeconds"] == 10 for i in [1, 2, 3, 13])
+assert byid[4]["result"]["durationSeconds"] == 15
+for i in [7, 8]:
+    result = byid[i]["result"]
+    assert result["segmentCheck"] == "insufficient"
+    assert len(result["segments"]) == 1 and result["segments"][0]["startSeconds"] == 0
+    assert result["segments"][0]["durationSeconds"] == 15
+for i, duration in [(5, 20), (6, 30)]:
+    result = byid[i]["result"]
+    assert result["durationSeconds"] == duration
+    assert [s["startSeconds"] for s in result["segments"]] == [0, duration - 15]
+    assert all(s["durationSeconds"] == 15 for s in result["segments"])
+    assert result["segmentCheck"] in ("consistent", "varied")
+assert all(
+    m["result"]["modelVersion"] == "voxlect-small-onnx-v1"
+    for m in byid.values()
+    if "result" in m
+)
 output = {
     "passed": True,
     "runtime": "frozen" if args.runtime else "source",
@@ -84,9 +107,10 @@ output = {
 }
 path = (
     ROOT
-    / "benchmarks/model-selection-2026-12-05"
+    / "benchmarks/voxlect-integration-2026-12-05"
     / ("frozen-accent-runtime.json" if args.runtime else "source-accent-runtime.json")
 )
+path.parent.mkdir(exist_ok=True)
 path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
 print(
     json.dumps(

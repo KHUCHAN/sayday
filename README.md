@@ -8,7 +8,7 @@ Sayday helps Korean-speaking learners practice everyday American English: listen
 
 ## Install and practice
 
-[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.3.0 adds two experimental L1 accent classifiers**, alongside offline word feedback, regional Accent explorer and two neural example voices. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.4.0 makes Voxlect Small the default accent-family model**, alongside offline word feedback, regional Accent explorer and two neural example voices. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
 Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
 
@@ -20,7 +20,7 @@ installer. [Actual 115-output TTS comparison, listening samples and limits](docs
 
 Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
 
-**Accent explorer:** record or import 10–30 seconds of English to see the three closest supported accent families. Record at least 20 seconds to compare labels in the front/back sections. This does not identify nationality or measure an American percentage. The model has 16 classes, **no Korean or unknown class**; an unsupported accent can be assigned an existing label. Results and audio remain transient on your Mac.
+**Accent explorer:** record or import 10–30 seconds of English to see the three closest supported accent families. At more than 15 seconds it analyzes the first and last 15 seconds, combines their logits and reports agreement; these windows cover the whole recording. This does not identify nationality or measure an American percentage. Its 16 broad classes include **East Asia** and **North America**. East Asia cannot separate Korean/Mandarin/Japanese, and North America cannot separate US/Canada. Other is a learned category, not a reliable unknown detector. **Voxlect is for noncommercial use only**, under its original model card and source terms. Results and audio remain transient on your Mac.
 
 ![Actual offline Accent explorer result](output/playwright/20-accent-us.png)
 
@@ -71,7 +71,7 @@ The previously untested [Voxlect Small was then run locally without any training
 For 10-second recordings its broad-family matches were 52/60 on US/UK recordings,
 21/30 on the Korean subset and 110/125 on Mandarin speakers, at a 159 ms median.
 Its `East Asia` label combines Korean and Mandarin; these are not Korean-identity
-accuracy figures. The app's models and installer remain unchanged.
+accuracy figures. Version 1.4.0 now bundles the fidelity-checked **352.01 MB FP32 ONNX** port. Both ~97 MB Q8 candidates failed the declared numerical limits and are not shipped. All 339 accepted 10/15-second human views retain the original top-1 and top-3 sets. [App integration, actual runtime and test evidence](docs/voxlect-integration.md).
 
 ## Build and test
 
@@ -104,4 +104,4 @@ Audio exists only in the current studio, never in the journal. Microphone tracks
 
 [Imagegen board](design/main-and-studio.png) · [Icon](public/assets/app-icon.png) · [Final prompts](design/prompts.md)
 
-Local engines: [Pronunciada 1.1.7](https://github.com/moglearn/pronunciada), with [ZIPA](https://github.com/lingjzhu/zipa) q4 weights, and [CommonAccent ECAPA](https://huggingface.co/Jzuluaga/accent-id-commonaccent_ecapa). Sayday code is MIT; engines, weights, data and fonts retain their own licenses. See [notices](THIRD_PARTY_NOTICES.md) and [model/licenses](model/licenses). Upstream performance claims are not assumed to be our measurements.
+Local engines: [Pronunciada 1.1.7](https://github.com/moglearn/pronunciada), with [ZIPA](https://github.com/lingjzhu/zipa) q4 weights, and [Voxlect Small](https://huggingface.co/tiantiaf/voxlect-english-dialect-whisper-small). **Voxlect forbids commercial use** and retains its original OpenRAIL/model-card and Responsible AI source terms. Sayday code is MIT; engines, weights, data and fonts retain their own licenses. See [notices](THIRD_PARTY_NOTICES.md) and [model/licenses](model/licenses). Upstream performance claims are not assumed to be our measurements.

@@ -1,18 +1,18 @@
 {
   "actualModel": true,
   "capturedSeconds": 29.16,
-  "captureWallMs": 29645,
-  "audioClockSeconds": 29.173333333333332,
+  "captureWallMs": 29713,
+  "audioClockSeconds": 29.189333333333334,
   "deterministic20SecondSegments": [
     {
       "startSeconds": 0,
-      "durationSeconds": 10,
-      "label": "us"
+      "durationSeconds": 15,
+      "label": "north_america"
     },
     {
-      "startSeconds": 10,
-      "durationSeconds": 10,
-      "label": "us"
+      "startSeconds": 5,
+      "durationSeconds": 15,
+      "label": "north_america"
     }
   ],
   "deterministic20SecondCheck": "consistent",

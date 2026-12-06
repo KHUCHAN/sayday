@@ -15,36 +15,65 @@ export const l1AccentResultSchema = z
       new Set(r.candidates.map((c) => c.label)).size === 3 &&
       r.candidates.every((c) => l1Specs[r.model].labels.includes(c.label)),
   );
-export const accentResultSchema = z.object({
-  provider: z.literal("local"),
-  modelVersion: z.string().min(1).max(80),
-  durationSeconds: z.number().finite().min(10).max(30),
-  runtimeMs: z.number().finite().nonnegative(),
-  candidates: z
-    .array(
-      z.object({
-        label: z.enum(accentLabels),
-        score: z.number().finite().min(-1).max(1),
-      }),
-    )
-    .length(3)
-    .refine(
-      (c) =>
-        new Set(c.map((v) => v.label)).size === 3 &&
-        c[0].score >= c[1].score &&
-        c[1].score >= c[2].score,
-    ),
-  segments: z
-    .array(
-      z.object({
-        startSeconds: z.number().finite().nonnegative().max(20),
-        durationSeconds: z.literal(10),
-        label: z.enum(accentLabels),
-      }),
-    )
-    .max(2),
-  segmentCheck: z.enum(["not-run", "consistent", "varied", "insufficient"]),
-});
+export const accentResultSchema = z
+  .object({
+    provider: z.literal("local"),
+    modelVersion: z.string().min(1).max(80),
+    durationSeconds: z.number().finite().min(10).max(30),
+    runtimeMs: z.number().finite().nonnegative(),
+    candidates: z
+      .array(
+        z.object({
+          label: z.enum(accentLabels),
+          score: z.number().finite().min(0).max(1),
+        }),
+      )
+      .length(3)
+      .refine(
+        (c) =>
+          new Set(c.map((v) => v.label)).size === 3 &&
+          c[0].score >= c[1].score &&
+          c[1].score >= c[2].score,
+      ),
+    segments: z
+      .array(
+        z.object({
+          startSeconds: z.number().finite().nonnegative().max(15),
+          durationSeconds: z.literal(15),
+          label: z.enum(accentLabels),
+        }),
+      )
+      .max(2),
+    segmentCheck: z.enum(["not-run", "consistent", "varied", "insufficient"]),
+  })
+  .superRefine((r, ctx) => {
+    const expectedStarts = [0, r.durationSeconds - 15];
+    const bad =
+      r.durationSeconds <= 15
+        ? r.segmentCheck !== "not-run" || r.segments.length !== 0
+        : r.segmentCheck === "not-run" ||
+          (r.segmentCheck === "insufficient"
+            ? r.segments.length !== 1
+            : r.segments.length !== 2) ||
+          r.segments.some(
+            (s, i) =>
+              s.startSeconds + s.durationSeconds > r.durationSeconds + 0.001 ||
+              (r.segments.length === 2 &&
+                Math.abs(s.startSeconds - expectedStarts[i]) > 0.001) ||
+              (r.segments.length === 1 &&
+                !expectedStarts.some(
+                  (start) => Math.abs(start - s.startSeconds) < 0.001,
+                )),
+          ) ||
+          (r.segments.length === 2 &&
+            (r.segmentCheck === "consistent") !==
+              r.segments.every((s) => s.label === r.candidates[0].label));
+    if (bad)
+      ctx.addIssue({
+        code: "custom",
+        message: "Accent segments must agree with input duration and result.",
+      });
+  });
 const score = z.number().finite().min(0).max(100);
 export const assessmentSchema = z.object({
   provider: z.enum(["local", "azure"]),

@@ -1,0 +1,278 @@
+{
+  "passed": true,
+  "runtime": "frozen",
+  "cases": [
+    {
+      "model": "wav2vec2",
+      "case": "english173",
+      "id": 1,
+      "result": {
+        "provider": "local",
+        "model": "wav2vec2",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 497.2,
+        "candidates": [
+          {
+            "label": "English"
+          },
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Dutch"
+          }
+        ]
+      }
+    },
+    {
+      "model": "wav2vec2",
+      "case": "english460",
+      "id": 2,
+      "result": {
+        "provider": "local",
+        "model": "wav2vec2",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 250.9,
+        "candidates": [
+          {
+            "label": "English"
+          },
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Turkish"
+          }
+        ]
+      }
+    },
+    {
+      "model": "wav2vec2",
+      "case": "korean61",
+      "id": 3,
+      "result": {
+        "provider": "local",
+        "model": "wav2vec2",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 232.8,
+        "candidates": [
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Korean"
+          },
+          {
+            "label": "Arabic"
+          }
+        ]
+      }
+    },
+    {
+      "model": "wav2vec2",
+      "case": "short",
+      "id": 4,
+      "error": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "wav2vec2",
+      "case": "silence",
+      "id": 5,
+      "error": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "wav2vec2",
+      "case": "noise",
+      "id": 6,
+      "error": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "wav2vec2",
+      "case": "clipped",
+      "id": 7,
+      "error": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "wav2vec2",
+      "case": "korean61",
+      "id": 8,
+      "result": {
+        "provider": "local",
+        "model": "wav2vec2",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 244.2,
+        "candidates": [
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Korean"
+          },
+          {
+            "label": "Arabic"
+          }
+        ]
+      }
+    },
+    {
+      "model": "distilhubert",
+      "case": "english173",
+      "id": 9,
+      "result": {
+        "provider": "local",
+        "model": "distilhubert",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 241.8,
+        "candidates": [
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Arabic"
+          },
+          {
+            "label": "Korean"
+          }
+        ]
+      }
+    },
+    {
+      "model": "distilhubert",
+      "case": "english460",
+      "id": 10,
+      "result": {
+        "provider": "local",
+        "model": "distilhubert",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 175.8,
+        "candidates": [
+          {
+            "label": "Hindi"
+          },
+          {
+            "label": "Arabic"
+          },
+          {
+            "label": "Vietnamese"
+          }
+        ]
+      }
+    },
+    {
+      "model": "distilhubert",
+      "case": "korean61",
+      "id": 11,
+      "result": {
+        "provider": "local",
+        "model": "distilhubert",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 176.9,
+        "candidates": [
+          {
+            "label": "Vietnamese"
+          },
+          {
+            "label": "Hindi"
+          },
+          {
+            "label": "Korean"
+          }
+        ]
+      }
+    },
+    {
+      "model": "distilhubert",
+      "case": "short",
+      "id": 12,
+      "error": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "distilhubert",
+      "case": "silence",
+      "id": 13,
+      "error": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "distilhubert",
+      "case": "noise",
+      "id": 14,
+      "error": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "distilhubert",
+      "case": "clipped",
+      "id": 15,
+      "error": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "model": "distilhubert",
+      "case": "korean61",
+      "id": 16,
+      "result": {
+        "provider": "local",
+        "model": "distilhubert",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 177.4,
+        "candidates": [
+          {
+            "label": "Vietnamese"
+          },
+          {
+            "label": "Hindi"
+          },
+          {
+            "label": "Korean"
+          }
+        ]
+      }
+    },
+    {
+      "model": "untrusted-path",
+      "case": "korean61",
+      "id": 17,
+      "error": "분석을 완료하지 못했어요. 최신 앱에서 30초 이내의 또렷한 영어 음성으로 다시 시도해 주세요.",
+      "errorType": "ValueError"
+    },
+    {
+      "model": "wav2vec2",
+      "case": "korean61",
+      "id": 18,
+      "result": {
+        "provider": "local",
+        "model": "wav2vec2",
+        "modelVersion": "sayday-l1-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 511.7,
+        "candidates": [
+          {
+            "label": "Spanish"
+          },
+          {
+            "label": "Korean"
+          },
+          {
+            "label": "Arabic"
+          }
+        ]
+      }
+    }
+  ],
+  "interruptedL1CacheRecovered": true,
+  "limits": "Actual recordings and model outputs, including a Korean-L1 speaker the models misclassify. Functional regression is not general accuracy."
+}

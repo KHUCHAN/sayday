@@ -36,8 +36,8 @@ async function launch() {
 let app = await launch();
 try {
   let page = await app.firstWindow();
-  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.3.0");
-  await expect(page.locator(".version")).toHaveText("v1.3");
+  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.4.0");
+  await expect(page.locator(".version")).toHaveText("v1.4");
   await app.evaluate(({ session }) => {
     globalThis.__httpRequests = [];
     session.defaultSession.webRequest.onBeforeRequest(
@@ -127,8 +127,9 @@ try {
     .click();
   const accentStarted = Date.now();
   for (const [name, label] of [
-    ["english173", "미국식 영어"],
-    ["english460", "영국 잉글랜드 계열"],
+    ["english173", "북미 영어 계열"],
+    ["english460", "잉글랜드 영어 계열"],
+    ["korean61", "동아시아 계열"],
   ]) {
     await page
       .getByLabel("악센트 음성 파일 가져오기")
@@ -162,6 +163,13 @@ try {
       .locator(".l1-candidates strong")
       .allTextContents();
   }
+  // Force a real L1 → Voxlect reload in the same assessment worker.
+  const afterL1 = await page.evaluate(
+    (audio) => window.sayday.detectAccent({ audio }),
+    Array.from(await readFile(resolve("tmp/accent-tests/english173.wav"))),
+  );
+  expect(afterL1.modelVersion).toBe("voxlect-small-onnx-v1");
+  expect(afterL1.candidates[0].label).toBe("north_america");
   await page.locator(".l1-explorer").scrollIntoViewIfNeeded();
   await page.screenshot({
     path: "output/playwright/28-packaged-l1.png",
@@ -226,9 +234,11 @@ try {
         passed: true,
         platform: process.platform,
         architecture: process.arch,
-        version: "1.3.0",
+        version: "1.4.0",
         actualL1Candidates: l1Results,
-        accentTwoFixturesElapsedMs: accentMs,
+        defaultAccentModel: afterL1.modelVersion,
+        l1ToVoxlectReloadVerified: true,
+        accentFixturesElapsedMs: accentMs,
         httpRequests: 0,
         physicalMicrophoneTested: false,
         checks: [
@@ -242,7 +252,7 @@ try {
           "audio playback",
           "real bundled offline inference",
           "word and phoneme feedback",
-          "bundled CommonAccent real US and UK recordings",
+          "bundled Voxlect Small real US, UK and Korean-L1 recordings",
           "both bundled L1 classifiers on actual Korean-L1 recording",
           "accent result accessibility",
           "zero renderer/main HTTP requests",

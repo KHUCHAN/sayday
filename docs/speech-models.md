@@ -19,22 +19,30 @@ The upstream nativeness adjustment is disabled: clearer communication is the goa
 
 Flags use acceptability below 0.60. On our held-out pilot this yielded 43.5% precision and 62.2% recall when human word accuracy below 8/10 is defined as an error. These are invitations to compare playback, not definitive corrections. Korean articulation tips are authored guidance, not physical diagnoses.
 
-## Accent explorer — v1.2.0
+## Accent explorer — v1.4.0
 
-The optional page adds **CommonAccent ECAPA ONNX**, with the pinned checkpoint,
-frontend, labels and archive hashes in [accent-manifest.json](../model/accent-manifest.json).
-It uses the same offline worker and existing NumPy/ONNX Runtime dependencies;
-Torch and SpeechBrain are export-only tools. Build-time setup fetches a verified
-archive, and the app bundles it with MIT/Apache notices. There is no runtime
-download, account or payment.
+**Voxlect Small FP32 ONNX** replaces the v1.2–1.3 CommonAccent default. The
+checkpoint, source revisions, licenses, archive SHA and exact labels are in
+[voxlect-manifest.json](../model/voxlect-manifest.json). The published ~362 MB
+checkpoint becomes a 352.01 MB encoder/head with trained LoRA folded in; no
+training occurs. Runtime dependencies remain NumPy and ONNX Runtime, with no
+Torch, Transformers or additional Whisper download. The installed app downloads
+nothing and needs no account or API key.
 
-Input is 10–30 seconds of English, 16 kHz mono after local decoding. Audio-quality
-rejection yields no candidates. Valid results contain three ranked supported
-accent families; numeric cosine scores remain internal. At 20+ seconds the model
-also compares the first and last 10 seconds and reports consistency or variation.
-It never outputs actual nationality, ethnicity, native-speaker status or a
-calibrated American percentage. Korean/unknown are unsupported, so the closest
-existing label can be misleading. See [selection, benchmark and limits](model-selection.md).
+Input is 10–30s English, 16 kHz mono. 10–15s uses one window; longer recordings
+use first/last15s windows, covering all samples and combining mean logits. Quality
+checks run on the whole recording and each long-input window. Unusable windows
+are omitted with an explicit partial-result message; no usable speech yields no
+candidates. The UI exposes only three ranked broad families and consistency,
+not softmax percentages or nationality. East Asia combines Korean/Mandarin/etc.;
+North America includes US/Canada. Other is not an unknown detector.
+
+The FP32 port preserved all 339 accepted human top-1/top-3 sets; both Q8
+candidates failed declared equivalence thresholds. See [native evaluation](voxlect-small-check.md)
+and [production integration](voxlect-integration.md). Voxlect weights are marked
+OpenRAIL with **no commercial use** in the original card; source retains its
+Responsible AI Source Code 1.1 terms. Full original notices ship with the model.
+App MIT does not relicense these assets.
 
 ## Sources
 

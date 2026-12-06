@@ -2,7 +2,7 @@
   "passed": true,
   "platform": "darwin",
   "architecture": "arm64",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "actualL1Candidates": {
     "wav2vec2": [
       "스페인어 영향",
@@ -15,7 +15,9 @@
       "한국어 영향"
     ]
   },
-  "accentTwoFixturesElapsedMs": 1013,
+  "defaultAccentModel": "voxlect-small-onnx-v1",
+  "l1ToVoxlectReloadVerified": true,
+  "accentFixturesElapsedMs": 1794,
   "httpRequests": 0,
   "physicalMicrophoneTested": false,
   "checks": [
@@ -29,7 +31,7 @@
     "audio playback",
     "real bundled offline inference",
     "word and phoneme feedback",
-    "bundled CommonAccent real US and UK recordings",
+    "bundled Voxlect Small real US, UK and Korean-L1 recordings",
     "both bundled L1 classifiers on actual Korean-L1 recording",
     "accent result accessibility",
     "zero renderer/main HTTP requests",

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "requests": 50,
+  "succeeded": 47,
+  "rejectedInvalidInput": [
+    {
+      "voice": "invalid",
+      "text": "Could I get a small coffee, please?",
+      "error": "짧은 영어 문장과 올바른 목소리를 선택해 주세요."
+    },
+    {
+      "voice": "heart",
+      "text": "한국어",
+      "error": "예문 목소리는 영어 문장을 읽을 수 있어요."
+    },
+    {
+      "voice": "serena",
+      "text": "!",
+      "error": "예문 목소리는 영어 문장을 읽을 수 있어요."
+    }
+  ],
+  "recoveredAfterErrors": true,
+  "torchRequired": false,
+  "runtime": "frozen",
+  "workerRole": "voice"
+}

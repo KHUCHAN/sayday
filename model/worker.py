@@ -9,6 +9,7 @@ import os
 import sys
 import time
 import resource
+import gc
 from pathlib import Path
 
 ROLE = os.environ.get("SAYDAY_WORKER_ROLE", "all")
@@ -28,9 +29,9 @@ if getattr(sys, "frozen", False):
     namespaces = (
         ["tts"]
         if ROLE == "voice"
-        else ["accent", "l1"]
+        else ["voxlect", "l1"]
         if ROLE == "assessment"
-        else ["accent", "l1", "tts"]
+        else ["voxlect", "l1", "tts"]
     )
     for namespace in namespaces:
         files = json.loads(
@@ -69,7 +70,8 @@ def emit(value):
 
 def main():
     from pronunciada import Scorer, __version__
-    from accent import AccentModel, AccentInputError, read_accent_audio
+    from accent import AccentInputError, read_accent_audio
+    from voxlect import VoxlectModel
     from l1 import L1Model
     from tts import VoiceModel, TTSInputError
 
@@ -123,6 +125,9 @@ def main():
                 if name not in ("wav2vec2", "distilhubert"):
                     raise ValueError("Unsupported L1 model")
                 read_accent_audio(audio)
+                if accent_model is not None:
+                    accent_model = None
+                    gc.collect()
                 if l1_model is None or l1_model.model != name:
                     # Release the previous encoder before loading a comparison.
                     l1_model = None
@@ -134,12 +139,21 @@ def main():
                 emit({"id": request["id"], "result": output})
                 continue
             if request.get("kind") == "accent":
+                read_accent_audio(audio)
+                if l1_model is not None:
+                    l1_model = None
+                    gc.collect()
                 if accent_model is None:
-                    accent_model = AccentModel(
-                        Path(os.environ["PRONUNCIADA_CACHE"]) / "accent"
+                    accent_model = VoxlectModel(
+                        Path(os.environ["PRONUNCIADA_CACHE"]) / "voxlect"
                     )
                 output = accent_model.predict(audio)
                 output["runtimeMs"] = round((time.perf_counter() - started) * 1000, 1)
+                output["workerPeakRssMB"] = round(
+                    resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+                    / (1024 * 1024 if sys.platform == "darwin" else 1024),
+                    1,
+                )
                 emit({"id": request["id"], "result": output})
                 continue
             if request.get("kind") not in (None, "pronunciation"):

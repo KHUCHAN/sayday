@@ -1,0 +1,82 @@
+{
+  "version": "voxlect-small-onnx-v1",
+  "engine": "Voxlect Whisper Small, CPU ONNX",
+  "source": "tiantiaf/voxlect-english-dialect-whisper-small",
+  "revision": "86fef94538084e67319b85c997e8a1f167df7a93",
+  "sourceCodeCommit": "271ae21e8d54947941874a172d32ed2ea2ebf479",
+  "originalWeightSha256": "d3d72b4c9aed0e077a6598fece0102a1ef635ec61191ee175c739ffaaba28731",
+  "license": "OpenRAIL per model card; noncommercial only; Responsible AI Source Code License 1.1 for upstream code",
+  "precision": "fp32",
+  "device": "cpu",
+  "threads": 4,
+  "trainingSteps": 0,
+  "labels": [
+    "east_asia",
+    "english",
+    "germanic",
+    "irish",
+    "north_america",
+    "northern_irish",
+    "oceania",
+    "other",
+    "romance",
+    "scottish",
+    "semitic",
+    "slavic",
+    "south_african",
+    "southeast_asia",
+    "south_asia",
+    "welsh"
+  ],
+  "publishedLabels": [
+    "East Asia",
+    "English",
+    "Germanic",
+    "Irish",
+    "North America",
+    "Northern Irish",
+    "Oceania",
+    "Other",
+    "Romance",
+    "Scottish",
+    "Semitic",
+    "Slavic",
+    "South African",
+    "Southeast Asia",
+    "South Asia",
+    "Welsh"
+  ],
+  "input": {
+    "sampleRate": 16000,
+    "channels": 1,
+    "appSeconds": [
+      10,
+      30
+    ],
+    "windowSeconds": [
+      10,
+      15
+    ],
+    "aggregation": "mean logits over first/last15s; segment quality gate"
+  },
+  "fidelity": {
+    "views": 339,
+    "report": "benchmarks/voxlect-integration-2026-12-05/conversion.json",
+    "sha256": "0dbf292a9d02d38f20788cfd254b257216cd06ee50b6e1c86344249d983abd7b"
+  },
+  "files": {
+    "model.onnx": "07260d4e56b46fc0fcfd8abe9cb649af2171d540ed356447bbd2e538d094c963",
+    "frontend.npz": "1d94d0613c38bceca0a00852c2e6b710f9e80dd2c52aafabef42b0aa00acf683",
+    "labels.json": "ec7a4714d2b66889df7e76557ff503db6c60c29c9abb3f76fab1923332c8cab9",
+    "Voxlect-SOURCE-LICENSE.txt": "579638268e9371aba457478b5082407185504ed29a1fdf6584f667c6211b8ba7",
+    "Voxlect-MODEL-CARD.md": "283997f71cf3ed0862254f9e960bf7c66a726bd9e2166d7e6cee9bb99da619ad",
+    "Voxlect-MODIFICATIONS.txt": "9c011b71a9905d0a7cfc6dd627dcda56bd9c4c1a22bb975bfd1e283f9c7ee20f",
+    "Whisper-LICENSE.txt": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+    "Transformers-LICENSE.txt": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049"
+  },
+  "archive": {
+    "url": "https://github.com/KHUCHAN/sayday/releases/download/models-voxlect-v1/voxlect-small-onnx-v1.tar.gz",
+    "sha256": "0766f29ecda3345f6efcf3c3cbeb1ffe8bf109eda77ebdc1c9130941230bf6f8",
+    "bytes": 207451517
+  }
+}

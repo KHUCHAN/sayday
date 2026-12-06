@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument("--runtime")
+parser.add_argument("--output-dir", type=Path)
 args = parser.parse_args()
 command = (
     [args.runtime] if args.runtime else [sys.executable, str(ROOT / "model/worker.py")]
@@ -112,11 +113,10 @@ output = {
     "interruptedL1CacheRecovered": bool(cache),
     "limits": "Actual recordings and model outputs, including a Korean-L1 speaker the models misclassify. Functional regression is not general accuracy.",
 }
-path = (
-    ROOT
-    / "benchmarks/l1-accent-2026-12-05"
-    / ("frozen-runtime.json" if args.runtime else "source-runtime.json")
+path = (args.output_dir or ROOT / "benchmarks/l1-accent-2026-12-05") / (
+    "frozen-runtime.json" if args.runtime else "source-runtime.json"
 )
+path.parent.mkdir(parents=True, exist_ok=True)
 path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
 print(
     json.dumps({"passed": True, "requests": len(cases), "runtime": output["runtime"]})
