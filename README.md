@@ -37,6 +37,11 @@ speaker-bootstrap intervals. See the [measured comparison](docs/open-source-comp
 and [reproduction instructions](benchmarks/comparison-2026-12-05). These experiments
 do not change the engine shipped in v1.1.0.
 
+A separate [US / UK / Korean-L1 check on 90 human recordings](docs/american-accent-check.md)
+tests actual accent classification. Pronunciation scores, regional accent labels
+and native-like quality have different meanings; the additional classifier remains
+a research experiment and is not bundled in v1.1.0.
+
 ## Build and test
 
 Developer requirements: Node 24 LTS, pnpm 11.25.0, Python 3.13, macOS 14+. The distributed app needs none of these tools.

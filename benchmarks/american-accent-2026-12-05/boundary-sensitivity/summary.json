@@ -1,0 +1,71 @@
+{
+  "records": [
+    {
+      "id": "english76",
+      "group": "us",
+      "criterion": "minStore",
+      "shortStoreScore": 23.39578866958618,
+      "audio": "benchmarks/private/american-accent/boundary-probes/english76.wav",
+      "endSeconds": 9.13,
+      "sha256": "a8b8b81ae5646e9cdfedc7813a38b29fb3c3320606fc09c3278a5376821b1aba",
+      "longerContextStoreScore": 52.41132378578186,
+      "error": null
+    },
+    {
+      "id": "english9",
+      "group": "us",
+      "criterion": "maxStore",
+      "shortStoreScore": 99.80286955833435,
+      "audio": "benchmarks/private/american-accent/boundary-probes/english9.wav",
+      "endSeconds": 14.09,
+      "sha256": "5cbb180c00237d9125fad14161ea08f48acc365199252e846321c9be09bf365b",
+      "longerContextStoreScore": 99.8106598854065,
+      "error": null
+    },
+    {
+      "id": "english367",
+      "group": "uk",
+      "criterion": "minStore",
+      "shortStoreScore": 25.37311613559723,
+      "audio": "benchmarks/private/american-accent/boundary-probes/english367.wav",
+      "endSeconds": 11.13,
+      "sha256": "47ac57eb2afcbf8c22580c8208e56e331d04671cf695468ca975bd5b69f6281c",
+      "longerContextStoreScore": 35.27722358703613,
+      "error": null
+    },
+    {
+      "id": "english460",
+      "group": "uk",
+      "criterion": "maxStore",
+      "shortStoreScore": 99.79054927825928,
+      "audio": "benchmarks/private/american-accent/boundary-probes/english460.wav",
+      "endSeconds": 9.89,
+      "sha256": "b336eeddd4d21da3fa2d1684cc18023e29f36f51f83bf1a9e3f5cbcea5ddc85a",
+      "longerContextStoreScore": 97.56746888160706,
+      "error": null
+    },
+    {
+      "id": "korean7",
+      "group": "ko",
+      "criterion": "minStore",
+      "shortStoreScore": 90.54341912269592,
+      "audio": "benchmarks/private/american-accent/boundary-probes/korean7.wav",
+      "endSeconds": 12.63,
+      "sha256": "ff3dfebdc4accb42c4492946acb9facbc528c6cca487239431c138a99a0b729e",
+      "longerContextStoreScore": 94.99053955078125,
+      "error": null
+    },
+    {
+      "id": "korean65",
+      "group": "ko",
+      "criterion": "maxStore",
+      "shortStoreScore": 99.80441331863403,
+      "audio": "benchmarks/private/american-accent/boundary-probes/korean65.wav",
+      "endSeconds": 10.610000000000001,
+      "sha256": "267555a49c3fdc6dbc5a6912fd6c3cace679aec22d2f5d1a9ecd8f39a2111a15",
+      "longerContextStoreScore": 99.80554580688477,
+      "error": null
+    }
+  ],
+  "limits": "Post-hoc score-selected boundary sensitivity, not held-out accuracy. Primary results unchanged."
+}

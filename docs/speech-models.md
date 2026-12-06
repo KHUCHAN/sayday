@@ -15,6 +15,7 @@ The upstream nativeness adjustment is disabled: clearer communication is the goa
 - Omission: an estimate that a reference word was not said; this can be wrong.
 - Reference text is not presented as a recognized transcript. There is no free-speech ASR.
 - Poor audio quality hides the aggregate score and excludes it from the progress average.
+- These scores do not classify US versus UK accents or measure American-accent probability. The later [same-prompt accent check](american-accent-check.md) evaluates that separate question; the additional accent classifier is not bundled in v1.1.0.
 
 Flags use acceptability below 0.60. On our held-out pilot this yielded 43.5% precision and 62.2% recall when human word accuracy below 8/10 is defined as an error. These are invitations to compare playback, not definitive corrections. Korean articulation tips are authored guidance, not physical diagnoses.
 

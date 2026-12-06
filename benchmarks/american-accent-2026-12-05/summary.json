@@ -1,0 +1,2055 @@
+{
+  "cohort": {
+    "us": {
+      "speakers": 30,
+      "gender": {
+        "male": 18,
+        "female": 12
+      },
+      "ageMean": 31.8,
+      "ageRange": [
+        18.0,
+        58.0
+      ]
+    },
+    "uk": {
+      "speakers": 30,
+      "gender": {
+        "female": 12,
+        "male": 18
+      },
+      "ageMean": 28.7,
+      "ageRange": [
+        18.0,
+        60.0
+      ]
+    },
+    "ko": {
+      "speakers": 30,
+      "gender": {
+        "female": 12,
+        "male": 18
+      },
+      "ageMean": 27.0,
+      "ageRange": [
+        18.0,
+        51.0
+      ]
+    }
+  },
+  "signals": {
+    "pronunciada-full/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 83.24426670389113,
+          "median": 83.23685801452538,
+          "min": 74.31043384146238,
+          "max": 87.1401189228182
+        },
+        "uk": {
+          "n": 30,
+          "mean": 82.29006300722921,
+          "median": 82.51094571340951,
+          "min": 71.30503740998127,
+          "max": 86.12940544001147
+        },
+        "ko": {
+          "n": 30,
+          "mean": 74.23172630659356,
+          "median": 74.63595363022303,
+          "min": 56.623805117968296,
+          "max": 82.2749126276604
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.5744444444444444,
+          "speakerBootstrap95CI": [
+            0.4266666666666667,
+            0.7144722222222221
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.95,
+          "speakerBootstrap95CI": [
+            0.8911111111111111,
+            0.9911111111111112
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.9288888888888889,
+          "speakerBootstrap95CI": [
+            0.8555555555555555,
+            0.9833333333333333
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-full/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 97.0092276056776,
+          "median": 97.4787679070726,
+          "min": 93.67016652087146,
+          "max": 98.31722830653267
+        },
+        "uk": {
+          "n": 30,
+          "mean": 96.44058615533088,
+          "median": 96.7667148766837,
+          "min": 90.31564426318171,
+          "max": 98.03857692341168
+        },
+        "ko": {
+          "n": 30,
+          "mean": 95.4372458590873,
+          "median": 96.05760842384669,
+          "min": 90.1217760829119,
+          "max": 97.976145588346
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6333333333333333,
+          "speakerBootstrap95CI": [
+            0.4855277777777778,
+            0.77
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.8,
+          "speakerBootstrap95CI": [
+            0.6666666666666666,
+            0.91
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6866666666666666,
+          "speakerBootstrap95CI": [
+            0.5455,
+            0.8155833333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-full/nativeness": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.9395737617320504,
+          "median": 0.9602641717544627,
+          "min": 0.677189913114096,
+          "max": 0.9871483594331121
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.8468910781616935,
+          "median": 0.870435371511884,
+          "min": 0.562174846726805,
+          "max": 0.9525939397543702
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.35383964056937134,
+          "median": 0.2854550948092135,
+          "min": 0.06584450216006767,
+          "max": 0.862001999695882
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.8788888888888889,
+          "speakerBootstrap95CI": [
+            0.7810833333333334,
+            0.9588888888888889
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9911111111111112,
+          "speakerBootstrap95CI": [
+            0.9733055555555556,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.9588888888888889,
+          "speakerBootstrap95CI": [
+            0.9077777777777778,
+            0.9955555555555555
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-raw/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 85.95835333342244,
+          "median": 86.46516984471198,
+          "min": 80.32287863349399,
+          "max": 88.59451390109922
+        },
+        "uk": {
+          "n": 30,
+          "mean": 83.69878658959202,
+          "median": 84.56898957486472,
+          "min": 64.37505097477181,
+          "max": 88.45128768974708
+        },
+        "ko": {
+          "n": 30,
+          "mean": 78.41471390770545,
+          "median": 79.04496117454715,
+          "min": 64.0072167895017,
+          "max": 85.21453917460447
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.7844444444444445,
+          "speakerBootstrap95CI": [
+            0.6544166666666668,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9688888888888889,
+          "speakerBootstrap95CI": [
+            0.9255277777777778,
+            0.9966666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.89,
+          "speakerBootstrap95CI": [
+            0.7944444444444444,
+            0.9666666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-raw/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 97.37060734904645,
+          "median": 97.71655228353502,
+          "min": 94.59340757864926,
+          "max": 98.81794834797448
+        },
+        "uk": {
+          "n": 30,
+          "mean": 96.18591450927481,
+          "median": 97.11542792115728,
+          "min": 80.87478784304724,
+          "max": 98.40668530864933
+        },
+        "ko": {
+          "n": 30,
+          "mean": 95.19457794788947,
+          "median": 96.10250320468322,
+          "min": 81.9653233203941,
+          "max": 98.35538985414952
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6455555555555555,
+          "speakerBootstrap95CI": [
+            0.5011111111111111,
+            0.7855555555555556
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7933333333333333,
+          "speakerBootstrap95CI": [
+            0.6733055555555556,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6977777777777778,
+          "speakerBootstrap95CI": [
+            0.5544166666666667,
+            0.8255833333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-raw/nativeness": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.8955562831552084,
+          "median": 0.9289337926674219,
+          "min": 0.4255847072491393,
+          "max": 0.9860662253153338
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.7564341010827065,
+          "median": 0.8224801016896108,
+          "min": 0.13745210468391275,
+          "max": 0.9420112759927661
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.2572528598528786,
+          "median": 0.17913112492842725,
+          "min": 0.023888270313784356,
+          "max": 0.8519328115070809
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.8122222222222222,
+          "speakerBootstrap95CI": [
+            0.6944444444444444,
+            0.9178055555555554
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9833333333333333,
+          "speakerBootstrap95CI": [
+            0.9555555555555556,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.9233333333333333,
+          "speakerBootstrap95CI": [
+            0.8466666666666667,
+            0.9833333333333333
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-careful/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 85.95835333342244,
+          "median": 86.46516984471198,
+          "min": 80.32287863349399,
+          "max": 88.59451390109922
+        },
+        "uk": {
+          "n": 30,
+          "mean": 83.69878658959202,
+          "median": 84.56898957486472,
+          "min": 64.37505097477181,
+          "max": 88.45128768974708
+        },
+        "ko": {
+          "n": 30,
+          "mean": 78.41471390770545,
+          "median": 79.04496117454715,
+          "min": 64.0072167895017,
+          "max": 85.21453917460447
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.7844444444444445,
+          "speakerBootstrap95CI": [
+            0.6544166666666668,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9688888888888889,
+          "speakerBootstrap95CI": [
+            0.9255277777777778,
+            0.9966666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.89,
+          "speakerBootstrap95CI": [
+            0.7944444444444444,
+            0.9666666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-careful/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 97.37060734904645,
+          "median": 97.71655228353502,
+          "min": 94.59340757864926,
+          "max": 98.81794834797448
+        },
+        "uk": {
+          "n": 30,
+          "mean": 96.18591450927481,
+          "median": 97.11542792115728,
+          "min": 80.87478784304724,
+          "max": 98.40668530864933
+        },
+        "ko": {
+          "n": 30,
+          "mean": 95.19457794788947,
+          "median": 96.10250320468322,
+          "min": 81.9653233203941,
+          "max": 98.35538985414952
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6455555555555555,
+          "speakerBootstrap95CI": [
+            0.5011111111111111,
+            0.7855555555555556
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7933333333333333,
+          "speakerBootstrap95CI": [
+            0.6733055555555556,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6977777777777778,
+          "speakerBootstrap95CI": [
+            0.5544166666666667,
+            0.8255833333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-careful/nativeness": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.8955562831552084,
+          "median": 0.9289337926674219,
+          "min": 0.4255847072491393,
+          "max": 0.9860662253153338
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.7564341010827065,
+          "median": 0.8224801016896108,
+          "min": 0.13745210468391275,
+          "max": 0.9420112759927661
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.2572528598528786,
+          "median": 0.17913112492842725,
+          "min": 0.023888270313784356,
+          "max": 0.8519328115070809
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.8122222222222222,
+          "speakerBootstrap95CI": [
+            0.6944444444444444,
+            0.9178055555555554
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9833333333333333,
+          "speakerBootstrap95CI": [
+            0.9555555555555556,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.9233333333333333,
+          "speakerBootstrap95CI": [
+            0.8466666666666667,
+            0.9833333333333333
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-balanced/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 85.95835333342244,
+          "median": 86.46516984471198,
+          "min": 80.32287863349399,
+          "max": 88.59451390109922
+        },
+        "uk": {
+          "n": 30,
+          "mean": 83.69878658959202,
+          "median": 84.56898957486472,
+          "min": 64.37505097477181,
+          "max": 88.45128768974708
+        },
+        "ko": {
+          "n": 30,
+          "mean": 78.41471390770545,
+          "median": 79.04496117454715,
+          "min": 64.0072167895017,
+          "max": 85.21453917460447
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.7844444444444445,
+          "speakerBootstrap95CI": [
+            0.6544166666666668,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9688888888888889,
+          "speakerBootstrap95CI": [
+            0.9255277777777778,
+            0.9966666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.89,
+          "speakerBootstrap95CI": [
+            0.7944444444444444,
+            0.9666666666666667
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-balanced/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 97.37060734904645,
+          "median": 97.71655228353502,
+          "min": 94.59340757864926,
+          "max": 98.81794834797448
+        },
+        "uk": {
+          "n": 30,
+          "mean": 96.18591450927481,
+          "median": 97.11542792115728,
+          "min": 80.87478784304724,
+          "max": 98.40668530864933
+        },
+        "ko": {
+          "n": 30,
+          "mean": 95.19457794788947,
+          "median": 96.10250320468322,
+          "min": 81.9653233203941,
+          "max": 98.35538985414952
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6455555555555555,
+          "speakerBootstrap95CI": [
+            0.5011111111111111,
+            0.7855555555555556
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7933333333333333,
+          "speakerBootstrap95CI": [
+            0.6733055555555556,
+            0.8977777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6977777777777778,
+          "speakerBootstrap95CI": [
+            0.5544166666666667,
+            0.8255833333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "pronunciada-balanced/nativeness": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.8955562831552084,
+          "median": 0.9289337926674219,
+          "min": 0.4255847072491393,
+          "max": 0.9860662253153338
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.7564341010827065,
+          "median": 0.8224801016896108,
+          "min": 0.13745210468391275,
+          "max": 0.9420112759927661
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.2572528598528786,
+          "median": 0.17913112492842725,
+          "min": 0.023888270313784356,
+          "max": 0.8519328115070809
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.8122222222222222,
+          "speakerBootstrap95CI": [
+            0.6944444444444444,
+            0.9178055555555554
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.9833333333333333,
+          "speakerBootstrap95CI": [
+            0.9555555555555556,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.9233333333333333,
+          "speakerBootstrap95CI": [
+            0.8466666666666667,
+            0.9833333333333333
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "openpronounce-student/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 78.91666666666667,
+          "median": 79.25,
+          "min": 73.0,
+          "max": 83.2
+        },
+        "uk": {
+          "n": 30,
+          "mean": 76.45000000000002,
+          "median": 77.3,
+          "min": 52.8,
+          "max": 83.4
+        },
+        "ko": {
+          "n": 30,
+          "mean": 75.07333333333332,
+          "median": 75.45,
+          "min": 64.2,
+          "max": 81.2
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6588888888888889,
+          "speakerBootstrap95CI": [
+            0.5138888888888888,
+            0.7939166666666665
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7616666666666667,
+          "speakerBootstrap95CI": [
+            0.6332916666666666,
+            0.8716944444444443
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6177777777777778,
+          "speakerBootstrap95CI": [
+            0.46887500000000004,
+            0.7544444444444445
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "openpronounce-student/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 99.55785714285712,
+          "median": 99.65,
+          "min": 98.2,
+          "max": 99.75714285714285
+        },
+        "uk": {
+          "n": 30,
+          "mean": 99.13880952380951,
+          "median": 99.55,
+          "min": 91.63571428571429,
+          "max": 99.77142857142857
+        },
+        "ko": {
+          "n": 30,
+          "mean": 99.37404761904763,
+          "median": 99.45,
+          "min": 98.62142857142857,
+          "max": 99.8
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.7033333333333334,
+          "speakerBootstrap95CI": [
+            0.5683055555555556,
+            0.8344444444444444
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7444444444444445,
+          "speakerBootstrap95CI": [
+            0.6066666666666667,
+            0.8789166666666666
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.5727777777777778,
+          "speakerBootstrap95CI": [
+            0.42330555555555555,
+            0.7167083333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "openpronounce-teacher/sentenceTotal": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 78.23,
+          "median": 78.69999999999999,
+          "min": 71.4,
+          "max": 81.5
+        },
+        "uk": {
+          "n": 30,
+          "mean": 75.91,
+          "median": 76.75,
+          "min": 58.3,
+          "max": 82.3
+        },
+        "ko": {
+          "n": 30,
+          "mean": 74.08333333333333,
+          "median": 74.15,
+          "min": 59.2,
+          "max": 81.1
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.6994444444444444,
+          "speakerBootstrap95CI": [
+            0.557763888888889,
+            0.8278055555555554
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.8283333333333334,
+          "speakerBootstrap95CI": [
+            0.71,
+            0.9277777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.6705555555555556,
+          "speakerBootstrap95CI": [
+            0.5305138888888888,
+            0.805
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "openpronounce-teacher/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 99.43000000000002,
+          "median": 99.46428571428572,
+          "min": 98.60714285714286,
+          "max": 99.77857142857142
+        },
+        "uk": {
+          "n": 30,
+          "mean": 99.02380952380955,
+          "median": 99.2642857142857,
+          "min": 92.07857142857144,
+          "max": 99.76428571428572
+        },
+        "ko": {
+          "n": 30,
+          "mean": 99.16857142857143,
+          "median": 99.26785714285714,
+          "min": 97.02857142857142,
+          "max": 99.75714285714285
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.7044444444444444,
+          "speakerBootstrap95CI": [
+            0.5722222222222222,
+            0.8294999999999997
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.69,
+          "speakerBootstrap95CI": [
+            0.5522083333333333,
+            0.817236111111111
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.4855555555555556,
+          "speakerBootstrap95CI": [
+            0.3433333333333333,
+            0.6333472222222221
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "phonoryx-context/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 89.6370146530015,
+          "median": 96.26553058624268,
+          "min": 51.15320788962501,
+          "max": 99.11218200411115
+        },
+        "uk": {
+          "n": 30,
+          "mean": 94.1985611049902,
+          "median": 96.58112142767226,
+          "min": 77.56169864109584,
+          "max": 98.93603069441659
+        },
+        "ko": {
+          "n": 30,
+          "mean": 96.10857893313681,
+          "median": 96.25925911324364,
+          "min": 91.02944391114372,
+          "max": 99.02068972587585
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.49333333333333335,
+          "speakerBootstrap95CI": [
+            0.3388611111111111,
+            0.6477777777777778
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.44555555555555554,
+          "speakerBootstrap95CI": [
+            0.2910833333333333,
+            0.603361111111111
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.44666666666666666,
+          "speakerBootstrap95CI": [
+            0.2966666666666667,
+            0.5966944444444443
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "phonoryx-temporal/wordMean": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 91.10058101869764,
+          "median": 96.04907780885696,
+          "min": 51.49275745664325,
+          "max": 98.81956236703056
+        },
+        "uk": {
+          "n": 30,
+          "mean": 94.03337869615784,
+          "median": 95.1370773570878,
+          "min": 86.29194987671715,
+          "max": 98.52931797504425
+        },
+        "ko": {
+          "n": 30,
+          "mean": 95.07078264440808,
+          "median": 96.24972322157451,
+          "min": 86.05304041079113,
+          "max": 98.74897684369769
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.5344444444444445,
+          "speakerBootstrap95CI": [
+            0.38108333333333333,
+            0.6822222222222222
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.4444444444444444,
+          "speakerBootstrap95CI": [
+            0.3032777777777778,
+            0.5889166666666665
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.39555555555555555,
+          "speakerBootstrap95CI": [
+            0.2511111111111111,
+            0.5455833333333332
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "commonaccent-full/usScore": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.6880859086910883,
+          "median": 0.6811542510986328,
+          "min": 0.43255192041397095,
+          "max": 0.8642054796218872
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.1468664353713393,
+          "median": 0.1398012414574623,
+          "min": -0.20327068865299225,
+          "max": 0.8141326904296875
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.5376239021619161,
+          "median": 0.5458453893661499,
+          "min": 0.144231915473938,
+          "max": 0.8445543646812439
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.97,
+          "speakerBootstrap95CI": [
+            0.9033333333333333,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.8011111111111111,
+          "speakerBootstrap95CI": [
+            0.6777500000000001,
+            0.9111111111111111
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.04888888888888889,
+          "speakerBootstrap95CI": [
+            0.0,
+            0.12224999999999984
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "commonaccent-first10/usScore": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.6706548670927683,
+          "median": 0.6866132020950317,
+          "min": 0.3419612646102905,
+          "max": 0.8550080060958862
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.13912411878506342,
+          "median": 0.1247129887342453,
+          "min": -0.13770312070846558,
+          "max": 0.7786346077919006
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.4987469777464867,
+          "median": 0.5277390480041504,
+          "min": 0.10056819021701813,
+          "max": 0.8234875202178955
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.9733333333333334,
+          "speakerBootstrap95CI": [
+            0.91,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7833333333333333,
+          "speakerBootstrap95CI": [
+            0.6566388888888889,
+            0.8966944444444442
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.06444444444444444,
+          "speakerBootstrap95CI": [
+            0.005555555555555556,
+            0.14447222222222206
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    },
+    "commonaccent-prefix/usScore": {
+      "groups": {
+        "us": {
+          "n": 30,
+          "mean": 0.5807922586798668,
+          "median": 0.5904032588005066,
+          "min": 0.06431610882282257,
+          "max": 0.8414368629455566
+        },
+        "uk": {
+          "n": 30,
+          "mean": 0.09621138768270612,
+          "median": 0.09025152400135994,
+          "min": -0.2237730473279953,
+          "max": 0.5986262559890747
+        },
+        "ko": {
+          "n": 30,
+          "mean": 0.4679181411862373,
+          "median": 0.4763277471065521,
+          "min": 0.14520017802715302,
+          "max": 0.7771843671798706
+        }
+      },
+      "pairwise": {
+        "us_vs_uk": {
+          "auc": 0.96,
+          "speakerBootstrap95CI": [
+            0.9044166666666668,
+            1.0
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "us_vs_ko": {
+          "auc": 0.7022222222222222,
+          "speakerBootstrap95CI": [
+            0.5588888888888889,
+            0.8366944444444443
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        },
+        "uk_vs_ko": {
+          "auc": 0.058888888888888886,
+          "speakerBootstrap95CI": [
+            0.008888888888888889,
+            0.1288888888888889
+          ],
+          "positiveSpeakers": 30,
+          "negativeSpeakers": 30,
+          "higherScoreIsPositive": true
+        }
+      }
+    }
+  },
+  "coverage": {
+    "pronunciada-full": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      }
+    },
+    "pronunciada-raw": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 2,
+          "rate": 0.004761904761904762
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 3,
+          "rate": 0.007142857142857143
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 6,
+          "rate": 0.014285714285714285
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 93.42936736922269
+          },
+          "uk": {
+            "n": 30,
+            "mean": 94.2476312683193
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.11567367550475
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 97.78061148864563
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.66390272332207
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.83427887043791
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 98.64269112354236
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.46271186394806
+          },
+          "ko": {
+            "n": 30,
+            "mean": 98.02749717026379
+          }
+        }
+      }
+    },
+    "pronunciada-careful": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 2,
+          "rate": 0.004761904761904762
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 6,
+          "rate": 0.014285714285714285
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 14,
+          "rate": 0.03333333333333333
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 93.42936736922269
+          },
+          "uk": {
+            "n": 30,
+            "mean": 94.2476312683193
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.11567367550475
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 97.78061148864563
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.66390272332207
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.83427887043791
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 98.64269112354236
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.46271186394806
+          },
+          "ko": {
+            "n": 30,
+            "mean": 98.02749717026379
+          }
+        }
+      }
+    },
+    "pronunciada-balanced": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 38,
+          "rate": 0.09047619047619047
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 60,
+          "rate": 0.14285714285714285
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 80,
+          "rate": 0.19047619047619047
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 93.42936736922269
+          },
+          "uk": {
+            "n": 30,
+            "mean": 94.2476312683193
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.11567367550475
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 97.78061148864563
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.66390272332207
+          },
+          "ko": {
+            "n": 30,
+            "mean": 94.83427887043791
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 98.64269112354236
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.46271186394806
+          },
+          "ko": {
+            "n": 30,
+            "mean": 98.02749717026379
+          }
+        }
+      }
+    },
+    "openpronounce-student": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 1,
+          "rate": 0.002380952380952381
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 3,
+          "rate": 0.007142857142857143
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 0,
+          "rate": 0.0
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 99.34333333333332
+          },
+          "uk": {
+            "n": 30,
+            "mean": 96.73666666666666
+          },
+          "ko": {
+            "n": 30,
+            "mean": 98.97666666666667
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 99.08000000000001
+          },
+          "uk": {
+            "n": 30,
+            "mean": 98.44666666666669
+          },
+          "ko": {
+            "n": 30,
+            "mean": 99.35666666666667
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 99.91666666666669
+          },
+          "uk": {
+            "n": 30,
+            "mean": 99.75666666666667
+          },
+          "ko": {
+            "n": 30,
+            "mean": 99.87000000000002
+          }
+        }
+      }
+    },
+    "openpronounce-teacher": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 1,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": true,
+        "qualityWarnings": 0,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 1,
+          "rate": 0.002380952380952381
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 6,
+          "rate": 0.014285714285714285
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 0,
+          "rate": 0.0
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 99.57000000000001
+          },
+          "uk": {
+            "n": 30,
+            "mean": 97.94000000000001
+          },
+          "ko": {
+            "n": 30,
+            "mean": 99.0766666666667
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 99.11333333333333
+          },
+          "uk": {
+            "n": 30,
+            "mean": 98.17000000000002
+          },
+          "ko": {
+            "n": 30,
+            "mean": 99.60000000000001
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 99.8866666666667
+          },
+          "uk": {
+            "n": 30,
+            "mean": 99.81333333333333
+          },
+          "ko": {
+            "n": 30,
+            "mean": 99.81000000000002
+          }
+        }
+      }
+    },
+    "phonoryx-context": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 62,
+          "rate": 0.14761904761904762
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 30,
+          "rate": 0.07142857142857142
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 22,
+          "rate": 0.05238095238095238
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 86.11774017413457
+          },
+          "uk": {
+            "n": 30,
+            "mean": 89.90279455979665
+          },
+          "ko": {
+            "n": 30,
+            "mean": 80.39975980917613
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 94.38281863927841
+          },
+          "uk": {
+            "n": 30,
+            "mean": 91.61445945501328
+          },
+          "ko": {
+            "n": 30,
+            "mean": 96.22495621442795
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 69.43806856870651
+          },
+          "uk": {
+            "n": 30,
+            "mean": 83.9708349108696
+          },
+          "ko": {
+            "n": 30,
+            "mean": 98.816264073054
+          }
+        }
+      }
+    },
+    "phonoryx-temporal": {
+      "us": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "uk": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "ko": {
+        "requested": 30,
+        "successful": 30,
+        "qualityGateAvailable": false,
+        "qualityWarnings": null,
+        "failures": []
+      },
+      "flaggedWordRates": {
+        "us": {
+          "words": 420,
+          "flagged": 51,
+          "rate": 0.12142857142857143
+        },
+        "uk": {
+          "words": 420,
+          "flagged": 33,
+          "rate": 0.07857142857142857
+        },
+        "ko": {
+          "words": 420,
+          "flagged": 24,
+          "rate": 0.05714285714285714
+        }
+      },
+      "descriptiveWordScores": {
+        "4": {
+          "us": {
+            "n": 30,
+            "mean": 91.14390860001247
+          },
+          "uk": {
+            "n": 30,
+            "mean": 98.21503619352977
+          },
+          "ko": {
+            "n": 30,
+            "mean": 89.25766319036484
+          }
+        },
+        "10": {
+          "us": {
+            "n": 30,
+            "mean": 98.78007392088573
+          },
+          "uk": {
+            "n": 30,
+            "mean": 98.04593066374461
+          },
+          "ko": {
+            "n": 30,
+            "mean": 96.45952383677165
+          }
+        },
+        "13": {
+          "us": {
+            "n": 30,
+            "mean": 70.91597696145375
+          },
+          "uk": {
+            "n": 30,
+            "mean": 80.31809608141582
+          },
+          "ko": {
+            "n": 30,
+            "mean": 96.45180066426595
+          }
+        }
+      }
+    }
+  },
+  "accentClassifier": {
+    "full": {
+      "successfulSpeakers": {
+        "us": 30,
+        "uk": 30,
+        "ko": 30
+      },
+      "topLabelCounts": {
+        "us": {
+          "us": 27,
+          "canada": 3
+        },
+        "uk": {
+          "england": 25,
+          "us": 1,
+          "scotland": 2,
+          "australia": 1,
+          "african": 1
+        },
+        "ko": {
+          "philippines": 1,
+          "england": 3,
+          "us": 21,
+          "scotland": 1,
+          "canada": 2,
+          "wales": 1,
+          "indian": 1
+        }
+      },
+      "usVsUkArgmaxUs": {
+        "tp": 27,
+        "fp": 1,
+        "fn": 3,
+        "tn": 29,
+        "accuracy": 0.9333333333333333,
+        "accuracyWilson95CI": [
+          0.8407464268680283,
+          0.9737713012754938
+        ],
+        "usRecall": 0.9,
+        "ukNotUsRate": 0.9666666666666667,
+        "usPrecision": 0.9642857142857143
+      },
+      "usVsUkFamily": {
+        "correct": 54,
+        "speakers": 60,
+        "accuracy": 0.9,
+        "accuracyWilson95CI": [
+          0.7985053527602123,
+          0.9533571655261158
+        ],
+        "ukFamilyLabels": [
+          "england",
+          "scotland",
+          "wales"
+        ],
+        "otherSupportedClassOutputs": 5
+      },
+      "koreanSpeakersAssignedUs": 21,
+      "limits": "Korean is not a supported class; assignment is not an accent-quality rating. Country/L1 are proxy labels.",
+      "latencyMs": {
+        "p50": 101.368479517987,
+        "p95": 180.998425000871
+      }
+    },
+    "first10": {
+      "successfulSpeakers": {
+        "us": 30,
+        "uk": 30,
+        "ko": 30
+      },
+      "topLabelCounts": {
+        "us": {
+          "us": 26,
+          "canada": 4
+        },
+        "uk": {
+          "england": 26,
+          "us": 1,
+          "scotland": 3
+        },
+        "ko": {
+          "philippines": 1,
+          "england": 3,
+          "us": 19,
+          "malaysia": 1,
+          "scotland": 1,
+          "canada": 3,
+          "wales": 1,
+          "african": 1
+        }
+      },
+      "usVsUkArgmaxUs": {
+        "tp": 26,
+        "fp": 1,
+        "fn": 4,
+        "tn": 29,
+        "accuracy": 0.9166666666666666,
+        "accuracyWilson95CI": [
+          0.8193105798166558,
+          0.9638795433982692
+        ],
+        "usRecall": 0.8666666666666667,
+        "ukNotUsRate": 0.9666666666666667,
+        "usPrecision": 0.9629629629629629
+      },
+      "usVsUkFamily": {
+        "correct": 55,
+        "speakers": 60,
+        "accuracy": 0.9166666666666666,
+        "accuracyWilson95CI": [
+          0.8193105798166558,
+          0.9638795433982692
+        ],
+        "ukFamilyLabels": [
+          "england",
+          "scotland",
+          "wales"
+        ],
+        "otherSupportedClassOutputs": 4
+      },
+      "koreanSpeakersAssignedUs": 19,
+      "limits": "Korean is not a supported class; assignment is not an accent-quality rating. Country/L1 are proxy labels.",
+      "latencyMs": {
+        "p50": 42.42074998910539,
+        "p95": 50.0262706525973
+      }
+    },
+    "prefix": {
+      "successfulSpeakers": {
+        "us": 30,
+        "uk": 30,
+        "ko": 30
+      },
+      "topLabelCounts": {
+        "us": {
+          "us": 19,
+          "australia": 1,
+          "canada": 9,
+          "england": 1
+        },
+        "uk": {
+          "england": 27,
+          "us": 2,
+          "scotland": 1
+        },
+        "ko": {
+          "philippines": 1,
+          "england": 3,
+          "us": 16,
+          "malaysia": 1,
+          "scotland": 2,
+          "canada": 3,
+          "australia": 2,
+          "wales": 1,
+          "african": 1
+        }
+      },
+      "usVsUkArgmaxUs": {
+        "tp": 19,
+        "fp": 2,
+        "fn": 11,
+        "tn": 28,
+        "accuracy": 0.7833333333333333,
+        "accuracyWilson95CI": [
+          0.6637997242680521,
+          0.868769559518097
+        ],
+        "usRecall": 0.6333333333333333,
+        "ukNotUsRate": 0.9333333333333333,
+        "usPrecision": 0.9047619047619048
+      },
+      "usVsUkFamily": {
+        "correct": 47,
+        "speakers": 60,
+        "accuracy": 0.7833333333333333,
+        "accuracyWilson95CI": [
+          0.6637997242680521,
+          0.868769559518097
+        ],
+        "ukFamilyLabels": [
+          "england",
+          "scotland",
+          "wales"
+        ],
+        "otherSupportedClassOutputs": 10
+      },
+      "koreanSpeakersAssignedUs": 16,
+      "limits": "Korean is not a supported class; assignment is not an accent-quality rating. Country/L1 are proxy labels.",
+      "latencyMs": {
+        "p50": 24.13999999407679,
+        "p95": 34.114908691844896
+      }
+    }
+  },
+  "limits": [
+    "Country, English residence and first language are proxies, not expert-rated accents or General American certification.",
+    "Pronunciation scores are not American-accent probabilities. No human pronunciation scores exist in this corpus.",
+    "The dedicated model has no Korean or unknown class and its outputs are cosine scores, not calibrated probabilities.",
+    "N=30 per group, one fixed read paragraph, age/device/quality and regional accent confounds; bootstrap by speaker.",
+    "Crops share a Pronunciada alignment dependency. Native-sounding head is auxiliary and disabled in the shipped app.",
+    "No corpus audio or model weights are included in the app or public repository; evaluation only."
+  ]
+}

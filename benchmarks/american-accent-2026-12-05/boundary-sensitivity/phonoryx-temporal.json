@@ -1,0 +1,4683 @@
+{
+  "metadata": {
+    "name": "phonoryx-temporal",
+    "loadMs": 2969.6295839967206,
+    "cpuThreads": 4,
+    "python": "3.12.14",
+    "platform": "macOS-26.7.2-arm64-arm-64bit",
+    "peakRssMBIncludingDataset": 2089.09375,
+    "adapter": "Upstream evaluate_release sentence features; CMUdict first variant from text only",
+    "binaryThreshold": "Illustrative score <80, not a validated native error threshold",
+    "sentenceQualityGate": "unavailable"
+  },
+  "records": [
+    {
+      "index": 0,
+      "speaker": "english76",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 9.13,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 92.09294319152832,
+          "acceptability": 0.9209294319152832,
+          "errorScore": 0.0790705680847168,
+          "flag": false,
+          "phoneScores": [
+            89.95547485351562,
+            97.5684585571289,
+            96.72360229492188,
+            93.20379638671875
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 0.54,
+          "end": 0.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 98.21317195892334,
+          "acceptability": 0.9821317195892334,
+          "errorScore": 0.0178682804107666,
+          "flag": false,
+          "phoneScores": [
+            98.69190979003906,
+            94.47119140625,
+            96.7037124633789
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 0.96,
+          "end": 1.14,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 94.51212286949158,
+          "acceptability": 0.9451212286949158,
+          "errorScore": 0.05487877130508423,
+          "flag": false,
+          "phoneScores": [
+            98.34751892089844,
+            98.36193084716797,
+            92.03443145751953,
+            95.8469009399414,
+            90.8896713256836
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 1.14,
+          "end": 1.68,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 99.12793040275574,
+          "acceptability": 0.9912793040275574,
+          "errorScore": 0.008720695972442627,
+          "flag": false,
+          "phoneScores": [
+            98.51815032958984,
+            99.27299499511719,
+            97.19703674316406
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 1.86,
+          "end": 2.16,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 98.27856421470642,
+          "acceptability": 0.9827856421470642,
+          "errorScore": 0.01721435785293579,
+          "flag": false,
+          "phoneScores": [
+            96.96443176269531,
+            89.61003112792969
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 2.16,
+          "end": 2.28,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 95.77151536941528,
+          "acceptability": 0.9577151536941528,
+          "errorScore": 0.04228484630584717,
+          "flag": false,
+          "phoneScores": [
+            90.95687866210938,
+            95.31556701660156
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 2.28,
+          "end": 2.4,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.87804293632507,
+          "acceptability": 0.9987804293632507,
+          "errorScore": 0.0012195706367492676,
+          "flag": false,
+          "phoneScores": [
+            98.66181945800781,
+            99.50496673583984,
+            99.03668212890625,
+            98.01038360595703
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 2.4,
+          "end": 2.64,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 97.21550345420837,
+          "acceptability": 0.9721550345420837,
+          "errorScore": 0.02784496545791626,
+          "flag": false,
+          "phoneScores": [
+            96.73270416259766,
+            98.53672790527344,
+            94.61338806152344
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 2.64,
+          "end": 2.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 97.73107171058655,
+          "acceptability": 0.9773107171058655,
+          "errorScore": 0.02268928289413452,
+          "flag": false,
+          "phoneScores": [
+            94.13549041748047,
+            98.32054901123047,
+            97.28730010986328,
+            95.87149047851562
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 2.82,
+          "end": 3.06,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 82.31968283653259,
+          "acceptability": 0.8231968283653259,
+          "errorScore": 0.17680317163467407,
+          "flag": false,
+          "phoneScores": [
+            97.91284942626953,
+            91.27684783935547,
+            76.23150634765625
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 3.06,
+          "end": 3.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 97.94643521308899,
+          "acceptability": 0.9794643521308899,
+          "errorScore": 0.020535647869110107,
+          "flag": false,
+          "phoneScores": [
+            92.8441162109375,
+            94.99299621582031
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 3.24,
+          "end": 3.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 90.32740592956543,
+          "acceptability": 0.9032740592956543,
+          "errorScore": 0.0967259407043457,
+          "flag": false,
+          "phoneScores": [
+            98.13443756103516,
+            90.02460479736328,
+            92.78350830078125,
+            84.11817169189453
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 3.36,
+          "end": 3.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 32.76415467262268,
+          "acceptability": 0.3276415467262268,
+          "errorScore": 0.6723584532737732,
+          "flag": true,
+          "phoneScores": [
+            34.37797927856445,
+            28.46967887878418
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 3.6,
+          "end": 3.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 44.18739676475525,
+          "acceptability": 0.4418739676475525,
+          "errorScore": 0.5581260323524475,
+          "flag": true,
+          "phoneScores": [
+            59.21670150756836,
+            75.912353515625,
+            82.88668823242188,
+            80.19881439208984
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 3.72,
+          "end": 3.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 98.45900535583496,
+          "acceptability": 0.9845900535583496,
+          "errorScore": 0.01540994644165039,
+          "flag": false,
+          "phoneScores": [
+            97.55886840820312,
+            97.88032531738281,
+            93.98828125,
+            95.71036529541016
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 4.2,
+          "end": 4.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 98.69527816772461,
+          "acceptability": 0.9869527816772461,
+          "errorScore": 0.013047218322753906,
+          "flag": false,
+          "phoneScores": [
+            94.91746520996094,
+            98.11111450195312,
+            94.42720031738281,
+            96.2208480834961,
+            93.03996276855469
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 4.5,
+          "end": 4.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.94377493858337,
+          "acceptability": 0.9994377493858337,
+          "errorScore": 0.0005622506141662598,
+          "flag": false,
+          "phoneScores": [
+            98.19781494140625,
+            94.69315338134766
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 4.86,
+          "end": 4.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 99.07013177871704,
+          "acceptability": 0.9907013177871704,
+          "errorScore": 0.00929868221282959,
+          "flag": false,
+          "phoneScores": [
+            98.31282806396484,
+            98.53587341308594,
+            93.5338134765625,
+            98.0837173461914
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 4.98,
+          "end": 5.22,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 96.38272523880005,
+          "acceptability": 0.9638272523880005,
+          "errorScore": 0.03617274761199951,
+          "flag": false,
+          "phoneScores": [
+            90.11035919189453,
+            98.22176361083984,
+            98.22242736816406
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 5.22,
+          "end": 5.46,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 97.86314964294434,
+          "acceptability": 0.9786314964294434,
+          "errorScore": 0.02136850357055664,
+          "flag": false,
+          "phoneScores": [
+            97.35679626464844,
+            98.20024871826172,
+            90.87848663330078
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 5.46,
+          "end": 5.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.84427094459534,
+          "acceptability": 0.9984427094459534,
+          "errorScore": 0.0015572905540466309,
+          "flag": false,
+          "phoneScores": [
+            98.57685852050781,
+            98.67406463623047,
+            92.26873779296875
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 5.94,
+          "end": 6.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 86.44689917564392,
+          "acceptability": 0.8644689917564392,
+          "errorScore": 0.1355310082435608,
+          "flag": false,
+          "phoneScores": [
+            91.93446350097656,
+            96.22489166259766,
+            95.85411834716797
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 6.24,
+          "end": 6.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.76953864097595,
+          "acceptability": 0.9976953864097595,
+          "errorScore": 0.0023046135902404785,
+          "flag": false,
+          "phoneScores": [
+            99.18006134033203,
+            98.82881164550781,
+            97.29135131835938,
+            96.25808715820312,
+            92.29429626464844
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 6.48,
+          "end": 6.84,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.80328679084778,
+          "acceptability": 0.9980328679084778,
+          "errorScore": 0.001967132091522217,
+          "flag": false,
+          "phoneScores": [
+            98.00537109375,
+            95.35578918457031
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 6.84,
+          "end": 6.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.08722043037415,
+          "acceptability": 0.9908722043037415,
+          "errorScore": 0.009127795696258545,
+          "flag": false,
+          "phoneScores": [
+            94.02733612060547,
+            97.38494873046875,
+            95.63185119628906
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 6.96,
+          "end": 7.14,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 99.74786639213562,
+          "acceptability": 0.9974786639213562,
+          "errorScore": 0.002521336078643799,
+          "flag": false,
+          "phoneScores": [
+            98.23421478271484,
+            98.49337768554688,
+            94.34955596923828
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 7.14,
+          "end": 7.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 99.64450001716614,
+          "acceptability": 0.9964450001716614,
+          "errorScore": 0.003554999828338623,
+          "flag": false,
+          "phoneScores": [
+            96.69893646240234,
+            99.13442993164062,
+            97.25062561035156
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 7.5,
+          "end": 7.68,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.72098469734192,
+          "acceptability": 0.9972098469734192,
+          "errorScore": 0.0027901530265808105,
+          "flag": false,
+          "phoneScores": [
+            96.47667694091797,
+            98.78767395019531,
+            96.70508575439453,
+            96.4507827758789
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 7.68,
+          "end": 7.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.7947633266449,
+          "acceptability": 0.997947633266449,
+          "errorScore": 0.0020523667335510254,
+          "flag": false,
+          "phoneScores": [
+            96.67831420898438
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 7.98,
+          "end": 8.04,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 99.13215041160583,
+          "acceptability": 0.9913215041160583,
+          "errorScore": 0.00867849588394165,
+          "flag": false,
+          "phoneScores": [
+            98.76216125488281,
+            98.84625244140625,
+            97.06877136230469,
+            94.15863800048828
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 8.04,
+          "end": 8.28,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 99.74954128265381,
+          "acceptability": 0.9974954128265381,
+          "errorScore": 0.002504587173461914,
+          "flag": false,
+          "phoneScores": [
+            98.7905502319336,
+            96.55801391601562,
+            95.19343566894531
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 8.28,
+          "end": 8.46,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.83731508255005,
+          "acceptability": 0.9983731508255005,
+          "errorScore": 0.0016268491744995117,
+          "flag": false,
+          "phoneScores": [
+            98.89797973632812,
+            95.15383911132812
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 8.46,
+          "end": 8.58,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 38.4493350982666,
+          "acceptability": 0.384493350982666,
+          "errorScore": 0.615506649017334,
+          "flag": true,
+          "phoneScores": [
+            83.46847534179688,
+            68.15208435058594,
+            68.27770233154297,
+            69.29064178466797,
+            8.156192779541016
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 8.58,
+          "end": 8.88,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 31.372559070587158,
+          "acceptability": 0.3137255907058716,
+          "errorScore": 0.6862744092941284,
+          "flag": true,
+          "phoneScores": [
+            6.975800514221191,
+            91.85250091552734,
+            90.92662048339844
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 8.88,
+          "end": 9.06,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 546.2828330055345,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 1,
+      "speaker": "english9",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 14.09,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 94.64839696884155,
+          "acceptability": 0.9464839696884155,
+          "errorScore": 0.05351603031158447,
+          "flag": false,
+          "phoneScores": [
+            93.58951568603516,
+            96.13621520996094,
+            96.78201293945312,
+            91.77102661132812
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 0.6,
+          "end": 1.02,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 99.21352863311768,
+          "acceptability": 0.9921352863311768,
+          "errorScore": 0.007864713668823242,
+          "flag": false,
+          "phoneScores": [
+            98.89521026611328,
+            94.44023895263672,
+            96.51182556152344
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 1.02,
+          "end": 1.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 96.3977575302124,
+          "acceptability": 0.963977575302124,
+          "errorScore": 0.03602242469787598,
+          "flag": false,
+          "phoneScores": [
+            98.38878631591797,
+            98.41664123535156,
+            94.11442565917969,
+            96.5598373413086,
+            92.5562515258789
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 1.26,
+          "end": 1.92,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 98.93239140510559,
+          "acceptability": 0.9893239140510559,
+          "errorScore": 0.010676085948944092,
+          "flag": false,
+          "phoneScores": [
+            97.50531005859375,
+            98.5366439819336,
+            97.58794403076172
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 2.4,
+          "end": 2.76,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 99.88080263137817,
+          "acceptability": 0.9988080263137817,
+          "errorScore": 0.0011919736862182617,
+          "flag": false,
+          "phoneScores": [
+            99.1704330444336,
+            96.89132690429688
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 2.76,
+          "end": 2.94,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 99.9538779258728,
+          "acceptability": 0.999538779258728,
+          "errorScore": 0.00046122074127197266,
+          "flag": false,
+          "phoneScores": [
+            98.91004943847656,
+            92.48558044433594
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 3.0,
+          "end": 3.12,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.46527481079102,
+          "acceptability": 0.9946527481079102,
+          "errorScore": 0.005347251892089844,
+          "flag": false,
+          "phoneScores": [
+            98.35893249511719,
+            99.30815124511719,
+            98.44036102294922,
+            99.02163696289062
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 3.12,
+          "end": 3.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 99.28885102272034,
+          "acceptability": 0.9928885102272034,
+          "errorScore": 0.007111489772796631,
+          "flag": false,
+          "phoneScores": [
+            97.5655517578125,
+            99.0135269165039,
+            92.60360717773438
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 3.6,
+          "end": 3.9,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 93.32066774368286,
+          "acceptability": 0.9332066774368286,
+          "errorScore": 0.06679332256317139,
+          "flag": false,
+          "phoneScores": [
+            95.33262634277344,
+            96.74188232421875,
+            96.97793579101562,
+            92.26359558105469
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 3.9,
+          "end": 4.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 99.92109537124634,
+          "acceptability": 0.9992109537124634,
+          "errorScore": 0.0007890462875366211,
+          "flag": false,
+          "phoneScores": [
+            99.28565979003906,
+            98.08055114746094,
+            89.91136169433594
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 4.26,
+          "end": 4.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 99.94001388549805,
+          "acceptability": 0.9994001388549805,
+          "errorScore": 0.0005998611450195312,
+          "flag": false,
+          "phoneScores": [
+            99.21397399902344,
+            96.91610717773438
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 4.5,
+          "end": 4.68,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 99.59128499031067,
+          "acceptability": 0.9959128499031067,
+          "errorScore": 0.0040871500968933105,
+          "flag": false,
+          "phoneScores": [
+            98.78807067871094,
+            99.27268981933594,
+            96.05470275878906,
+            94.03886413574219
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 4.68,
+          "end": 4.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 99.69363212585449,
+          "acceptability": 0.9969363212585449,
+          "errorScore": 0.003063678741455078,
+          "flag": false,
+          "phoneScores": [
+            93.93383026123047,
+            96.00581359863281
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 4.98,
+          "end": 5.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 99.56841468811035,
+          "acceptability": 0.9956841468811035,
+          "errorScore": 0.004315853118896484,
+          "flag": false,
+          "phoneScores": [
+            99.34812927246094,
+            99.22457122802734,
+            97.32283782958984,
+            97.91120147705078
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 5.1,
+          "end": 5.46,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 99.4729220867157,
+          "acceptability": 0.994729220867157,
+          "errorScore": 0.005270779132843018,
+          "flag": false,
+          "phoneScores": [
+            98.02650451660156,
+            98.8844223022461,
+            98.92127227783203,
+            97.33867645263672
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 6.3,
+          "end": 6.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 95.7901656627655,
+          "acceptability": 0.957901656627655,
+          "errorScore": 0.04209834337234497,
+          "flag": false,
+          "phoneScores": [
+            98.4670181274414,
+            97.86329650878906,
+            96.70356750488281,
+            97.83576965332031,
+            85.01348114013672
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 6.78,
+          "end": 7.38,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.93870258331299,
+          "acceptability": 0.9993870258331299,
+          "errorScore": 0.0006129741668701172,
+          "flag": false,
+          "phoneScores": [
+            98.91714477539062,
+            93.04737091064453
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 7.38,
+          "end": 7.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 99.70230460166931,
+          "acceptability": 0.9970230460166931,
+          "errorScore": 0.0029769539833068848,
+          "flag": false,
+          "phoneScores": [
+            99.19208526611328,
+            99.30302429199219,
+            96.01594543457031,
+            97.95435333251953
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 7.5,
+          "end": 7.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 99.11561012268066,
+          "acceptability": 0.9911561012268066,
+          "errorScore": 0.00884389877319336,
+          "flag": false,
+          "phoneScores": [
+            97.19674682617188,
+            98.80708312988281,
+            98.81961822509766
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 7.86,
+          "end": 8.16,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 95.66805958747864,
+          "acceptability": 0.9566805958747864,
+          "errorScore": 0.04331940412521362,
+          "flag": false,
+          "phoneScores": [
+            97.77092742919922,
+            98.22061920166016,
+            88.5928726196289
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 8.16,
+          "end": 8.64,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.72750544548035,
+          "acceptability": 0.9972750544548035,
+          "errorScore": 0.002724945545196533,
+          "flag": false,
+          "phoneScores": [
+            99.3696517944336,
+            98.45369720458984,
+            87.91632080078125
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 9.06,
+          "end": 9.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 83.67927670478821,
+          "acceptability": 0.8367927670478821,
+          "errorScore": 0.16320723295211792,
+          "flag": false,
+          "phoneScores": [
+            92.45582580566406,
+            94.24093627929688,
+            96.81886291503906
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 9.6,
+          "end": 9.9,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.63110089302063,
+          "acceptability": 0.9963110089302063,
+          "errorScore": 0.003688991069793701,
+          "flag": false,
+          "phoneScores": [
+            99.38671875,
+            97.90899658203125,
+            98.17655181884766,
+            90.8769760131836,
+            92.75756072998047
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 9.9,
+          "end": 10.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.9393105506897,
+          "acceptability": 0.999393105506897,
+          "errorScore": 0.0006068944931030273,
+          "flag": false,
+          "phoneScores": [
+            98.35741424560547,
+            94.42308807373047
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 10.44,
+          "end": 10.56,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.86218214035034,
+          "acceptability": 0.9986218214035034,
+          "errorScore": 0.001378178596496582,
+          "flag": false,
+          "phoneScores": [
+            98.19583129882812,
+            99.11426544189453,
+            96.07078552246094
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 10.56,
+          "end": 10.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 99.40273761749268,
+          "acceptability": 0.9940273761749268,
+          "errorScore": 0.005972623825073242,
+          "flag": false,
+          "phoneScores": [
+            98.35040283203125,
+            98.33428955078125,
+            90.82998657226562
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 10.86,
+          "end": 11.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 99.80347752571106,
+          "acceptability": 0.9980347752571106,
+          "errorScore": 0.0019652247428894043,
+          "flag": false,
+          "phoneScores": [
+            98.66707611083984,
+            99.36540985107422,
+            97.298828125
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 11.7,
+          "end": 12.06,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.11399483680725,
+          "acceptability": 0.9911399483680725,
+          "errorScore": 0.00886005163192749,
+          "flag": false,
+          "phoneScores": [
+            97.7314682006836,
+            97.95178985595703,
+            94.90060424804688,
+            96.81260681152344
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 12.06,
+          "end": 12.42,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.90394711494446,
+          "acceptability": 0.9990394711494446,
+          "errorScore": 0.0009605288505554199,
+          "flag": false,
+          "phoneScores": [
+            96.945556640625
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 12.48,
+          "end": 12.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 99.2712676525116,
+          "acceptability": 0.992712676525116,
+          "errorScore": 0.007287323474884033,
+          "flag": false,
+          "phoneScores": [
+            98.94830322265625,
+            98.22294616699219,
+            97.8277816772461,
+            97.04181671142578
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 12.6,
+          "end": 13.02,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 99.74484443664551,
+          "acceptability": 0.9974484443664551,
+          "errorScore": 0.002551555633544922,
+          "flag": false,
+          "phoneScores": [
+            98.9537353515625,
+            97.9270248413086,
+            97.0287094116211
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 13.02,
+          "end": 13.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.85479712486267,
+          "acceptability": 0.9985479712486267,
+          "errorScore": 0.001452028751373291,
+          "flag": false,
+          "phoneScores": [
+            99.2273178100586,
+            95.72280883789062
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 13.26,
+          "end": 13.38,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 98.76011610031128,
+          "acceptability": 0.9876011610031128,
+          "errorScore": 0.012398838996887207,
+          "flag": false,
+          "phoneScores": [
+            96.95250701904297,
+            96.75439453125,
+            94.03797149658203,
+            90.54525756835938,
+            90.6635971069336
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 13.38,
+          "end": 13.74,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 99.28972721099854,
+          "acceptability": 0.9928972721099854,
+          "errorScore": 0.0071027278900146484,
+          "flag": false,
+          "phoneScores": [
+            98.81028747558594,
+            98.53720092773438,
+            96.91255950927734
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 13.74,
+          "end": 13.92,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 575.1061250048224,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 2,
+      "speaker": "english367",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 11.13,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 94.91673111915588,
+          "acceptability": 0.9491673111915588,
+          "errorScore": 0.05083268880844116,
+          "flag": false,
+          "phoneScores": [
+            93.13463592529297,
+            96.80228424072266,
+            97.22765350341797,
+            93.55816650390625
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 1.26,
+          "end": 1.62,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 95.98707556724548,
+          "acceptability": 0.9598707556724548,
+          "errorScore": 0.040129244327545166,
+          "flag": false,
+          "phoneScores": [
+            97.43663024902344,
+            94.85552215576172,
+            94.08802032470703
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 1.62,
+          "end": 1.92,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 97.56150245666504,
+          "acceptability": 0.9756150245666504,
+          "errorScore": 0.02438497543334961,
+          "flag": false,
+          "phoneScores": [
+            99.07110595703125,
+            98.9446792602539,
+            95.35821533203125,
+            96.00845336914062,
+            93.61475372314453
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 1.92,
+          "end": 2.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 99.63763356208801,
+          "acceptability": 0.9963763356208801,
+          "errorScore": 0.003623664379119873,
+          "flag": false,
+          "phoneScores": [
+            98.57169342041016,
+            99.37657165527344,
+            97.87437438964844
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 2.64,
+          "end": 3.0,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 99.50931072235107,
+          "acceptability": 0.9950931072235107,
+          "errorScore": 0.004906892776489258,
+          "flag": false,
+          "phoneScores": [
+            97.5287094116211,
+            95.58707427978516
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 3.0,
+          "end": 3.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 99.69977140426636,
+          "acceptability": 0.9969977140426636,
+          "errorScore": 0.0030022859573364258,
+          "flag": false,
+          "phoneScores": [
+            93.76104736328125,
+            97.01896667480469
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 3.18,
+          "end": 3.3,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.61024522781372,
+          "acceptability": 0.9961024522781372,
+          "errorScore": 0.003897547721862793,
+          "flag": false,
+          "phoneScores": [
+            98.57550048828125,
+            99.33674621582031,
+            98.5960464477539,
+            94.67835998535156
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 3.3,
+          "end": 3.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 99.23129677772522,
+          "acceptability": 0.9923129677772522,
+          "errorScore": 0.007687032222747803,
+          "flag": false,
+          "phoneScores": [
+            96.62545013427734,
+            98.93222045898438,
+            94.50743865966797
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 3.54,
+          "end": 3.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 98.27128648757935,
+          "acceptability": 0.9827128648757935,
+          "errorScore": 0.017287135124206543,
+          "flag": false,
+          "phoneScores": [
+            94.39151763916016,
+            95.68111419677734,
+            96.6369400024414,
+            96.7145004272461
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 3.72,
+          "end": 3.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 98.42643141746521,
+          "acceptability": 0.9842643141746521,
+          "errorScore": 0.0157356858253479,
+          "flag": false,
+          "phoneScores": [
+            97.06842041015625,
+            87.3764419555664,
+            86.56900787353516
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 3.96,
+          "end": 4.14,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 98.81713390350342,
+          "acceptability": 0.9881713390350342,
+          "errorScore": 0.01182866096496582,
+          "flag": false,
+          "phoneScores": [
+            95.8400650024414,
+            94.8785629272461
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 4.14,
+          "end": 4.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 89.77596759796143,
+          "acceptability": 0.8977596759796143,
+          "errorScore": 0.10224032402038574,
+          "flag": false,
+          "phoneScores": [
+            97.97021484375,
+            93.55753326416016,
+            89.65145111083984,
+            83.69725036621094
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 4.26,
+          "end": 4.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 38.3963406085968,
+          "acceptability": 0.383963406085968,
+          "errorScore": 0.616036593914032,
+          "flag": true,
+          "phoneScores": [
+            46.8924446105957,
+            32.4089241027832
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 4.5,
+          "end": 4.62,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 35.999795794487,
+          "acceptability": 0.35999795794487,
+          "errorScore": 0.64000204205513,
+          "flag": true,
+          "phoneScores": [
+            44.99933624267578,
+            62.3489990234375,
+            70.56405639648438,
+            75.61662292480469
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 4.62,
+          "end": 4.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 98.71440529823303,
+          "acceptability": 0.9871440529823303,
+          "errorScore": 0.012855947017669678,
+          "flag": false,
+          "phoneScores": [
+            98.16431427001953,
+            98.01944732666016,
+            97.57310485839844,
+            97.072265625
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 5.4,
+          "end": 5.7,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 99.3451476097107,
+          "acceptability": 0.9934514760971069,
+          "errorScore": 0.006548523902893066,
+          "flag": false,
+          "phoneScores": [
+            98.68807983398438,
+            98.07964324951172,
+            96.7057876586914,
+            97.45752716064453,
+            93.05740356445312
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 5.76,
+          "end": 6.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.96696710586548,
+          "acceptability": 0.9996696710586548,
+          "errorScore": 0.00033032894134521484,
+          "flag": false,
+          "phoneScores": [
+            98.03897857666016,
+            93.44715118408203
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 6.24,
+          "end": 6.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 99.79199767112732,
+          "acceptability": 0.9979199767112732,
+          "errorScore": 0.0020800232887268066,
+          "flag": false,
+          "phoneScores": [
+            98.22527313232422,
+            99.21887969970703,
+            96.66664123535156,
+            98.44960021972656
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 6.36,
+          "end": 6.66,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 99.12294149398804,
+          "acceptability": 0.9912294149398804,
+          "errorScore": 0.008770585060119629,
+          "flag": false,
+          "phoneScores": [
+            96.38221740722656,
+            98.880126953125,
+            98.84432220458984
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 6.66,
+          "end": 6.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 95.69054245948792,
+          "acceptability": 0.9569054245948792,
+          "errorScore": 0.04309457540512085,
+          "flag": false,
+          "phoneScores": [
+            96.94640350341797,
+            97.77482604980469,
+            89.32128143310547
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 6.96,
+          "end": 7.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.83139038085938,
+          "acceptability": 0.9983139038085938,
+          "errorScore": 0.00168609619140625,
+          "flag": false,
+          "phoneScores": [
+            99.29045867919922,
+            98.63751220703125,
+            90.70401763916016
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 7.68,
+          "end": 8.04,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 95.54764032363892,
+          "acceptability": 0.9554764032363892,
+          "errorScore": 0.04452359676361084,
+          "flag": false,
+          "phoneScores": [
+            94.12848663330078,
+            97.05298614501953,
+            97.75770568847656
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 8.1,
+          "end": 8.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.77103471755981,
+          "acceptability": 0.9977103471755981,
+          "errorScore": 0.0022896528244018555,
+          "flag": false,
+          "phoneScores": [
+            99.41132354736328,
+            98.4676742553711,
+            96.5203628540039,
+            97.8463134765625,
+            91.61579895019531
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 8.34,
+          "end": 8.76,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.90302324295044,
+          "acceptability": 0.9990302324295044,
+          "errorScore": 0.0009697675704956055,
+          "flag": false,
+          "phoneScores": [
+            95.61470794677734,
+            93.81171417236328
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 8.76,
+          "end": 8.88,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.78551268577576,
+          "acceptability": 0.9978551268577576,
+          "errorScore": 0.0021448731422424316,
+          "flag": false,
+          "phoneScores": [
+            97.81246185302734,
+            99.0331802368164,
+            95.697265625
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 8.88,
+          "end": 9.12,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 99.66922998428345,
+          "acceptability": 0.9966922998428345,
+          "errorScore": 0.0033077001571655273,
+          "flag": false,
+          "phoneScores": [
+            98.57220458984375,
+            98.701904296875,
+            93.07357788085938
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 9.12,
+          "end": 9.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 99.92788434028625,
+          "acceptability": 0.9992788434028625,
+          "errorScore": 0.0007211565971374512,
+          "flag": false,
+          "phoneScores": [
+            98.7065200805664,
+            98.95540618896484,
+            96.48982238769531
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 9.6,
+          "end": 9.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.6464490890503,
+          "acceptability": 0.9964644908905029,
+          "errorScore": 0.0035355091094970703,
+          "flag": false,
+          "phoneScores": [
+            96.726806640625,
+            98.69071197509766,
+            96.28463745117188,
+            96.88192749023438
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 9.78,
+          "end": 10.02,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.82238411903381,
+          "acceptability": 0.9982238411903381,
+          "errorScore": 0.0017761588096618652,
+          "flag": false,
+          "phoneScores": [
+            94.41885375976562
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 10.02,
+          "end": 10.08,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 96.33068442344666,
+          "acceptability": 0.9633068442344666,
+          "errorScore": 0.03669315576553345,
+          "flag": false,
+          "phoneScores": [
+            95.95087432861328,
+            94.94682312011719,
+            94.69267272949219,
+            88.9117202758789
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 10.08,
+          "end": 10.32,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 95.18783688545227,
+          "acceptability": 0.9518783688545227,
+          "errorScore": 0.048121631145477295,
+          "flag": false,
+          "phoneScores": [
+            95.42436218261719,
+            82.65129089355469,
+            89.12483215332031
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 10.32,
+          "end": 10.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.94134902954102,
+          "acceptability": 0.9994134902954102,
+          "errorScore": 0.0005865097045898438,
+          "flag": false,
+          "phoneScores": [
+            99.02462005615234,
+            95.57382202148438
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 10.5,
+          "end": 10.62,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 52.18517184257507,
+          "acceptability": 0.5218517184257507,
+          "errorScore": 0.47814828157424927,
+          "flag": true,
+          "phoneScores": [
+            78.92716979980469,
+            69.97212219238281,
+            68.1697998046875,
+            60.32969284057617,
+            25.888839721679688
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 10.62,
+          "end": 10.92,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 29.975131154060364,
+          "acceptability": 0.29975131154060364,
+          "errorScore": 0.7002486884593964,
+          "flag": true,
+          "phoneScores": [
+            7.669419765472412,
+            87.74505615234375,
+            79.91288757324219
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 10.92,
+          "end": 11.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 555.963624996366,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 3,
+      "speaker": "english460",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 9.89,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 90.56890606880188,
+          "acceptability": 0.9056890606880188,
+          "errorScore": 0.0943109393119812,
+          "flag": false,
+          "phoneScores": [
+            89.99496459960938,
+            97.64143371582031,
+            97.10051727294922,
+            93.41488647460938
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 0.3,
+          "end": 0.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 98.7579882144928,
+          "acceptability": 0.987579882144928,
+          "errorScore": 0.012420117855072021,
+          "flag": false,
+          "phoneScores": [
+            98.95882415771484,
+            95.06453704833984,
+            97.8826675415039
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 0.72,
+          "end": 0.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 94.65643763542175,
+          "acceptability": 0.9465643763542175,
+          "errorScore": 0.05343562364578247,
+          "flag": false,
+          "phoneScores": [
+            98.64993286132812,
+            98.41171264648438,
+            92.66838073730469,
+            95.73485565185547,
+            91.56354522705078
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 0.96,
+          "end": 1.44,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 99.49818253517151,
+          "acceptability": 0.9949818253517151,
+          "errorScore": 0.005018174648284912,
+          "flag": false,
+          "phoneScores": [
+            98.30457305908203,
+            98.96674346923828,
+            97.51700592041016
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 1.62,
+          "end": 1.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 99.67800974845886,
+          "acceptability": 0.9967800974845886,
+          "errorScore": 0.003219902515411377,
+          "flag": false,
+          "phoneScores": [
+            97.25396728515625,
+            96.22311401367188
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 1.86,
+          "end": 1.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 98.04760813713074,
+          "acceptability": 0.9804760813713074,
+          "errorScore": 0.019523918628692627,
+          "flag": false,
+          "phoneScores": [
+            89.86278533935547,
+            96.07917022705078
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 1.98,
+          "end": 2.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.83221888542175,
+          "acceptability": 0.9983221888542175,
+          "errorScore": 0.0016778111457824707,
+          "flag": false,
+          "phoneScores": [
+            96.47126770019531,
+            99.35123443603516,
+            98.87467193603516,
+            97.52175903320312
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 2.1,
+          "end": 2.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 98.87489080429077,
+          "acceptability": 0.9887489080429077,
+          "errorScore": 0.011251091957092285,
+          "flag": false,
+          "phoneScores": [
+            97.55836486816406,
+            99.0545425415039,
+            95.62700653076172
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 2.34,
+          "end": 2.58,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 97.23319411277771,
+          "acceptability": 0.9723319411277771,
+          "errorScore": 0.0276680588722229,
+          "flag": false,
+          "phoneScores": [
+            92.24830627441406,
+            97.69697570800781,
+            98.1653823852539,
+            96.1888656616211
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 2.58,
+          "end": 2.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 99.93672966957092,
+          "acceptability": 0.9993672966957092,
+          "errorScore": 0.0006327033042907715,
+          "flag": false,
+          "phoneScores": [
+            98.77933502197266,
+            97.95004272460938,
+            93.15687561035156
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 2.82,
+          "end": 3.0,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 99.92280006408691,
+          "acceptability": 0.9992280006408691,
+          "errorScore": 0.0007719993591308594,
+          "flag": false,
+          "phoneScores": [
+            99.01880645751953,
+            97.05510711669922
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 3.0,
+          "end": 3.12,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 90.02484679222107,
+          "acceptability": 0.9002484679222107,
+          "errorScore": 0.0997515320777893,
+          "flag": false,
+          "phoneScores": [
+            99.11119079589844,
+            98.92649841308594,
+            92.35176849365234,
+            85.12798309326172
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 3.12,
+          "end": 3.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 95.73526382446289,
+          "acceptability": 0.9573526382446289,
+          "errorScore": 0.042647361755371094,
+          "flag": false,
+          "phoneScores": [
+            89.05542755126953,
+            88.32929992675781
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 3.36,
+          "end": 3.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 79.48760986328125,
+          "acceptability": 0.7948760986328125,
+          "errorScore": 0.2051239013671875,
+          "flag": true,
+          "phoneScores": [
+            97.55048370361328,
+            86.53564453125,
+            93.89354705810547,
+            94.77301788330078
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 3.48,
+          "end": 3.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 99.2946207523346,
+          "acceptability": 0.992946207523346,
+          "errorScore": 0.007053792476654053,
+          "flag": false,
+          "phoneScores": [
+            98.28398895263672,
+            98.41957092285156,
+            97.3099136352539,
+            96.7414321899414
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 3.96,
+          "end": 4.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 96.90190553665161,
+          "acceptability": 0.9690190553665161,
+          "errorScore": 0.030980944633483887,
+          "flag": false,
+          "phoneScores": [
+            94.36116790771484,
+            98.0066909790039,
+            88.6067123413086,
+            95.05522155761719,
+            92.9571304321289
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 4.32,
+          "end": 4.74,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.95095729827881,
+          "acceptability": 0.9995095729827881,
+          "errorScore": 0.0004904270172119141,
+          "flag": false,
+          "phoneScores": [
+            97.19161224365234,
+            94.2862548828125
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 4.74,
+          "end": 4.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 99.27869439125061,
+          "acceptability": 0.9927869439125061,
+          "errorScore": 0.0072130560874938965,
+          "flag": false,
+          "phoneScores": [
+            98.33882904052734,
+            98.55818176269531,
+            94.91844177246094,
+            98.14714050292969
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 4.86,
+          "end": 5.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 99.39709901809692,
+          "acceptability": 0.9939709901809692,
+          "errorScore": 0.006029009819030762,
+          "flag": false,
+          "phoneScores": [
+            97.93717193603516,
+            99.17347717285156,
+            98.65205383300781
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 5.16,
+          "end": 5.46,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 98.43605160713196,
+          "acceptability": 0.9843605160713196,
+          "errorScore": 0.01563948392868042,
+          "flag": false,
+          "phoneScores": [
+            97.90148162841797,
+            98.57772064208984,
+            89.93362426757812
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 5.46,
+          "end": 5.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.78750944137573,
+          "acceptability": 0.9978750944137573,
+          "errorScore": 0.0021249055862426758,
+          "flag": false,
+          "phoneScores": [
+            99.25340270996094,
+            98.35468292236328,
+            91.3737564086914
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 5.94,
+          "end": 6.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 85.99779009819031,
+          "acceptability": 0.8599779009819031,
+          "errorScore": 0.14002209901809692,
+          "flag": false,
+          "phoneScores": [
+            92.50554656982422,
+            95.0943374633789,
+            96.4163818359375
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 6.36,
+          "end": 6.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.9339759349823,
+          "acceptability": 0.999339759349823,
+          "errorScore": 0.000660240650177002,
+          "flag": false,
+          "phoneScores": [
+            99.4394302368164,
+            98.85765075683594,
+            97.6500015258789,
+            98.7957534790039,
+            94.16325378417969
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 6.6,
+          "end": 6.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.78852868080139,
+          "acceptability": 0.9978852868080139,
+          "errorScore": 0.002114713191986084,
+          "flag": false,
+          "phoneScores": [
+            93.44283294677734,
+            92.9935302734375
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 6.96,
+          "end": 7.08,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.39877986907959,
+          "acceptability": 0.9939877986907959,
+          "errorScore": 0.0060122013092041016,
+          "flag": false,
+          "phoneScores": [
+            95.67906951904297,
+            98.63456726074219,
+            95.85066986083984
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 7.08,
+          "end": 7.32,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 96.88907861709595,
+          "acceptability": 0.9688907861709595,
+          "errorScore": 0.031109213829040527,
+          "flag": false,
+          "phoneScores": [
+            97.32901000976562,
+            97.58763885498047,
+            91.44524383544922
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 7.32,
+          "end": 7.74,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 99.7523844242096,
+          "acceptability": 0.997523844242096,
+          "errorScore": 0.0024761557579040527,
+          "flag": false,
+          "phoneScores": [
+            97.94395446777344,
+            99.08653259277344,
+            96.81956481933594
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 7.92,
+          "end": 8.22,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.75641965866089,
+          "acceptability": 0.9975641965866089,
+          "errorScore": 0.0024358034133911133,
+          "flag": false,
+          "phoneScores": [
+            96.22538757324219,
+            98.18130493164062,
+            97.72491455078125,
+            97.6721420288086
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 8.22,
+          "end": 8.52,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.88910555839539,
+          "acceptability": 0.9988910555839539,
+          "errorScore": 0.0011089444160461426,
+          "flag": false,
+          "phoneScores": [
+            94.9173355102539
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 8.52,
+          "end": 8.64,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 99.15586709976196,
+          "acceptability": 0.9915586709976196,
+          "errorScore": 0.008441329002380371,
+          "flag": false,
+          "phoneScores": [
+            98.19324493408203,
+            95.41470336914062,
+            96.76160430908203,
+            94.23150634765625
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 8.64,
+          "end": 9.0,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 99.8336911201477,
+          "acceptability": 0.998336911201477,
+          "errorScore": 0.0016630887985229492,
+          "flag": false,
+          "phoneScores": [
+            98.59991455078125,
+            97.6196060180664,
+            96.0468978881836
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 9.0,
+          "end": 9.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.89824891090393,
+          "acceptability": 0.9989824891090393,
+          "errorScore": 0.0010175108909606934,
+          "flag": false,
+          "phoneScores": [
+            99.14590454101562,
+            95.9783706665039
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 9.18,
+          "end": 9.3,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 98.3761727809906,
+          "acceptability": 0.983761727809906,
+          "errorScore": 0.016238272190093994,
+          "flag": false,
+          "phoneScores": [
+            95.50899505615234,
+            92.88432312011719,
+            92.2286605834961,
+            93.60201263427734,
+            94.34192657470703
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 9.3,
+          "end": 9.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 99.37647581100464,
+          "acceptability": 0.9937647581100464,
+          "errorScore": 0.006235241889953613,
+          "flag": false,
+          "phoneScores": [
+            98.96057891845703,
+            98.41693878173828,
+            97.9991683959961
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 9.6,
+          "end": 9.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 554.2635839956347,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 4,
+      "speaker": "korean7",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 12.63,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 95.67265510559082,
+          "acceptability": 0.9567265510559082,
+          "errorScore": 0.0432734489440918,
+          "flag": false,
+          "phoneScores": [
+            91.19818878173828,
+            98.21595764160156,
+            95.69190979003906,
+            91.9796142578125
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 0.18,
+          "end": 0.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 96.3299572467804,
+          "acceptability": 0.963299572467804,
+          "errorScore": 0.036700427532196045,
+          "flag": false,
+          "phoneScores": [
+            98.41277313232422,
+            94.54902648925781,
+            87.93312072753906
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 0.54,
+          "end": 0.84,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 97.06530570983887,
+          "acceptability": 0.9706530570983887,
+          "errorScore": 0.029346942901611328,
+          "flag": false,
+          "phoneScores": [
+            98.91046142578125,
+            98.86424255371094,
+            94.49363708496094,
+            96.87045288085938,
+            92.99952697753906
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 0.84,
+          "end": 1.38,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 98.94786477088928,
+          "acceptability": 0.9894786477088928,
+          "errorScore": 0.010521352291107178,
+          "flag": false,
+          "phoneScores": [
+            96.44808959960938,
+            97.09214782714844,
+            96.8619155883789
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 1.98,
+          "end": 2.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 99.86833930015564,
+          "acceptability": 0.9986833930015564,
+          "errorScore": 0.0013166069984436035,
+          "flag": false,
+          "phoneScores": [
+            98.9051742553711,
+            97.35862731933594
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 2.34,
+          "end": 2.52,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 99.95430707931519,
+          "acceptability": 0.9995430707931519,
+          "errorScore": 0.00045692920684814453,
+          "flag": false,
+          "phoneScores": [
+            98.94256591796875,
+            92.84313201904297
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 2.52,
+          "end": 2.64,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.65317845344543,
+          "acceptability": 0.9965317845344543,
+          "errorScore": 0.0034682154655456543,
+          "flag": false,
+          "phoneScores": [
+            98.16032409667969,
+            99.20471954345703,
+            98.48136138916016,
+            98.98894500732422
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 2.64,
+          "end": 2.88,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 99.30732846260071,
+          "acceptability": 0.9930732846260071,
+          "errorScore": 0.00692671537399292,
+          "flag": false,
+          "phoneScores": [
+            96.74462127685547,
+            98.88878631591797,
+            92.00921630859375
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 2.94,
+          "end": 3.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 91.8783962726593,
+          "acceptability": 0.918783962726593,
+          "errorScore": 0.08121603727340698,
+          "flag": false,
+          "phoneScores": [
+            91.88157653808594,
+            95.62422943115234,
+            96.14250183105469,
+            93.91009521484375
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 3.24,
+          "end": 3.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 99.90353584289551,
+          "acceptability": 0.9990353584289551,
+          "errorScore": 0.0009646415710449219,
+          "flag": false,
+          "phoneScores": [
+            98.90086364746094,
+            96.97654724121094,
+            91.41300964355469
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 3.6,
+          "end": 3.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 99.91623163223267,
+          "acceptability": 0.9991623163223267,
+          "errorScore": 0.0008376836776733398,
+          "flag": false,
+          "phoneScores": [
+            99.11017608642578,
+            96.73187255859375
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 3.78,
+          "end": 3.9,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 99.63738322257996,
+          "acceptability": 0.9963738322257996,
+          "errorScore": 0.0036261677742004395,
+          "flag": false,
+          "phoneScores": [
+            97.83342742919922,
+            99.09868621826172,
+            96.06465911865234,
+            94.70536041259766
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 3.9,
+          "end": 4.14,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 98.45007658004761,
+          "acceptability": 0.9845007658004761,
+          "errorScore": 0.015499234199523926,
+          "flag": false,
+          "phoneScores": [
+            85.79100799560547,
+            91.8785400390625
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 4.14,
+          "end": 4.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 80.92904686927795,
+          "acceptability": 0.8092904686927795,
+          "errorScore": 0.19070953130722046,
+          "flag": false,
+          "phoneScores": [
+            97.97746276855469,
+            87.19696044921875,
+            95.23894500732422,
+            96.65975952148438
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 4.26,
+          "end": 4.62,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 98.82768988609314,
+          "acceptability": 0.9882768988609314,
+          "errorScore": 0.011723101139068604,
+          "flag": false,
+          "phoneScores": [
+            98.45750427246094,
+            98.86023712158203,
+            98.19564056396484,
+            96.73188781738281
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 5.46,
+          "end": 5.7,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 98.85193705558777,
+          "acceptability": 0.9885193705558777,
+          "errorScore": 0.011480629444122314,
+          "flag": false,
+          "phoneScores": [
+            98.09860229492188,
+            98.7322006225586,
+            96.37493896484375,
+            96.59182739257812,
+            91.81781005859375
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 5.76,
+          "end": 6.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.92501139640808,
+          "acceptability": 0.9992501139640808,
+          "errorScore": 0.0007498860359191895,
+          "flag": false,
+          "phoneScores": [
+            98.54954528808594,
+            95.72821044921875
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 6.24,
+          "end": 6.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 98.68864417076111,
+          "acceptability": 0.9868864417076111,
+          "errorScore": 0.013113558292388916,
+          "flag": false,
+          "phoneScores": [
+            97.99903869628906,
+            98.53827667236328,
+            94.35955047607422,
+            97.67520904541016
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 6.36,
+          "end": 6.66,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 99.4056224822998,
+          "acceptability": 0.994056224822998,
+          "errorScore": 0.005943775177001953,
+          "flag": false,
+          "phoneScores": [
+            98.28003692626953,
+            98.90943145751953,
+            99.01326751708984
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 6.72,
+          "end": 7.02,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 97.15695381164551,
+          "acceptability": 0.9715695381164551,
+          "errorScore": 0.028430461883544922,
+          "flag": false,
+          "phoneScores": [
+            97.8854751586914,
+            98.10466003417969,
+            88.85761260986328
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 7.02,
+          "end": 7.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.80486631393433,
+          "acceptability": 0.9980486631393433,
+          "errorScore": 0.0019513368606567383,
+          "flag": false,
+          "phoneScores": [
+            99.12010192871094,
+            98.6349868774414,
+            92.63410949707031
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 8.22,
+          "end": 8.58,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 95.51839828491211,
+          "acceptability": 0.9551839828491211,
+          "errorScore": 0.044816017150878906,
+          "flag": false,
+          "phoneScores": [
+            95.28092956542969,
+            97.70307922363281,
+            96.75726318359375
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 8.58,
+          "end": 8.88,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.86502528190613,
+          "acceptability": 0.9986502528190613,
+          "errorScore": 0.0013497471809387207,
+          "flag": false,
+          "phoneScores": [
+            99.37841033935547,
+            98.63137817382812,
+            98.2010269165039,
+            95.78524017333984,
+            94.09353637695312
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 8.88,
+          "end": 9.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.60606694221497,
+          "acceptability": 0.9960606694221497,
+          "errorScore": 0.003939330577850342,
+          "flag": false,
+          "phoneScores": [
+            96.51848602294922,
+            94.61848449707031
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 9.36,
+          "end": 9.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.74598288536072,
+          "acceptability": 0.9974598288536072,
+          "errorScore": 0.0025401711463928223,
+          "flag": false,
+          "phoneScores": [
+            97.35792541503906,
+            99.0768814086914,
+            95.81666564941406
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 9.48,
+          "end": 9.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 99.30754899978638,
+          "acceptability": 0.9930754899978638,
+          "errorScore": 0.0069245100021362305,
+          "flag": false,
+          "phoneScores": [
+            98.58795928955078,
+            98.28333282470703,
+            91.95098876953125
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 9.84,
+          "end": 10.32,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 95.94250321388245,
+          "acceptability": 0.9594250321388245,
+          "errorScore": 0.04057496786117554,
+          "flag": false,
+          "phoneScores": [
+            89.47000885009766,
+            96.25164031982422,
+            85.00264739990234
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 10.74,
+          "end": 10.98,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.29298758506775,
+          "acceptability": 0.9929298758506775,
+          "errorScore": 0.00707012414932251,
+          "flag": false,
+          "phoneScores": [
+            97.06295776367188,
+            98.60224914550781,
+            98.19470977783203,
+            97.85310363769531
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 10.98,
+          "end": 11.28,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.94348883628845,
+          "acceptability": 0.9994348883628845,
+          "errorScore": 0.0005651116371154785,
+          "flag": false,
+          "phoneScores": [
+            97.34970092773438
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 11.28,
+          "end": 11.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 92.65785813331604,
+          "acceptability": 0.9265785813331604,
+          "errorScore": 0.0734214186668396,
+          "flag": false,
+          "phoneScores": [
+            97.8703842163086,
+            94.38343811035156,
+            95.7126235961914,
+            84.53260040283203
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 11.34,
+          "end": 11.58,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 91.72887802124023,
+          "acceptability": 0.9172887802124023,
+          "errorScore": 0.08271121978759766,
+          "flag": false,
+          "phoneScores": [
+            90.27885437011719,
+            77.0509033203125,
+            79.34109497070312
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 11.58,
+          "end": 11.76,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.70819354057312,
+          "acceptability": 0.9970819354057312,
+          "errorScore": 0.002918064594268799,
+          "flag": false,
+          "phoneScores": [
+            98.03512573242188,
+            92.90821838378906
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 11.76,
+          "end": 11.88,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 99.17393922805786,
+          "acceptability": 0.9917393922805786,
+          "errorScore": 0.008260607719421387,
+          "flag": false,
+          "phoneScores": [
+            96.40975952148438,
+            95.80850982666016,
+            95.88392639160156,
+            91.61628723144531,
+            93.57036590576172
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 11.88,
+          "end": 12.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 99.54517483711243,
+          "acceptability": 0.9954517483711243,
+          "errorScore": 0.004548251628875732,
+          "flag": false,
+          "phoneScores": [
+            98.8753433227539,
+            98.78250885009766,
+            98.28128051757812
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 12.18,
+          "end": 12.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 638.2714159844909,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    },
+    {
+      "index": 5,
+      "speaker": "korean65",
+      "age": -1,
+      "text": "Please call Stella. Ask her to bring these things with her from the store. Six spoons of fresh snow peas, five thick slabs of blue cheese, and maybe a snack for her brother Bob.",
+      "audioSeconds": 10.61,
+      "humanTotal": null,
+      "humanWords": 34,
+      "words": [
+        {
+          "position": 0,
+          "text": "Please",
+          "accuracyScore": 93.61843466758728,
+          "acceptability": 0.9361843466758728,
+          "errorScore": 0.0638156533241272,
+          "flag": false,
+          "phoneScores": [
+            92.42298126220703,
+            93.7796630859375,
+            96.05219268798828,
+            90.02765655517578
+          ],
+          "expectedPhones": [
+            "P",
+            "L",
+            "IY1",
+            "Z"
+          ],
+          "start": 0.3,
+          "end": 0.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 1,
+          "text": "call",
+          "accuracyScore": 98.42457175254822,
+          "acceptability": 0.9842457175254822,
+          "errorScore": 0.015754282474517822,
+          "flag": false,
+          "phoneScores": [
+            97.72738647460938,
+            88.26911163330078,
+            95.08674621582031
+          ],
+          "expectedPhones": [
+            "K",
+            "AO1",
+            "L"
+          ],
+          "start": 0.66,
+          "end": 0.96,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 2,
+          "text": "Stella",
+          "accuracyScore": 94.20048594474792,
+          "acceptability": 0.9420048594474792,
+          "errorScore": 0.05799514055252075,
+          "flag": false,
+          "phoneScores": [
+            98.19318389892578,
+            98.99095153808594,
+            93.18962097167969,
+            94.58039855957031,
+            88.43098449707031
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "EH1",
+            "L",
+            "AH0"
+          ],
+          "start": 1.14,
+          "end": 1.62,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 3,
+          "text": "Ask",
+          "accuracyScore": 88.13145160675049,
+          "acceptability": 0.8813145160675049,
+          "errorScore": 0.11868548393249512,
+          "flag": false,
+          "phoneScores": [
+            83.19943237304688,
+            95.73705291748047,
+            95.33670806884766
+          ],
+          "expectedPhones": [
+            "AE1",
+            "S",
+            "K"
+          ],
+          "start": 1.86,
+          "end": 2.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 4,
+          "text": "her",
+          "accuracyScore": 52.53198742866516,
+          "acceptability": 0.5253198742866516,
+          "errorScore": 0.4746801257133484,
+          "flag": true,
+          "phoneScores": [
+            58.944828033447266,
+            86.34693145751953
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 2.1,
+          "end": 2.28,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 5,
+          "text": "to",
+          "accuracyScore": 97.85649180412292,
+          "acceptability": 0.9785649180412292,
+          "errorScore": 0.021435081958770752,
+          "flag": false,
+          "phoneScores": [
+            90.65389251708984,
+            92.87772369384766
+          ],
+          "expectedPhones": [
+            "T",
+            "UW1"
+          ],
+          "start": 2.28,
+          "end": 2.4,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 6,
+          "text": "bring",
+          "accuracyScore": 99.83755350112915,
+          "acceptability": 0.9983755350112915,
+          "errorScore": 0.001624464988708496,
+          "flag": false,
+          "phoneScores": [
+            96.86870574951172,
+            99.44435119628906,
+            99.03209686279297,
+            99.00386047363281
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "IH1",
+            "NG"
+          ],
+          "start": 2.4,
+          "end": 2.64,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 7,
+          "text": "these",
+          "accuracyScore": 96.77368402481079,
+          "acceptability": 0.9677368402481079,
+          "errorScore": 0.03226315975189209,
+          "flag": false,
+          "phoneScores": [
+            95.53080749511719,
+            96.92403411865234,
+            90.55322265625
+          ],
+          "expectedPhones": [
+            "DH",
+            "IY1",
+            "Z"
+          ],
+          "start": 2.64,
+          "end": 2.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 8,
+          "text": "things",
+          "accuracyScore": 86.86948418617249,
+          "acceptability": 0.8686948418617249,
+          "errorScore": 0.13130515813827515,
+          "flag": false,
+          "phoneScores": [
+            80.49394989013672,
+            91.51885986328125,
+            95.76698303222656,
+            91.82351684570312
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "NG",
+            "Z"
+          ],
+          "start": 2.82,
+          "end": 3.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 9,
+          "text": "with",
+          "accuracyScore": 99.85936284065247,
+          "acceptability": 0.9985936284065247,
+          "errorScore": 0.0014063715934753418,
+          "flag": false,
+          "phoneScores": [
+            97.9150619506836,
+            94.74199676513672,
+            92.34964752197266
+          ],
+          "expectedPhones": [
+            "W",
+            "IH1",
+            "DH"
+          ],
+          "start": 3.18,
+          "end": 3.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 10,
+          "text": "her",
+          "accuracyScore": 99.64115023612976,
+          "acceptability": 0.9964115023612976,
+          "errorScore": 0.0035884976387023926,
+          "flag": false,
+          "phoneScores": [
+            98.43424224853516,
+            95.97171783447266
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 3.36,
+          "end": 3.48,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 11,
+          "text": "from",
+          "accuracyScore": 98.77298474311829,
+          "acceptability": 0.9877298474311829,
+          "errorScore": 0.012270152568817139,
+          "flag": false,
+          "phoneScores": [
+            99.01178741455078,
+            99.25794219970703,
+            93.47300720214844,
+            88.70543670654297
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "AH1",
+            "M"
+          ],
+          "start": 3.48,
+          "end": 3.72,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 12,
+          "text": "the",
+          "accuracyScore": 99.69030022621155,
+          "acceptability": 0.9969030022621155,
+          "errorScore": 0.0030969977378845215,
+          "flag": false,
+          "phoneScores": [
+            89.17073059082031,
+            97.94139099121094
+          ],
+          "expectedPhones": [
+            "DH",
+            "AH0"
+          ],
+          "start": 3.72,
+          "end": 3.9,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 13,
+          "text": "store",
+          "accuracyScore": 99.5347797870636,
+          "acceptability": 0.995347797870636,
+          "errorScore": 0.004652202129364014,
+          "flag": false,
+          "phoneScores": [
+            99.32444763183594,
+            99.32821655273438,
+            96.87984466552734,
+            97.04768371582031
+          ],
+          "expectedPhones": [
+            "S",
+            "T",
+            "AO1",
+            "R"
+          ],
+          "start": 3.9,
+          "end": 4.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 14,
+          "text": "Six",
+          "accuracyScore": 98.46779108047485,
+          "acceptability": 0.9846779108047485,
+          "errorScore": 0.015322089195251465,
+          "flag": false,
+          "phoneScores": [
+            98.5291976928711,
+            98.2929916381836,
+            98.55979919433594,
+            95.77759552001953
+          ],
+          "expectedPhones": [
+            "S",
+            "IH1",
+            "K",
+            "S"
+          ],
+          "start": 4.56,
+          "end": 4.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 15,
+          "text": "spoons",
+          "accuracyScore": 98.08763861656189,
+          "acceptability": 0.9808763861656189,
+          "errorScore": 0.019123613834381104,
+          "flag": false,
+          "phoneScores": [
+            96.28089904785156,
+            98.46881866455078,
+            93.9272689819336,
+            95.82723236083984,
+            89.7839584350586
+          ],
+          "expectedPhones": [
+            "S",
+            "P",
+            "UW1",
+            "N",
+            "Z"
+          ],
+          "start": 4.92,
+          "end": 5.34,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 16,
+          "text": "of",
+          "accuracyScore": 99.88576173782349,
+          "acceptability": 0.9988576173782349,
+          "errorScore": 0.0011423826217651367,
+          "flag": false,
+          "phoneScores": [
+            97.86258697509766,
+            91.83131408691406
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 5.34,
+          "end": 5.46,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 17,
+          "text": "fresh",
+          "accuracyScore": 88.29482793807983,
+          "acceptability": 0.8829482793807983,
+          "errorScore": 0.11705172061920166,
+          "flag": false,
+          "phoneScores": [
+            98.60749816894531,
+            98.59465789794922,
+            85.7939682006836,
+            96.82451629638672
+          ],
+          "expectedPhones": [
+            "F",
+            "R",
+            "EH1",
+            "SH"
+          ],
+          "start": 5.46,
+          "end": 5.82,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 18,
+          "text": "snow",
+          "accuracyScore": 98.0907142162323,
+          "acceptability": 0.980907142162323,
+          "errorScore": 0.019092857837677002,
+          "flag": false,
+          "phoneScores": [
+            96.90483856201172,
+            98.78874969482422,
+            98.313232421875
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "OW1"
+          ],
+          "start": 5.88,
+          "end": 6.18,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 19,
+          "text": "peas",
+          "accuracyScore": 95.49476504325867,
+          "acceptability": 0.9549476504325867,
+          "errorScore": 0.04505234956741333,
+          "flag": false,
+          "phoneScores": [
+            97.4068603515625,
+            95.29804992675781,
+            89.90294647216797
+          ],
+          "expectedPhones": [
+            "P",
+            "IY1",
+            "Z"
+          ],
+          "start": 6.18,
+          "end": 6.54,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 20,
+          "text": "five",
+          "accuracyScore": 99.57969188690186,
+          "acceptability": 0.9957969188690186,
+          "errorScore": 0.004203081130981445,
+          "flag": false,
+          "phoneScores": [
+            99.299072265625,
+            98.91574096679688,
+            92.506591796875
+          ],
+          "expectedPhones": [
+            "F",
+            "AY1",
+            "V"
+          ],
+          "start": 6.54,
+          "end": 6.84,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 21,
+          "text": "thick",
+          "accuracyScore": 95.13370990753174,
+          "acceptability": 0.9513370990753174,
+          "errorScore": 0.04866290092468262,
+          "flag": false,
+          "phoneScores": [
+            93.4736557006836,
+            96.52757263183594,
+            97.4936752319336
+          ],
+          "expectedPhones": [
+            "TH",
+            "IH1",
+            "K"
+          ],
+          "start": 6.9,
+          "end": 7.2,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 22,
+          "text": "slabs",
+          "accuracyScore": 99.90710020065308,
+          "acceptability": 0.9990710020065308,
+          "errorScore": 0.0009289979934692383,
+          "flag": false,
+          "phoneScores": [
+            99.07890319824219,
+            98.39252471923828,
+            97.56291198730469,
+            93.3517837524414,
+            90.53160858154297
+          ],
+          "expectedPhones": [
+            "S",
+            "L",
+            "AE1",
+            "B",
+            "Z"
+          ],
+          "start": 7.26,
+          "end": 7.68,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 23,
+          "text": "of",
+          "accuracyScore": 99.87407326698303,
+          "acceptability": 0.9987407326698303,
+          "errorScore": 0.0012592673301696777,
+          "flag": false,
+          "phoneScores": [
+            96.14168548583984,
+            92.33297729492188
+          ],
+          "expectedPhones": [
+            "AH1",
+            "V"
+          ],
+          "start": 7.68,
+          "end": 7.86,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 24,
+          "text": "blue",
+          "accuracyScore": 99.05058741569519,
+          "acceptability": 0.9905058741569519,
+          "errorScore": 0.009494125843048096,
+          "flag": false,
+          "phoneScores": [
+            97.61783599853516,
+            98.68531036376953,
+            94.10262298583984
+          ],
+          "expectedPhones": [
+            "B",
+            "L",
+            "UW1"
+          ],
+          "start": 7.86,
+          "end": 8.1,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 25,
+          "text": "cheese",
+          "accuracyScore": 99.84167814254761,
+          "acceptability": 0.9984167814254761,
+          "errorScore": 0.0015832185745239258,
+          "flag": false,
+          "phoneScores": [
+            98.24482727050781,
+            98.1574478149414,
+            94.17549896240234
+          ],
+          "expectedPhones": [
+            "CH",
+            "IY1",
+            "Z"
+          ],
+          "start": 8.16,
+          "end": 8.58,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 26,
+          "text": "and",
+          "accuracyScore": 99.64749217033386,
+          "acceptability": 0.9964749217033386,
+          "errorScore": 0.003525078296661377,
+          "flag": false,
+          "phoneScores": [
+            97.42743682861328,
+            98.96772766113281,
+            97.09043884277344
+          ],
+          "expectedPhones": [
+            "AH0",
+            "N",
+            "D"
+          ],
+          "start": 8.7,
+          "end": 8.94,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 27,
+          "text": "maybe",
+          "accuracyScore": 99.01909828186035,
+          "acceptability": 0.9901909828186035,
+          "errorScore": 0.009809017181396484,
+          "flag": false,
+          "phoneScores": [
+            95.50204467773438,
+            97.73958587646484,
+            97.52928924560547,
+            97.37737274169922
+          ],
+          "expectedPhones": [
+            "M",
+            "EY1",
+            "B",
+            "IY0"
+          ],
+          "start": 8.94,
+          "end": 9.24,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 28,
+          "text": "a",
+          "accuracyScore": 99.9108612537384,
+          "acceptability": 0.999108612537384,
+          "errorScore": 0.0008913874626159668,
+          "flag": false,
+          "phoneScores": [
+            95.83241271972656
+          ],
+          "expectedPhones": [
+            "AH0"
+          ],
+          "start": 9.24,
+          "end": 9.36,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 29,
+          "text": "snack",
+          "accuracyScore": 99.24930930137634,
+          "acceptability": 0.9924930930137634,
+          "errorScore": 0.007506906986236572,
+          "flag": false,
+          "phoneScores": [
+            98.81917572021484,
+            97.4625473022461,
+            95.3760986328125,
+            93.83818817138672
+          ],
+          "expectedPhones": [
+            "S",
+            "N",
+            "AE1",
+            "K"
+          ],
+          "start": 9.36,
+          "end": 9.6,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 30,
+          "text": "for",
+          "accuracyScore": 98.69606494903564,
+          "acceptability": 0.9869606494903564,
+          "errorScore": 0.013039350509643555,
+          "flag": false,
+          "phoneScores": [
+            98.71166229248047,
+            97.53510284423828,
+            93.09815979003906
+          ],
+          "expectedPhones": [
+            "F",
+            "AO1",
+            "R"
+          ],
+          "start": 9.6,
+          "end": 9.78,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 31,
+          "text": "her",
+          "accuracyScore": 99.86074566841125,
+          "acceptability": 0.9986074566841125,
+          "errorScore": 0.0013925433158874512,
+          "flag": false,
+          "phoneScores": [
+            99.00012969970703,
+            94.81266021728516
+          ],
+          "expectedPhones": [
+            "HH",
+            "ER1"
+          ],
+          "start": 9.78,
+          "end": 9.9,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 32,
+          "text": "brother",
+          "accuracyScore": 98.78786206245422,
+          "acceptability": 0.9878786206245422,
+          "errorScore": 0.012121379375457764,
+          "flag": false,
+          "phoneScores": [
+            97.40506744384766,
+            97.9375991821289,
+            88.28919982910156,
+            92.0511474609375,
+            89.9068374633789
+          ],
+          "expectedPhones": [
+            "B",
+            "R",
+            "AH1",
+            "DH",
+            "ER0"
+          ],
+          "start": 9.9,
+          "end": 10.26,
+          "humanAccuracy": null,
+          "humanTotal": null
+        },
+        {
+          "position": 33,
+          "text": "Bob",
+          "accuracyScore": 98.90977144241333,
+          "acceptability": 0.9890977144241333,
+          "errorScore": 0.0109022855758667,
+          "flag": false,
+          "phoneScores": [
+            98.66971588134766,
+            97.99623107910156,
+            97.19640350341797
+          ],
+          "expectedPhones": [
+            "B",
+            "AA1",
+            "B"
+          ],
+          "start": 10.26,
+          "end": 10.5,
+          "humanAccuracy": null,
+          "humanTotal": null
+        }
+      ],
+      "runtimeMs": 579.1010829852894,
+      "sentenceTotal": null,
+      "qualityWarning": null
+    }
+  ]
+}

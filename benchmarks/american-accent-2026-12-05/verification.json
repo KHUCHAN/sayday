@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "sourceFiles": 90,
+  "sourceAndMetadataHashesVerified": true,
+  "commonPredictedCrops": 90,
+  "cropHashesAndDurationsVerified": true,
+  "speakersPerGroup": 30,
+  "pronunciationConfigurations": 7,
+  "pronunciationPrefixOutputs": 630,
+  "fullPronunciadaOutputs": 90,
+  "accentClassifierSpeakers": 90,
+  "accentClassifierViewsPerSpeaker": 3,
+  "allPrimaryInferenceAttemptsSucceeded": true,
+  "scoreRangesAndClassArgmaxVerified": true,
+  "englishNativeHeadOnOffEquivalenceVerifiedOnFirstRecording": true,
+  "postHocBoundaryCases": 6,
+  "limits": "Integrity checks only; demographic proxy labels, no expert accent quality labels. New classifier not bundled or tested in Electron UI."
+}
