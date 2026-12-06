@@ -299,6 +299,26 @@ if (hasInstanceLock)
           assessing = false;
         }
       });
+      handle("voice:l1", async (input) => {
+        if (assessing)
+          throw new Error("현재 분석이 끝난 후 다시 시도해 주세요.");
+        const parsed = z
+          .object({
+            audio: z.array(z.number().int().min(0).max(255)).max(960044),
+            model: z.enum(["wav2vec2", "distilhubert"]),
+          })
+          .strict()
+          .parse(input);
+        assessing = true;
+        try {
+          return await localModel.detectL1Accent(
+            new Uint8Array(parsed.audio),
+            parsed.model,
+          );
+        } finally {
+          assessing = false;
+        }
+      });
       handle("mic:status", () =>
         process.platform === "darwin"
           ? systemPreferences.getMediaAccessStatus("microphone")

@@ -1,0 +1,63 @@
+{
+  "createdBeforeInference": true,
+  "task": "English speech L1 accent-family exploration; never citizenship, ethnicity or calibrated nationality probability",
+  "models": {
+    "wav2vec2": {
+      "repo": "vrund1346/wav2vec2_accent_classification_v2",
+      "revision": "6cc5b26e9acde7b913e108899d6ef64de7811bbb",
+      "labels": [
+        "Arabic",
+        "Dutch",
+        "English",
+        "French",
+        "German",
+        "Korean",
+        "Mandarin",
+        "Portuguese",
+        "Russian",
+        "Spanish",
+        "Turkish"
+      ]
+    },
+    "distilhubert": {
+      "repo": "kaysrubio/accent-id-distilhubert-finetuned-l2-arctic2",
+      "revision": "0f2278352fca960771fd476bec4a6e61a28cda3c",
+      "labels": [
+        "Arabic",
+        "Hindi",
+        "Korean",
+        "Mandarin",
+        "Spanish",
+        "Vietnamese"
+      ]
+    }
+  },
+  "cohorts": [
+    {
+      "name": "SAA90",
+      "selection": "Existing frozen seed-20261205 cohort, all 30 US + 30 UK English-L1 and 30 Korean-L1 speakers; no selection by new model output",
+      "views": [
+        "first10seconds",
+        "first20seconds if >=20s"
+      ],
+      "overlap": "Wav2Vec2 trained on SAA: possible training overlap, descriptive regression only. DistilHuBERT trained on L2-ARCTIC: external corpus relative to stated training; no native-English class, report forced native labels separately."
+    },
+    {
+      "name": "SpeechOcean762 test",
+      "selection": "All 125 speakers; concatenate earliest test rows per speaker until >=10s, crop first10s. Do not combine speakers. Report any unavailable/quality-rejected cases.",
+      "overlap": "Mandarin-L1 external corpus relative to both stated training corpora; concatenated short readings and children/adults differ from continuous adult speech. This already examined corpus is a development comparison, not a blind holdout."
+    }
+  ],
+  "export": "Torch eager float32 vs ONNX float32 and dynamic MatMul/Gemm QUInt8 on all SAA first10s. Quantized may ship only if top1 agreement >=98%, top3-set agreement >=98%, maximum softmax probability difference <=0.03 per model; otherwise float32. Verify dynamic 20/30s.",
+  "metrics": [
+    "group confusion counts",
+    "Korean recall and top3 recall on SAA",
+    "English-family recall for Wav2Vec2 only",
+    "Mandarin recall on external SpeechOcean",
+    "Torch/export fidelity",
+    "CPU4 runtime median/p95 and on-disk bytes",
+    "10s/20s rank stability",
+    "quality gate rejection/recovery for short/silence/noise/clipped"
+  ],
+  "limits": "No overall nationality accuracy or independent 11/6-class macro accuracy can be estimated from these limited cohorts. No manual relabeling, confidence calibration, or training."
+}

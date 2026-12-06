@@ -1,5 +1,7 @@
 # Third-party notices
 
+- Since v1.3.0, experimental L1 comparison bundles modified ONNX exports of Vrund Dobariya's `vrund1346/wav2vec2_accent_classification_v2` (Apache 2.0 per original model card) and kaysrubio's `accent-id-distilhubert-finetuned-l2-arctic2` (Apache 2.0). Exact source revisions, original-file/output hashes and original model cards are preserved in `model/l1-manifest.json` and the model archive. The archive and installed runtime contain the Apache 2.0 license and cards. Wav2Vec2 is exported as float32; DistilHuBERT uses dynamic QUInt8 MatMul/Gemm weights. The app code adds preprocessing, quality gating and ranked-label presentation. No SAA or L2-ARCTIC training recordings are redistributed. Experimental results and known external-generalization failures are documented in `docs/l1-accent-check.md`.
+
 - Electron and React: MIT licenses; see their installed distributions.
 - Lucide icons: ISC license, https://lucide.dev/license.
 - Zod, Vite, esbuild and the development test tools retain their original licenses.

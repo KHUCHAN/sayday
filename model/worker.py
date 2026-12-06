@@ -28,9 +28,9 @@ if getattr(sys, "frozen", False):
     namespaces = (
         ["tts"]
         if ROLE == "voice"
-        else ["accent"]
+        else ["accent", "l1"]
         if ROLE == "assessment"
-        else ["accent", "tts"]
+        else ["accent", "l1", "tts"]
     )
     for namespace in namespaces:
         files = json.loads(
@@ -69,7 +69,8 @@ def emit(value):
 
 def main():
     from pronunciada import Scorer, __version__
-    from accent import AccentModel, AccentInputError
+    from accent import AccentModel, AccentInputError, read_accent_audio
+    from l1 import L1Model
     from tts import VoiceModel, TTSInputError
 
     start = time.perf_counter()
@@ -84,6 +85,7 @@ def main():
     )
     accent_model = None
     voice_model = None
+    l1_model = None
     for line in sys.stdin:
         request = None
         try:
@@ -116,6 +118,21 @@ def main():
             if not 16_044 <= len(audio) <= 960_044:
                 raise ValueError("Expected 0.5–30 seconds of mono PCM WAV")
             started = time.perf_counter()
+            if request.get("kind") == "l1":
+                name = request.get("model")
+                if name not in ("wav2vec2", "distilhubert"):
+                    raise ValueError("Unsupported L1 model")
+                read_accent_audio(audio)
+                if l1_model is None or l1_model.model != name:
+                    # Release the previous encoder before loading a comparison.
+                    l1_model = None
+                    l1_model = L1Model(
+                        Path(os.environ["PRONUNCIADA_CACHE"]) / "l1", name
+                    )
+                output = l1_model.predict(audio)
+                output["runtimeMs"] = round((time.perf_counter() - started) * 1000, 1)
+                emit({"id": request["id"], "result": output})
+                continue
             if request.get("kind") == "accent":
                 if accent_model is None:
                     accent_model = AccentModel(

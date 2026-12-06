@@ -1,10 +1,18 @@
-# Validation evidence — free offline v1.2.0
+# Validation evidence — free offline v1.3.0
+
+## L1 accent comparison (v1.3.0)
+
+The two actual L1 classifiers were run on **215 distinct human speakers / 291 saved audio inputs / 582 production evaluations**. Poor classification results are disclosed separately from functional test passes: Korean top-1 recall was 15/30 for Wav2Vec2 (possible SAA training overlap) and 0/30 for DistilHuBERT (external SAA). Separate Mandarin-corpus recall was 23/125 and 6/125. See [protocol, results and limits](l1-accent-check.md).
+
+Both [source](../benchmarks/l1-accent-2026-12-05/source-runtime.json) and [frozen](../benchmarks/l1-accent-2026-12-05/frozen-runtime.json) workers passed 18 real stdio requests, including malformed model selection, input quality rejection, recovery and actual Korean-L1 misclassifications. The frozen test repairs interrupted model files. The original Transformers 4.50.2 feature extractor and both checkpoints were separately rechecked on 90 recordings each; all top labels match the newer export toolchain.
+
+The Electron L1 integration test checks the actual predictions from both models, model-switch/new-input/delete result clearing, warnings for unsupported native English, noise rejection/retry, malformed IPC, compact layout, zero HTTP requests and axe accessibility. The packaged `.app` independently runs both bundled models on the same attributed Korean recording. The earlier pronunciation and voice flows remain regression checks.
 
 ## Unit checks — 13 passed
 
 Canonical PCM encoding and bounds, model-response normalization, missing/invalid probability rejection, quality-warning retention, local provider/session consistency, rejection of former cloud credential inputs, absent-runtime recovery, atomic Unicode journal persistence, corruption backups, version-1 migration without retaining credentials, local calendar activity/streaks, and honest score averages.
 
-## Actual Electron UI integration — 12 passed
+## Actual Electron UI integration — 13 passed
 
 The tests launch and operate the real app, not component mocks:
 

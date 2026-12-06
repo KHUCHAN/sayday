@@ -1,4 +1,4 @@
-"""Two public real-speaker test fixtures. No archive audio is committed or bundled."""
+"""Attributed real-speaker test fixtures. No archive audio is committed or bundled."""
 
 import hashlib
 import json
@@ -53,4 +53,4 @@ sf.write(
     16000,
     subtype="PCM_16",
 )
-print("Prepared two attributed real-speaker fixtures and invalid-input controls")
+print("Prepared attributed US, UK, Korean-L1 fixtures and invalid-input controls")

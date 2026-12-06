@@ -36,6 +36,8 @@ async function launch() {
 let app = await launch();
 try {
   let page = await app.firstWindow();
+  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.3.0");
+  await expect(page.locator(".version")).toHaveText("v1.3");
   await app.evaluate(({ session }) => {
     globalThis.__httpRequests = [];
     session.defaultSession.webRequest.onBeforeRequest(
@@ -141,6 +143,31 @@ try {
     await expect(page.locator(".accent-candidates li")).toHaveCount(3);
   }
   const accentMs = Date.now() - accentStarted;
+  const l1Results = {};
+  await page
+    .getByLabel("악센트 음성 파일 가져오기")
+    .setInputFiles(join(process.cwd(), "tmp/accent-tests/korean61.wav"));
+  for (const [model, expected] of [
+    ["wav2vec2", ["스페인어 영향", "한국어 영향", "아랍어 영향"]],
+    ["distilhubert", ["베트남어 영향", "힌디어 영향", "한국어 영향"]],
+  ]) {
+    await page.getByLabel("비교할 모델").selectOption(model);
+    await page
+      .getByRole("button", { name: "모어 영향 분석하기", exact: true })
+      .click();
+    await expect(page.locator(".l1-candidates strong")).toHaveText(expected, {
+      timeout: 60_000,
+    });
+    l1Results[model] = await page
+      .locator(".l1-candidates strong")
+      .allTextContents();
+  }
+  await page.locator(".l1-explorer").scrollIntoViewIfNeeded();
+  await page.screenshot({
+    path: "output/playwright/28-packaged-l1.png",
+    fullPage: true,
+    animations: "disabled",
+  });
   const axe = await new AxeBuilder({ page })
     .setLegacyMode(true)
     .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
@@ -199,7 +226,8 @@ try {
         passed: true,
         platform: process.platform,
         architecture: process.arch,
-        version: "1.2.0",
+        version: "1.3.0",
+        actualL1Candidates: l1Results,
         accentTwoFixturesElapsedMs: accentMs,
         httpRequests: 0,
         physicalMicrophoneTested: false,
@@ -215,6 +243,7 @@ try {
           "real bundled offline inference",
           "word and phoneme feedback",
           "bundled CommonAccent real US and UK recordings",
+          "both bundled L1 classifiers on actual Korean-L1 recording",
           "accent result accessibility",
           "zero renderer/main HTTP requests",
           "session persistence",

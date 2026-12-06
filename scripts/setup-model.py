@@ -73,3 +73,7 @@ subprocess.run(
     [os.sys.executable, str(ROOT / "scripts/setup-accent-model.py"), "--tts"],
     check=True,
 )
+subprocess.run(
+    [os.sys.executable, str(ROOT / "scripts/setup-accent-model.py"), "--l1"],
+    check=True,
+)

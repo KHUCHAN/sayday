@@ -8,7 +8,7 @@ Sayday helps Korean-speaking learners practice everyday American English: listen
 
 ## Install and practice
 
-[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.2.0 adds offline Accent explorer and two neural example voices** to the free pronunciation studio. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.3.0 adds two experimental L1 accent classifiers**, alongside offline word feedback, regional Accent explorer and two neural example voices. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
 Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
 
@@ -23,6 +23,8 @@ Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i
 **Accent explorer:** record or import 10–30 seconds of English to see the three closest supported accent families. Record at least 20 seconds to compare labels in the front/back sections. This does not identify nationality or measure an American percentage. The model has 16 classes, **no Korean or unknown class**; an unsupported accent can be assigned an existing label. Results and audio remain transient on your Mac.
 
 ![Actual offline Accent explorer result](output/playwright/20-accent-us.png)
+
+**Experimental L1 comparison:** the same recording can also be analyzed with Wav2Vec2 (11 families, including Korean and English) or DistilHuBERT (6 L2 families, including Korean; no English/unknown). These do **not** reliably identify nationality or L1. Real tests on 215 speakers found Korean top-1 recall of **15/30 and 0/30**, and external Mandarin recall of **23/125 and 6/125**, respectively. Wav2Vec2's Korean test may overlap its SAA training. The app shows the limitations and measured counts, with ranked labels rather than confidence percentages. [Saved-audio experiments, fidelity and test evidence](docs/l1-accent-check.md).
 
 ## Measured performance
 

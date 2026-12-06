@@ -1,5 +1,20 @@
 import { z } from "zod";
 import { accentLabels } from "./accents";
+import { l1Labels, l1Models, l1Specs } from "./l1-accents";
+export const l1AccentResultSchema = z
+  .object({
+    provider: z.literal("local"),
+    model: z.enum(l1Models),
+    modelVersion: z.string().min(1).max(80),
+    durationSeconds: z.number().finite().min(10).max(30),
+    runtimeMs: z.number().finite().nonnegative(),
+    candidates: z.array(z.object({ label: z.enum(l1Labels) })).length(3),
+  })
+  .refine(
+    (r) =>
+      new Set(r.candidates.map((c) => c.label)).size === 3 &&
+      r.candidates.every((c) => l1Specs[r.model].labels.includes(c.label)),
+  );
 export const accentResultSchema = z.object({
   provider: z.literal("local"),
   modelVersion: z.string().min(1).max(80),

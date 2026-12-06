@@ -1,4 +1,13 @@
 import type { AccentLabel } from "./accents";
+import type { L1Label, L1ModelId } from "./l1-accents";
+export interface L1AccentResult {
+  provider: "local";
+  model: L1ModelId;
+  modelVersion: string;
+  durationSeconds: number;
+  runtimeMs: number;
+  candidates: { label: L1Label }[];
+}
 export type Page =
   "today" | "practice" | "sounds" | "accent" | "progress" | "settings";
 export interface AccentResult {
@@ -80,6 +89,10 @@ export interface DesktopApi {
   stopSpeaking: () => Promise<void>;
   assess: (input: AssessInput) => Promise<Assessment>;
   detectAccent: (input: { audio: number[] }) => Promise<AccentResult>;
+  detectL1Accent: (input: {
+    audio: number[];
+    model: L1ModelId;
+  }) => Promise<L1AccentResult>;
   microphoneStatus: () => Promise<string>;
   openMicrophoneSettings: () => Promise<void>;
 }

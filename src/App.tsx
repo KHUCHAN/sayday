@@ -184,7 +184,7 @@ export function App() {
           <div className="local-status">
             <span className="status-dot" />
             {isDesktop ? "Made for your Mac" : "Browser preview"}
-            <span className="version">v1.2</span>
+            <span className="version">v1.3</span>
           </div>
         </div>
       </aside>

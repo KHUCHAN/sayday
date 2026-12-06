@@ -17,6 +17,33 @@ class AccentInputError(ValueError):
     pass
 
 
+def read_accent_audio(audio: bytes):
+    """One input gate for regional and L1 exploration; no candidates on failure."""
+    from pronunciada.quality import check as check_quality
+
+    try:
+        x, rate = sf.read(io.BytesIO(audio), dtype="float32")
+    except Exception as e:
+        raise AccentInputError("음성 파일을 읽지 못했어요. 다시 가져와 주세요.") from e
+    if rate != 16000 or x.ndim != 1 or not np.isfinite(x).all():
+        raise AccentInputError("16kHz 모노 음성으로 다시 시도해 주세요.")
+    duration = len(x) / rate
+    if not 10 <= duration <= 30:
+        raise AccentInputError("악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.")
+    quality = check_quality(x)
+    if quality["retry_recommended"]:
+        if "clipped" in quality["issues"]:
+            message = "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요."
+        elif "too_noisy" in quality["issues"]:
+            message = "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요."
+        else:
+            message = (
+                "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요."
+            )
+        raise AccentInputError(message)
+    return x, duration
+
+
 class AccentModel:
     def __init__(self, folder: Path, manifest: dict | None = None):
         self.manifest = manifest or json.loads(
@@ -73,28 +100,7 @@ class AccentModel:
         from pronunciada.quality import check as check_quality
 
         started = time.perf_counter()
-        try:
-            x, rate = sf.read(io.BytesIO(audio), dtype="float32")
-        except Exception as e:
-            raise AccentInputError(
-                "음성 파일을 읽지 못했어요. 다시 가져와 주세요."
-            ) from e
-        if rate != 16000 or x.ndim != 1 or not np.isfinite(x).all():
-            raise AccentInputError("16kHz 모노 음성으로 다시 시도해 주세요.")
-        duration = len(x) / rate
-        if not 10 <= duration <= 30:
-            raise AccentInputError(
-                "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요."
-            )
-        quality = check_quality(x)
-        if quality["retry_recommended"]:
-            if "clipped" in quality["issues"]:
-                message = "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요."
-            elif "too_noisy" in quality["issues"]:
-                message = "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요."
-            else:
-                message = "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요."
-            raise AccentInputError(message)
+        x, duration = read_accent_audio(audio)
         values = self.scores(x)
         order = np.argsort(-values, kind="stable")
         candidates = [

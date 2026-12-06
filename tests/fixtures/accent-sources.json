@@ -10,5 +10,11 @@
     "url": "https://osf.io/download/6a0fddfca2aab73e4af92ecb/",
     "sha256": "4f90ab623c7305761dc3963ff6ba97bdd0dd7de3131b7618ad5456732fa03f35",
     "expectedLabel": "england"
+  },
+  {
+    "id": "korean61",
+    "url": "https://osf.io/download/6a7b45d5f6094c6b06692b81/",
+    "sha256": "d5b0314132067b476e48ad44d465ef0b4b412056b8195a61462304cc873d2ced",
+    "expectedLabel": "korean"
   }
 ]

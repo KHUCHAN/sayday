@@ -92,6 +92,11 @@ const web: DesktopApi = {
     throw new Error("무료 악센트 탐색은 맥 데스크톱 앱에서 사용할 수 있어요.");
   },
   microphoneStatus: async () => "unknown",
+  detectL1Accent: async () => {
+    throw new Error(
+      "무료 모어 영향 탐색은 맥 데스크톱 앱에서 사용할 수 있어요.",
+    );
+  },
   openMicrophoneSettings: async () => {},
 };
 function save() {

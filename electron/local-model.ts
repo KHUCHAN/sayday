@@ -3,8 +3,17 @@ import { createInterface } from "node:readline";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import { assessmentSchema, accentResultSchema } from "../src/lib/schema";
-import type { Assessment, AccentResult } from "../src/lib/types";
+import {
+  assessmentSchema,
+  accentResultSchema,
+  l1AccentResultSchema,
+} from "../src/lib/schema";
+import type {
+  Assessment,
+  AccentResult,
+  L1AccentResult,
+} from "../src/lib/types";
+import type { L1ModelId } from "../src/lib/l1-accents";
 import { validateWav } from "./assessment";
 
 const probability = z.number().finite().min(0).max(1);
@@ -206,6 +215,18 @@ export class LocalModel {
     return this.request(audio, { kind: "accent" }, (raw) =>
       accentResultSchema.parse(raw),
     );
+  }
+  async detectL1Accent(
+    audio: Uint8Array,
+    model: L1ModelId,
+  ): Promise<L1AccentResult> {
+    if (validateWav(audio) < 10)
+      throw new Error("악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.");
+    return this.request(audio, { kind: "l1", model }, (raw) => {
+      const result = l1AccentResultSchema.parse(raw);
+      if (result.model !== model) throw new Error("L1 model mismatch");
+      return result;
+    });
   }
   async generateVoice(
     text: string,

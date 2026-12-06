@@ -1,5 +1,9 @@
 # Model selection and frozen benchmark — 2026-12-05
 
+## v1.3.0 L1 comparison
+
+The requested Wav2Vec2 11-label and DistilHuBERT 6-label classifiers are added as optional experiments. Actual saved-audio tests on 215 speakers found Korean top-1 recall of 15/30 (possible Wav2Vec2 training overlap) and 0/30; external Mandarin recall was 23/125 and 6/125. These results do not justify a nationality detector or a reliable L1 claim. DistilHuBERT is explicitly comparison-only, without native-English/unknown support. Wav2Vec2 8-bit failed the predefined fidelity limits, so its float32 export ships; DistilHuBERT's smaller quantized export passed those limits. Original-version inference reproduces all 90 top labels per model. See the [full L1 evidence and limits](l1-accent-check.md). The original pronunciation/regional decisions below and frozen references are retained.
+
 ## Decision
 
 Ship **Pronunciada 1.1.7 / ZIPA small q4** for reference-text word/phone feedback,

@@ -1,0 +1,20 @@
+{
+  "actualModels": true,
+  "wav2vec2Candidates": [
+    "스페인어 영향",
+    "한국어 영향",
+    "아랍어 영향"
+  ],
+  "distilhubertCandidates": [
+    "베트남어 영향",
+    "힌디어 영향",
+    "한국어 영향"
+  ],
+  "knownKoreanSpeakerMisclassified": true,
+  "modelSwitchClearsResult": true,
+  "unsupportedNativeWarning": true,
+  "rejectedNoiseAndRecovered": true,
+  "invalidIpcRejected": true,
+  "httpRequests": 0,
+  "physicalMicrophoneTested": false
+}

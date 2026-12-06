@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 try {
   await access("model-runtime/sayday-model/sayday-model");
   await access("model-runtime/sayday-model/_internal/model-cache/models");
-  for (const namespace of ["accent", "tts"]) {
+  for (const namespace of ["accent", "tts", "l1"]) {
     const manifest = JSON.parse(
       await readFile(`model/${namespace}-manifest.json`, "utf8"),
     );

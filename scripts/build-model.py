@@ -43,6 +43,8 @@ subprocess.run(
         str(ROOT / "model/accent-manifest.json") + ":.",
         "--add-data",
         str(ROOT / "model/tts-manifest.json") + ":.",
+        "--add-data",
+        str(ROOT / "model/l1-manifest.json") + ":.",
         str(ROOT / "model/worker.py"),
     ],
     check=True,

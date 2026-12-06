@@ -1,5 +1,7 @@
 # Offline architecture
 
+Since v1.3.0, `voice:l1` validates a fixed model ID plus bounded PCM WAV, then uses the same global assessment busy guard and private assessment worker as pronunciation/regional accent. Both L1 encoders are bundled as hash-verified ONNX under the disjoint `l1` cache namespace. They initialize lazily; switching drops the previous L1 session before loading the next. The runtime downloads nothing. Their output schema exposes only three supported ranked labels, never nationality or calibrated confidence. Invalid quality inputs return no candidates. The renderer clears results when the input/model changes. See [measured limitations](l1-accent-check.md).
+
 ```mermaid
 flowchart LR
     A[Listen to local neural example] --> B[Record or import]

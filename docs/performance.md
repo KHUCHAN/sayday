@@ -1,5 +1,7 @@
 # Measured offline pronunciation performance
 
+The v1.3.0 experimental **L1 accent-family** task is measured separately on 215 speakers in [L1 accent comparison](l1-accent-check.md). Its poor external classification results do not modify the word/phone scores reported here and cannot be interpreted as nationality accuracy.
+
 For the later seven-configuration experiment, see the
 [open-source comparison](open-source-comparison.md). This page describes the engine
 actually shipped in Sayday v1.1.0.

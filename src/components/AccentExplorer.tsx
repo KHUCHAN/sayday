@@ -13,7 +13,8 @@ import {
 import { api, isDesktop } from "../lib/api";
 import { accentLabels, accentNames, accentPrompt } from "../lib/accents";
 import { cleanError, prepareClip, type Clip } from "../lib/audio";
-import type { AccentResult, Settings } from "../lib/types";
+import type { AccentResult, L1AccentResult, Settings } from "../lib/types";
+import { l1Models, l1Names, l1Specs, type L1ModelId } from "../lib/l1-accents";
 
 export function AccentExplorer({
   settings,
@@ -25,6 +26,10 @@ export function AccentExplorer({
   const [clip, setClip] = useState<Clip | null>(null);
   const [source, setSource] = useState("");
   const [result, setResult] = useState<AccentResult | null>(null);
+  const [l1Model, setL1Model] = useState<L1ModelId>("wav2vec2");
+  const [l1Result, setL1Result] = useState<L1AccentResult | null>(null);
+  const [l1Error, setL1Error] = useState("");
+  const [l1Analysing, setL1Analysing] = useState(false);
   const [recording, setRecording] = useState(false);
   const [processing, setProcessing] = useState(false);
   const [analysing, setAnalysing] = useState(false);
@@ -38,7 +43,7 @@ export function AccentExplorer({
   const stream = useRef<MediaStream | null>(null);
   const started = useRef(0);
   const audio = useRef<HTMLAudioElement>(null);
-  const locked = recording || processing || analysing;
+  const locked = recording || processing || analysing || l1Analysing;
   useEffect(() => {
     setBusy(locked);
     return () => setBusy(false);
@@ -71,6 +76,8 @@ export function AccentExplorer({
     setProcessing(true);
     setError("");
     setResult(null);
+    setL1Result(null);
+    setL1Error("");
     try {
       const next = await prepareClip(blob);
       if (next.duration < 10) {
@@ -97,6 +104,8 @@ export function AccentExplorer({
   async function record() {
     if (locked) return;
     setError("");
+    setL1Result(null);
+    setL1Error("");
     setDenied(false);
     setProcessing(true);
     audio.current?.pause();
@@ -191,6 +200,26 @@ export function AccentExplorer({
       if (mounted.current) setError(cleanError(e));
     } finally {
       if (mounted.current) setAnalysing(false);
+    }
+  }
+  async function analyseL1() {
+    if (!clip || locked) return;
+    setL1Analysing(true);
+    setL1Error("");
+    setL1Result(null);
+    audio.current?.pause();
+    try {
+      await api.stopSpeaking();
+      setSpeaking(false);
+      const next = await api.detectL1Accent({
+        audio: Array.from(clip.wav),
+        model: l1Model,
+      });
+      if (mounted.current) setL1Result(next);
+    } catch (e) {
+      if (mounted.current) setL1Error(cleanError(e));
+    } finally {
+      if (mounted.current) setL1Analysing(false);
     }
   }
   async function listen() {
@@ -341,6 +370,8 @@ export function AccentExplorer({
                     currentClip.current = null;
                     setClip(null);
                     setResult(null);
+                    setL1Result(null);
+                    setL1Error("");
                     setError("");
                   }}
                 >
@@ -465,6 +496,115 @@ export function AccentExplorer({
           </details>
         </aside>
       </div>
+      <section className="l1-explorer" aria-labelledby="l1-heading">
+        <div className="l1-intro">
+          <span className="kicker">ANOTHER WAY TO LISTEN · 실험 기능</span>
+          <h2 id="l1-heading">내 영어에 스며든 모어의 소리</h2>
+          <p>
+            위에서 녹음한 같은 음성으로 한국어를 포함한 모어 악센트 후보를
+            비교해요. 실제 국적이나 모국어를 확정하는 검사는 아니에요.
+          </p>
+        </div>
+        <div className="l1-workspace">
+          <div className="l1-controls">
+            <label htmlFor="l1-model">비교할 모델</label>
+            <select
+              id="l1-model"
+              value={l1Model}
+              disabled={locked}
+              onChange={(e) => {
+                setL1Model(e.target.value as L1ModelId);
+                setL1Result(null);
+                setL1Error("");
+              }}
+            >
+              {l1Models.map((model) => (
+                <option key={model} value={model}>
+                  {l1Specs[model].name}
+                </option>
+              ))}
+            </select>
+            <p className="l1-limit" id="l1-limit">
+              <Info size={17} />
+              {l1Specs[l1Model].limitation}
+            </p>
+            <p className="l1-validation">{l1Specs[l1Model].validation}</p>
+            <button
+              className="button secondary"
+              disabled={!clip || locked || !isDesktop}
+              aria-describedby="l1-limit"
+              onClick={() => void analyseL1()}
+            >
+              {l1Analysing ? (
+                <LoaderCircle size={17} className="spin" />
+              ) : (
+                <AudioLines size={17} />
+              )}
+              {l1Analysing
+                ? "모어의 소리를 비교하고 있어요…"
+                : "모어 영향 분석하기"}
+            </button>
+            {!clip && (
+              <p className="accent-footnote">
+                먼저 위에서 10–30초 영어를 녹음하거나 가져와 주세요.
+              </p>
+            )}
+            {l1Error && (
+              <p className="accent-error" role="alert">
+                {l1Error}
+              </p>
+            )}
+            <details className="accent-supported">
+              <summary>이 모델이 지원하는 계열</summary>
+              <div>
+                {l1Specs[l1Model].labels.map((label) => (
+                  <span key={label}>{l1Names[label]}</span>
+                ))}
+              </div>
+            </details>
+          </div>
+          <div
+            className="l1-output"
+            aria-label="모어 영향 탐색 결과"
+            aria-live="polite"
+            aria-busy={l1Analysing}
+          >
+            {l1Result ? (
+              <>
+                <p className="l1-result-label">
+                  {l1Specs[l1Result.model].name}의 후보 순서
+                </p>
+                <ol className="l1-candidates">
+                  {l1Result.candidates.map((candidate, i) => (
+                    <li key={candidate.label}>
+                      <span className="accent-rank">0{i + 1}</span>
+                      <strong>{l1Names[candidate.label]}</strong>
+                    </li>
+                  ))}
+                </ol>
+                <p className="accent-meaning">
+                  순서는 이 모델 안에서의 비교예요. 국적 확률·발음 점수가
+                  아니며, 모델이나 말한 내용에 따라 달라질 수 있어요.
+                </p>
+              </>
+            ) : (
+              <div className="l1-empty">
+                <AudioLines size={32} strokeWidth={1.2} />
+                <h3>
+                  {l1Analysing
+                    ? "같은 목소리, 다른 관점으로."
+                    : "어떤 소리가 들릴까요?"}
+                </h3>
+                <p>
+                  {l1Analysing
+                    ? "맥에서 분석하고 있어요."
+                    : "모델을 고르고 분석하면 세 가지 후보가 나타나요. 다른 모델로 바꿔 비교할 수도 있어요."}
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
     </section>
   );
 }
