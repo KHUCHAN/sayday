@@ -11,17 +11,28 @@ import time
 import resource
 from pathlib import Path
 
+ROLE = os.environ.get("SAYDAY_WORKER_ROLE", "all")
+if ROLE not in ("all", "assessment", "voice"):
+    raise RuntimeError("Invalid worker role")
+
 if getattr(sys, "frozen", False):
     import shutil
 
     source = Path(sys._MEIPASS) / "model-cache"
     cache = Path(os.environ["PRONUNCIADA_CACHE"])
     cache.mkdir(parents=True, exist_ok=True)
-    if not (cache / "models").exists():
+    if ROLE != "voice" and not (cache / "models").exists():
         shutil.copytree(source / "models", cache / "models", dirs_exist_ok=True)
     # Repair interrupted/modified cache copies from the trusted bundle. Replacing
     # each file atomically prevents a partial first launch from breaking retries.
-    for namespace in ["accent", "tts"]:
+    namespaces = (
+        ["tts"]
+        if ROLE == "voice"
+        else ["accent"]
+        if ROLE == "assessment"
+        else ["accent", "tts"]
+    )
+    for namespace in namespaces:
         files = json.loads(
             (Path(sys._MEIPASS) / f"{namespace}-manifest.json").read_text()
         )["files"]
@@ -62,11 +73,12 @@ def main():
     from tts import VoiceModel, TTSInputError
 
     start = time.perf_counter()
-    scorer = Scorer("en", threads=4, cache_size=1)
+    scorer = Scorer("en", threads=4, cache_size=1) if ROLE != "voice" else None
     emit(
         {
             "ready": True,
-            "modelVersion": __version__,
+            "modelVersion": __version__ if scorer is not None else "sayday-voices-v1",
+            "role": ROLE,
             "loadMs": round((time.perf_counter() - start) * 1000, 1),
         }
     )
@@ -79,6 +91,8 @@ def main():
                 raise ValueError("Audio request is too large")
             request = json.loads(line)
             if request.get("kind") == "tts":
+                if ROLE == "assessment":
+                    raise ValueError("Voice request belongs in the voice worker")
                 if voice_model is None:
                     voice_model = VoiceModel(
                         Path(os.environ["PRONUNCIADA_CACHE"]) / "tts"
@@ -96,6 +110,8 @@ def main():
                     }
                 )
                 continue
+            if ROLE == "voice":
+                raise ValueError("Assessment request belongs in the assessment worker")
             audio = base64.b64decode(request["audio"], validate=True)
             if not 16_044 <= len(audio) <= 960_044:
                 raise ValueError("Expected 0.5–30 seconds of mono PCM WAV")

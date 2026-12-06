@@ -39,6 +39,7 @@ env = {
     **os.environ,
     "PRONUNCIADA_CACHE": str(ROOT / "model-cache"),
     "PRONUNCIADA_NATIVENESS": "0",
+    "SAYDAY_WORKER_ROLE": "assessment",
 }
 cache_test = (
     tempfile.TemporaryDirectory(prefix="sayday-frozen-cache-") if args.runtime else None
@@ -64,6 +65,7 @@ for line in process.stdout.splitlines():
     except json.JSONDecodeError:
         pass
 assert messages[0]["ready"] is True
+assert messages[0]['role']=='assessment'
 byid = {m["id"]: m for m in messages if "id" in m}
 assert set(byid) == set(range(1, 8))
 assert byid[1]["result"]["candidates"][0]["label"] == "us"

@@ -60,6 +60,7 @@ env = {
     **os.environ,
     "PRONUNCIADA_CACHE": str(ROOT / "model-cache"),
     "PRONUNCIADA_NATIVENESS": "0",
+    "SAYDAY_WORKER_ROLE": "voice",
 }
 process = subprocess.run(
     command,
@@ -77,6 +78,7 @@ for line in process.stdout.splitlines():
     except json.JSONDecodeError:
         pass
 assert messages[0]["ready"]
+assert messages[0]['role']=='voice'
 messages = {m["id"]: m for m in messages if "id" in m}
 assert len(messages) == len(requests)
 groups = {voice: [] for voice in ["heart", "serena"]}
@@ -124,6 +126,7 @@ if not args.runtime:
             "recoveredAfterErrors": True,
             "torchRequired": False,
             "runtime": mode,
+            "workerRole": "voice",
         },
         ensure_ascii=False,
         indent=2,

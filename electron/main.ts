@@ -49,6 +49,13 @@ const localModel = new LocalModel(
   app.isPackaged ? process.resourcesPath : join(__dirname, ".."),
   app.isPackaged,
   join(app.getPath("userData"), "model-cache-v1.2"),
+  "assessment",
+);
+const voiceModel = new LocalModel(
+  app.isPackaged ? process.resourcesPath : join(__dirname, ".."),
+  app.isPackaged,
+  join(app.getPath("userData"), "model-cache-v1.2"),
+  "voice",
 );
 function trusted(url: string) {
   return devUrl
@@ -202,6 +209,7 @@ if (hasInstanceLock)
               "목소리를 준비하고 있어요. 잠시 후 다시 눌러 주세요.",
             );
           const generation = ++speechGeneration;
+          if (voicePending > 0 && !speech) voiceModel.stop();
           speech?.kill();
           if (process.platform !== "darwin")
             throw new Error(
@@ -210,7 +218,7 @@ if (hasInstanceLock)
           voicePending++;
           let directory: string | undefined;
           try {
-            const bytes = await localModel.generateVoice(value, speed, voice);
+            const bytes = await voiceModel.generateVoice(value, speed, voice);
             if (generation !== speechGeneration) return;
             directory = await mkdtemp(
               join(app.getPath("temp"), "sayday-voice-"),
@@ -252,6 +260,7 @@ if (hasInstanceLock)
         rememberCancelled(tokens);
         speechGeneration++;
         speech?.kill();
+        if (voicePending > 0) voiceModel.stop();
         speech = null;
       });
       handle("voice:assess", async (input) => {
@@ -330,4 +339,5 @@ app.on("before-quit", () => {
   speechGeneration++;
   speech?.kill();
   localModel.stop();
+  voiceModel.stop();
 });

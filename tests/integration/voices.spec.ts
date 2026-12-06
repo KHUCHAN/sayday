@@ -59,6 +59,22 @@ test("two actual offline voices: preview, saved selection, restart, cancellation
       }
     });
     expect(rejected).toBe(true);
+    await page.evaluate(
+      (audio) => {
+        (window as any).__parallelAssessment = "pending";
+        void window
+          .sayday!.assess({ audio, text: "Please call Stella." })
+          .then((result) => {
+            (window as any).__parallelAssessment = result.provider;
+          })
+          .catch((error) => {
+            (window as any).__parallelAssessment = String(error);
+          });
+      },
+      Array.from(
+        await readFile(join(process.cwd(), "tmp/accent-tests/english173.wav")),
+      ),
+    );
     await page.evaluate(() => {
       (window as any).__voiceDone = false;
       (window as any).__voiceError = "";
@@ -74,13 +90,20 @@ test("two actual offline voices: preview, saved selection, restart, cancellation
           (window as any).__voiceDone = true;
         });
     });
+    const stoppedAt = Date.now();
     await page.evaluate(() => window.sayday!.stopSpeaking());
     await expect
       .poll(() => page.evaluate(() => (window as any).__voiceDone), {
-        timeout: 20_000,
+        timeout: 3_000,
       })
       .toBe(true);
     expect(await page.evaluate(() => (window as any).__voiceError)).toBe("");
+    const cancellationMs = Date.now() - stoppedAt;
+    await expect
+      .poll(() => page.evaluate(() => (window as any).__parallelAssessment), {
+        timeout: 60_000,
+      })
+      .toBe("local");
     await page.evaluate(() =>
       window.sayday!.speak("Kevin and Paul are here.", 1, "serena"),
     );
@@ -99,6 +122,8 @@ test("two actual offline voices: preview, saved selection, restart, cancellation
           selectionSurvivesRestart: true,
           invalidInputRejected: true,
           cancellationAndRecoveryPassed: true,
+          cancellationMs,
+          concurrentAssessmentSurvived: true,
           httpRequests: 0,
           physicalSpeakerAudibilityVerified: false,
         },

@@ -79,6 +79,7 @@ export function normalizeLocal(raw: unknown): Assessment {
 export class LocalModel {
   private child: ChildProcessWithoutNullStreams | null = null;
   private boot: Promise<void> | null = null;
+  private cancelBoot: (() => void) | null = null;
   private pending = new Map<
     number,
     {
@@ -92,6 +93,7 @@ export class LocalModel {
     private root: string,
     private packaged: boolean,
     private cacheDirectory?: string,
+    private role: "all" | "assessment" | "voice" = "all",
   ) {}
   private start(): Promise<void> {
     if (this.boot) return this.boot;
@@ -126,6 +128,7 @@ export class LocalModel {
             ? this.cacheDirectory!
             : join(this.root, "model-cache"),
           PRONUNCIADA_NATIVENESS: "0",
+          SAYDAY_WORKER_ROLE: this.role,
         },
       });
       this.child = child;
@@ -135,10 +138,15 @@ export class LocalModel {
         );
         this.stop();
       }, 60_000);
+      this.cancelBoot = () => {
+        clearTimeout(timeout);
+        reject(new Error("목소리 준비를 중단했어요."));
+      };
       let ready = false;
       const fail = () => {
         if (this.child !== child) return;
         clearTimeout(timeout);
+        this.cancelBoot = null;
         this.boot = null;
         this.child = null;
         if (!ready)
@@ -161,6 +169,7 @@ export class LocalModel {
       child.once("exit", fail);
       child.stderr.on("data", () => {});
       createInterface({ input: child.stdout }).on("line", (line) => {
+        if (this.child !== child) return;
         let value;
         try {
           value = JSON.parse(line);
@@ -170,6 +179,7 @@ export class LocalModel {
         if (value.ready) {
           ready = true;
           clearTimeout(timeout);
+          this.cancelBoot = null;
           resolve();
           return;
         }
@@ -279,6 +289,8 @@ export class LocalModel {
     });
   }
   stop() {
+    this.cancelBoot?.();
+    this.cancelBoot = null;
     const child = this.child;
     this.child = null;
     this.boot = null;

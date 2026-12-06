@@ -76,6 +76,11 @@ No model responses were mocked. The real Electron tests verify both previews,
 saved selection, full restart, cancellation before playback and recovery; the
 packaged `.app` verifies both models and the saved choice as well.
 
+Voice generation has its own worker process, so stopping a long request kills
+only that synthesis. A concurrent real pronunciation assessment is verified to
+finish successfully. Cancellation during initialization also settles promptly,
+and stale worker output cannot affect the next request.
+
 A separate single synthetic prompt was passed through the accent classifier;
 its closest class was Canada for both voices, with US among the candidates.
 That classifier frequently confuses US/Canada on real humans too. This cannot
