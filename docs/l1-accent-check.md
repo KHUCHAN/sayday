@@ -61,6 +61,6 @@ pnpm test:integration
 pnpm test:packaged
 ```
 
-Torch export and original-version checks use isolated research environments, as described in their script headers. They do not mutate the production dependency set or the older frozen pronunciation/regional benchmarks.
+Torch export and original-version checks use isolated research environments, as described in their script headers. Run `python3 scripts/fetch-l1-sources.py` to retrieve their exact source artifacts from pinned revisions and verify every original hash. Then use `scripts/export-l1-models.py`, `scripts/check-l1-original.py` and `scripts/archive-l1-models.py` in the documented research environments. These scripts do not mutate the production dependency set or the older frozen pronunciation/regional benchmarks.
 
 Raw SAA data: Weinberger, Speech Accent Archive, George Mason University, [official download](https://accent.gmu.edu/download/), CC BY-NC-SA 4.0, evaluation only. SpeechOcean762: [original corpus](https://github.com/jimbozhang/speechocean762), test parquet hash preserved in the earlier benchmark. No gated L2-ARCTIC audio was obtained; access was unavailable, so no new external Korean-corpus validation is claimed.
