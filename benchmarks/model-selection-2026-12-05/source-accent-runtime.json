@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "runtime": "source",
+  "cases": [
+    {
+      "case": "english173",
+      "id": 1,
+      "result": {
+        "provider": "local",
+        "modelVersion": "commonaccent-ecapa-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 243.2,
+        "candidates": [
+          {
+            "label": "us",
+            "score": 0.8167852759361267
+          },
+          {
+            "label": "australia",
+            "score": 0.4235019385814667
+          },
+          {
+            "label": "canada",
+            "score": 0.35696831345558167
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run"
+      }
+    },
+    {
+      "case": "english460",
+      "id": 2,
+      "result": {
+        "provider": "local",
+        "modelVersion": "commonaccent-ecapa-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 72.4,
+        "candidates": [
+          {
+            "label": "england",
+            "score": 0.569324791431427
+          },
+          {
+            "label": "indian",
+            "score": 0.19747129082679749
+          },
+          {
+            "label": "australia",
+            "score": 0.17193199694156647
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run"
+      }
+    },
+    {
+      "case": "short",
+      "id": 3,
+      "error": "악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "silence",
+      "id": 4,
+      "error": "목소리가 충분히 들리지 않아요. 마이크를 가까이 두고 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "noise",
+      "id": 5,
+      "error": "주변 소음이 커요. 조용한 곳에서 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "clipped",
+      "id": 6,
+      "error": "녹음이 찌그러져요. 마이크에서 조금 떨어져 다시 말해 주세요.",
+      "errorType": "AccentInputError"
+    },
+    {
+      "case": "english173",
+      "id": 7,
+      "result": {
+        "provider": "local",
+        "modelVersion": "commonaccent-ecapa-onnx-v1",
+        "durationSeconds": 10.0,
+        "runtimeMs": 54.9,
+        "candidates": [
+          {
+            "label": "us",
+            "score": 0.8167852759361267
+          },
+          {
+            "label": "australia",
+            "score": 0.4235019385814667
+          },
+          {
+            "label": "canada",
+            "score": 0.35696831345558167
+          }
+        ],
+        "segments": [],
+        "segmentCheck": "not-run"
+      }
+    }
+  ],
+  "limits": "Real public recordings and synthesized invalid inputs; no model response is mocked. Does not establish nationality or physical microphone operation."
+}

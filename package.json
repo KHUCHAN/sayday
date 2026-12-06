@@ -1,8 +1,8 @@
 {
   "name": "sayday",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
-  "description": "Free offline American English pronunciation studio for Mac with built-in word and phoneme assessment.",
+  "description": "Free offline English pronunciation studio for Mac with word feedback and accent-family exploration.",
   "author": "KHUCHAN",
   "license": "MIT",
   "type": "module",

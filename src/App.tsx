@@ -7,6 +7,7 @@ import {
   ChevronRight,
   CircleHelp,
   Home,
+  Globe2,
   Settings2,
   Sparkles,
   Sun,
@@ -19,11 +20,18 @@ import { lessons, type Lesson } from "./lib/content";
 import { Today, Library, Sounds, Progress } from "./components/Pages";
 import { Studio } from "./components/Studio";
 import { SettingsPage } from "./components/Settings";
+import { AccentExplorer } from "./components/AccentExplorer";
 
 const nav = [
   { id: "today", label: "Today", korean: "오늘의 연습", icon: Home },
   { id: "practice", label: "Practice", korean: "상황별 연습", icon: BookOpen },
   { id: "sounds", label: "Sound lab", korean: "소리 연습실", icon: AudioLines },
+  {
+    id: "accent",
+    label: "Accent explorer",
+    korean: "악센트 탐색",
+    icon: Globe2,
+  },
   {
     id: "progress",
     label: "My progress",
@@ -176,7 +184,7 @@ export function App() {
           <div className="local-status">
             <span className="status-dot" />
             {isDesktop ? "Made for your Mac" : "Browser preview"}
-            <span className="version">v1.1</span>
+            <span className="version">v1.2</span>
           </div>
         </div>
       </aside>
@@ -257,6 +265,9 @@ export function App() {
             ))}
           {page === "sounds" && (
             <Sounds start={start} settings={state.settings} />
+          )}
+          {page === "accent" && (
+            <AccentExplorer settings={state.settings} setBusy={setBusy} />
           )}
           {page === "progress" && (
             <Progress

@@ -9,6 +9,7 @@ const api: DesktopApi = {
   speak: (text, rate) => ipcRenderer.invoke("voice:speak", text, rate),
   stopSpeaking: () => ipcRenderer.invoke("voice:stop"),
   assess: (input) => ipcRenderer.invoke("voice:assess", input),
+  detectAccent: (input) => ipcRenderer.invoke("voice:accent", input),
   microphoneStatus: () => ipcRenderer.invoke("mic:status"),
   openMicrophoneSettings: () => ipcRenderer.invoke("mic:settings"),
 };

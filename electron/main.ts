@@ -39,7 +39,7 @@ const store = new Store(app.getPath("userData"));
 const localModel = new LocalModel(
   app.isPackaged ? process.resourcesPath : join(__dirname, ".."),
   app.isPackaged,
-  join(app.getPath("userData"), "model-cache-v1.1.7"),
+  join(app.getPath("userData"), "model-cache-v1.2"),
 );
 function trusted(url: string) {
   return devUrl
@@ -235,6 +235,22 @@ if (hasInstanceLock)
             new Uint8Array(parsed.audio),
             parsed.text,
           );
+        } finally {
+          assessing = false;
+        }
+      });
+      handle("voice:accent", async (input) => {
+        if (assessing)
+          throw new Error("현재 분석이 끝난 후 다시 시도해 주세요.");
+        const parsed = z
+          .object({
+            audio: z.array(z.number().int().min(0).max(255)).max(960044),
+          })
+          .strict()
+          .parse(input);
+        assessing = true;
+        try {
+          return await localModel.detectAccent(new Uint8Array(parsed.audio));
         } finally {
           assessing = false;
         }

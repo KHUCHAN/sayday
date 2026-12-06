@@ -87,6 +87,9 @@ const web: DesktopApi = {
       "무료 로컬 발음 평가는 맥 데스크톱 앱에서 사용할 수 있어요.",
     );
   },
+  detectAccent: async () => {
+    throw new Error("무료 악센트 탐색은 맥 데스크톱 앱에서 사용할 수 있어요.");
+  },
   microphoneStatus: async () => "unknown",
   openMicrophoneSettings: async () => {},
 };

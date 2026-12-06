@@ -3,6 +3,7 @@ import { mkdtemp, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
+import AxeBuilder from "@axe-core/playwright";
 const executablePath = resolve(
   "release/mac-arm64/Sayday.app/Contents/MacOS/Sayday",
 );
@@ -35,6 +36,16 @@ async function launch() {
 let app = await launch();
 try {
   let page = await app.firstWindow();
+  await app.evaluate(({ session }) => {
+    globalThis.__httpRequests = [];
+    session.defaultSession.webRequest.onBeforeRequest(
+      { urls: ["http://*/*", "https://*/*"] },
+      (details, callback) => {
+        globalThis.__httpRequests.push(details.url);
+        callback({ cancel: true });
+      },
+    );
+  });
   await expect(
     page.getByRole("heading", { name: "Make yourself heard." }),
   ).toBeVisible();
@@ -87,6 +98,44 @@ try {
     fullPage: true,
     animations: "disabled",
   });
+  await page
+    .getByRole("button", { name: "Accent explorer 악센트 탐색" })
+    .click();
+  const accentStarted = Date.now();
+  for (const [name, label] of [
+    ["english173", "미국식 영어"],
+    ["english460", "영국 잉글랜드 계열"],
+  ]) {
+    await page
+      .getByLabel("악센트 음성 파일 가져오기")
+      .setInputFiles(resolve(`tmp/accent-tests/${name}.wav`));
+    await page
+      .getByRole("button", { name: "악센트 살펴보기", exact: true })
+      .click();
+    await expect(page.locator(".accent-candidates li.first h3")).toHaveText(
+      label,
+      { timeout: 60_000 },
+    );
+    await expect(page.locator(".accent-candidates li")).toHaveCount(3);
+  }
+  const accentMs = Date.now() - accentStarted;
+  const axe = await new AxeBuilder({ page })
+    .setLegacyMode(true)
+    .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+    .analyze();
+  expect(
+    axe.violations.map((v) => ({
+      id: v.id,
+      targets: v.nodes.map((n) => n.target),
+    })),
+  ).toEqual([]);
+  await page.locator("#main-content").evaluate((node) => node.scrollTo(0, 0));
+  await page.screenshot({
+    path: "output/playwright/23-packaged-accent.png",
+    fullPage: true,
+    animations: "disabled",
+  });
+  expect(await app.evaluate(() => globalThis.__httpRequests)).toEqual([]);
   await app.close();
   app = await launch();
   page = await app.firstWindow();
@@ -105,6 +154,10 @@ try {
         passed: true,
         platform: process.platform,
         architecture: process.arch,
+        version: "1.2.0",
+        accentTwoFixturesElapsedMs: accentMs,
+        httpRequests: 0,
+        physicalMicrophoneTested: false,
         checks: [
           "packaged ASAR startup",
           "sandbox and IPC bridge",
@@ -113,6 +166,9 @@ try {
           "audio playback",
           "real bundled offline inference",
           "word and phoneme feedback",
+          "bundled CommonAccent real US and UK recordings",
+          "accent result accessibility",
+          "zero renderer/main HTTP requests",
           "session persistence",
           "full process restart",
         ],

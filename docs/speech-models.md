@@ -1,4 +1,4 @@
-# Free offline model
+# Free offline models
 
 The user requires real pronunciation assessment without an account, API key or usage charge. Version 1.1.0 removes the Azure request path and credential UI from 1.0.0.
 
@@ -18,6 +18,23 @@ The upstream nativeness adjustment is disabled: clearer communication is the goa
 - These scores do not classify US versus UK accents or measure American-accent probability. The later [same-prompt accent check](american-accent-check.md) evaluates that separate question; the additional accent classifier is not bundled in v1.1.0.
 
 Flags use acceptability below 0.60. On our held-out pilot this yielded 43.5% precision and 62.2% recall when human word accuracy below 8/10 is defined as an error. These are invitations to compare playback, not definitive corrections. Korean articulation tips are authored guidance, not physical diagnoses.
+
+## Accent explorer — v1.2.0
+
+The optional page adds **CommonAccent ECAPA ONNX**, with the pinned checkpoint,
+frontend, labels and archive hashes in [accent-manifest.json](../model/accent-manifest.json).
+It uses the same offline worker and existing NumPy/ONNX Runtime dependencies;
+Torch and SpeechBrain are export-only tools. Build-time setup fetches a verified
+archive, and the app bundles it with MIT/Apache notices. There is no runtime
+download, account or payment.
+
+Input is 10–30 seconds of English, 16 kHz mono after local decoding. Audio-quality
+rejection yields no candidates. Valid results contain three ranked supported
+accent families; numeric cosine scores remain internal. At 20+ seconds the model
+also compares the first and last 10 seconds and reports consistency or variation.
+It never outputs actual nationality, ethnicity, native-speaker status or a
+calibrated American percentage. Korean/unknown are unsupported, so the closest
+existing label can be misleading. See [selection, benchmark and limits](model-selection.md).
 
 ## Sources
 

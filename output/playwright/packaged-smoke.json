@@ -2,6 +2,10 @@
   "passed": true,
   "platform": "darwin",
   "architecture": "arm64",
+  "version": "1.2.0",
+  "accentTwoFixturesElapsedMs": 722,
+  "httpRequests": 0,
+  "physicalMicrophoneTested": false,
   "checks": [
     "packaged ASAR startup",
     "sandbox and IPC bridge",
@@ -10,6 +14,9 @@
     "audio playback",
     "real bundled offline inference",
     "word and phoneme feedback",
+    "bundled CommonAccent real US and UK recordings",
+    "accent result accessibility",
+    "zero renderer/main HTTP requests",
     "session persistence",
     "full process restart"
   ]

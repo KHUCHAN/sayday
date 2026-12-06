@@ -3,8 +3,8 @@ import { createInterface } from "node:readline";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import { assessmentSchema } from "../src/lib/schema";
-import type { Assessment } from "../src/lib/types";
+import { assessmentSchema, accentResultSchema } from "../src/lib/schema";
+import type { Assessment, AccentResult } from "../src/lib/types";
 import { validateWav } from "./assessment";
 
 const probability = z.number().finite().min(0).max(1);
@@ -82,7 +82,7 @@ export class LocalModel {
   private pending = new Map<
     number,
     {
-      resolve: (a: Assessment) => void;
+      resolve: (a: unknown) => void;
       reject: (e: Error) => void;
       timer: ReturnType<typeof setTimeout>;
     }
@@ -102,11 +102,12 @@ export class LocalModel {
       "sayday-model",
     );
     const python = join(this.root, ".venv-model", "bin", "python");
-    const executable = existsSync(runtime)
-      ? runtime
-      : !this.packaged && existsSync(python)
+    const executable =
+      !this.packaged && existsSync(python)
         ? python
-        : null;
+        : existsSync(runtime)
+          ? runtime
+          : null;
     if (!executable)
       return Promise.reject(
         new Error(
@@ -136,6 +137,7 @@ export class LocalModel {
       }, 60_000);
       let ready = false;
       const fail = () => {
+        if (this.child !== child) return;
         clearTimeout(timeout);
         this.boot = null;
         this.child = null;
@@ -179,22 +181,30 @@ export class LocalModel {
           item.reject(new Error(String(value.error)));
           return;
         }
-        try {
-          item.resolve(normalizeLocal(value.result));
-        } catch {
-          item.reject(
-            new Error("로컬 모델 응답을 읽지 못했어요. 다시 녹음해 주세요."),
-          );
-        }
+        item.resolve(value.result);
       });
     });
     return this.boot;
   }
   async assess(audio: Uint8Array, text: string): Promise<Assessment> {
     validateWav(audio);
+    return this.request(audio, { text }, normalizeLocal);
+  }
+  async detectAccent(audio: Uint8Array): Promise<AccentResult> {
+    if (validateWav(audio) < 10)
+      throw new Error("악센트 탐색에는 10~30초 길이의 영어 음성이 필요해요.");
+    return this.request(audio, { kind: "accent" }, (raw) =>
+      accentResultSchema.parse(raw),
+    );
+  }
+  private async request<T>(
+    audio: Uint8Array,
+    payload: Record<string, unknown>,
+    normalize: (raw: unknown) => T,
+  ): Promise<T> {
     await this.start();
     const id = ++this.nextId;
-    return new Promise((resolve, reject) => {
+    return new Promise<T>((resolve, reject) => {
       const timer = setTimeout(() => {
         this.pending.delete(id);
         reject(
@@ -204,11 +214,23 @@ export class LocalModel {
         );
         this.stop();
       }, 45_000);
-      this.pending.set(id, { resolve, reject, timer });
+      this.pending.set(id, {
+        resolve: (raw) => {
+          try {
+            resolve(normalize(raw));
+          } catch {
+            reject(
+              new Error("로컬 모델 응답을 읽지 못했어요. 다시 시도해 주세요."),
+            );
+          }
+        },
+        reject,
+        timer,
+      });
       this.child!.stdin.write(
         JSON.stringify({
           id,
-          text,
+          ...payload,
           audio: Buffer.from(audio).toString("base64"),
         }) + "\n",
         (error) => {
@@ -222,8 +244,18 @@ export class LocalModel {
     });
   }
   stop() {
-    this.child?.kill();
+    const child = this.child;
     this.child = null;
     this.boot = null;
+    for (const item of this.pending.values()) {
+      clearTimeout(item.timer);
+      item.reject(
+        new Error(
+          "분석이 중단됐어요. 녹음은 유지되어 있으니 다시 시도해 주세요.",
+        ),
+      );
+    }
+    this.pending.clear();
+    child?.kill();
   }
 }

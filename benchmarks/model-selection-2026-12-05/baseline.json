@@ -1,0 +1,76 @@
+{
+  "name": "Sayday reference benchmark v1",
+  "frozenAt": "2026-12-05",
+  "status": "Development and regression reference. Previously examined cohorts; not a fresh blind holdout. Predictions are comparators, never gold labels.",
+  "production": {
+    "pronunciation": {
+      "engine": "Pronunciada",
+      "version": "1.1.7",
+      "backbone": "ZIPA small q4",
+      "sha256": "17156f4e9342140d795fc24f65637a51109a0c5f4958771801f5fbfa4dc042d5",
+      "threads": 4,
+      "nativenessAdjustment": false,
+      "humanWordErrorBelow": 8,
+      "modelWordFlagBelow": 0.6
+    },
+    "accent": {
+      "engine": "CommonAccent ECAPA ONNX",
+      "version": "commonaccent-ecapa-onnx-v1",
+      "sourceRevision": "14bebf44b7e7a34204d0acc2c897935945fb5c51",
+      "sha256": "4bc96a9b3f12bf2800582a80e7135a5993f226790e11c10eb0cc6c076ee68c0d",
+      "threads": 4,
+      "minSeconds": 10,
+      "maxSeconds": 30,
+      "outputs": "Ordinal top 3 supported accent families, never nationality or calibrated American percentage",
+      "labels": [
+        "england",
+        "us",
+        "canada",
+        "australia",
+        "indian",
+        "scotland",
+        "ireland",
+        "african",
+        "malaysia",
+        "newzealand",
+        "southatlandtic",
+        "bermuda",
+        "philippines",
+        "hongkong",
+        "wales",
+        "singapore"
+      ]
+    }
+  },
+  "researchOnly": {
+    "E16": {
+      "sourceCommit": "2211f19be4abc6cdfb7908eb9bbb34f9dcccb550",
+      "checkpointSha256": "ead3144c82ab87ad9d6406511c6348a99c944a9f8ac1097756a6a61d78e80338",
+      "task": "Phone-level American-native-likeness comparator on fixed prefix audio, 48 en-US gruut phones",
+      "deploymentEligible": false,
+      "reason": "Reusable source/weight license unestablished; challenge validation speaker/prompt overlap"
+    }
+  },
+  "speechOceanDatasetSha256": "c951056c8bbc52f776b571c0d02f46b6753f49774a8526f130fcf89400736e98",
+  "referenceSha256": {
+    "model/manifest.json": "941eb4d9e29995d147435a10ca67a7ae4892a6ec8d0a46b638e801637ff25a84",
+    "model/accent-manifest.json": "411a11d8790d6a4805544273b1c2b3b640d96b31e6bbd9cdf563f55536960e5d",
+    "benchmarks/local-1.1.7/predictions.json": "8dbd9a5d325775cdc0f28b2c13134056142be4886c860f5489666d40ec4dc919",
+    "benchmarks/local-1.1.7/summary.json": "45068fb3b161e4c5e6d8494a9154cb9396057175cd4ae1303c04aa43625589b4",
+    "benchmarks/american-accent-2026-12-05/selection.json": "96e8fd12d2325fe91e70a15a1dea814963d2615aa37398ba27e054e3ae26f466",
+    "benchmarks/american-accent-2026-12-05/prefixes.json": "b3e29b8bd748c8947e023c3ae89a09d459165cb72f9c972932c6d38d15a3eaa3",
+    "benchmarks/american-accent-2026-12-05/commonaccent.json": "abaf429fbd72dc1c89609d99de3fd543cc89138c9f0c40cfe80ba6c7a0ad3046",
+    "benchmarks/american-accent-2026-12-05/summary.json": "f6ea008d8f36596a2b3db541bbadce4142f6b48f0911f74fde082c4b4eb68ff0",
+    "benchmarks/comparison-2026-12-05/provenance.json": "47147611053c83fa8bac7f484e9dbf8e056c99db54883b153bb9cf6e46f20cb0",
+    "benchmarks/model-selection-2026-12-05/e16.json": "ca9a30bd827f219154a379c44dca97f670ff13c2bf0c35c0b1a2004b3a91e7de",
+    "benchmarks/model-selection-2026-12-05/e16-summary.json": "c31c837c1ced75fc54254039dc113cf09404e036e24fa6bd1b8f7957dea5503d",
+    "benchmarks/model-selection-2026-12-05/onnx-equivalence.json": "0712c85940c142e79864af92629018bac38b62c0f117c9a8bfea390ff477488f"
+  },
+  "promotionRules": [
+    "No tuning on these reference cohorts. Use a new speaker-disjoint Korean learner cohort with human word/phone and perceived-accent labels for product accuracy claims.",
+    "Report coverage, failures and quality rejection before accepted-only metrics.",
+    "Keep word correctness, regional accent, and American-native-likeness separate.",
+    "All 270 original/exported accent top labels must match; maximum cosine difference <= 0.0001.",
+    "Redistribution and offline Mac inference are required for bundled production models."
+  ]
+}

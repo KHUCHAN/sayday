@@ -51,6 +51,20 @@ The packaged `.app` separately verifies bundled inference, word/phoneme renderin
 
 ## Limits and interpretation
 
+The original pronunciation speed/memory measurements above describe v1.1.0.
+Version 1.2.0 retains the same engine/configuration and adds a separate accent
+model. The [selected-model rerun](../benchmarks/model-selection-2026-12-05/production-rerun.json)
+reproduces sentence r .80039, MAE 6.98024/100 and word-error P/R .43523/.62222.
+Its timings include ordinary concurrent desktop activity and are not isolated
+performance comparisons. Latest actual GUI/packaged timings are in the linked
+workflow JSON, rather than a promised response-time target.
+
+For the optional accent feature, raw first-10-second US/UK family classification
+matched 55/60 background labels. The app's audio gate accepted 89/90 speakers,
+including 59/60 US/UK cases; accepted family matches were 54/59. No inference
+failed, and the rejected audio remains in the report. Export fidelity, the E16
+research comparator and limits are documented in [model-selection.md](model-selection.md).
+
 The corpus contains Mandarin L1 speakers, including children. **Korean-accent performance is not established.** The upstream calibrators were trained on this corpus's training split: the held-out test sample is in-domain, not a new independent population. We sampled 250 of 2,500 test clips. It is a pilot, not a comprehensive or high-stakes assessment.
 
 Sentence predictions broadly track experts, but word flags have substantial false positives and miss some errors. The app is useful for repeat-and-compare practice; it is not a replacement for a qualified teacher or listener. Static articulation tips do not prove a physical tongue-position diagnosis. The model does not supply a free-speech transcript; reference text is labeled separately.

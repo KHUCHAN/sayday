@@ -1,0 +1,51 @@
+{
+  "version": "commonaccent-ecapa-onnx-v1",
+  "source": {
+    "repo": "Jzuluaga/accent-id-commonaccent_ecapa",
+    "revision": "14bebf44b7e7a34204d0acc2c897935945fb5c51",
+    "sha256": {
+      "accent_encoder.txt": "a74ac219335687eba66ba1a389a6e48cd83897c7efd4692f5fd36c3e04f4ef6c",
+      "normalizer_input.ckpt": "7f39c561f5e6e0030621263350a2c079cfcb675fb82b635402f57fdb7e1e21a5",
+      "README.md": "7b619321406c73fc419ac0679da1dbfff47ed9e0b9e55cac198fac8482a0f6c4",
+      "embedding_model.ckpt": "7ffa5ac9c0ec21fd6677fa8a39b3b045f182236f5c312a8edca385dfa79e7e3c",
+      "classifier.ckpt": "146a2c6cb236e387b24972797ed9aebb3b54b09b33a072bee87eb3576bd88c01",
+      "hyperparams.yaml": "bc8c4171c8b9427dfbe8ab34b25f67289fdcdee94d16510833cc4869d5c4607d"
+    }
+  },
+  "license": "MIT",
+  "labels": [
+    "england",
+    "us",
+    "canada",
+    "australia",
+    "indian",
+    "scotland",
+    "ireland",
+    "african",
+    "malaysia",
+    "newzealand",
+    "southatlandtic",
+    "bermuda",
+    "philippines",
+    "hongkong",
+    "wales",
+    "singapore"
+  ],
+  "sampleRate": 16000,
+  "minSeconds": 10,
+  "maxSeconds": 30,
+  "scoreMeaning": "Uncalibrated cosine ranking over supported accent families; not nationality or probability.",
+  "files": {
+    "model.onnx": "4bc96a9b3f12bf2800582a80e7135a5993f226790e11c10eb0cc6c076ee68c0d",
+    "frontend.npz": "cf3ec660e65020296b8a6c2ddda80624e774e11218e45c414bcd3106dc08a71e",
+    "labels.json": "763c4aa1b84bd53ee70b3150b1d3413cab5db85b8a02896706a38c934e989b43",
+    "CommonAccent-LICENSE.txt": "57ff31b1d9c82c97b38f18ee843d7fd6a83d45404de553400d7f9162f2e1d460",
+    "CommonAccent-MODEL-CARD.md": "7b619321406c73fc419ac0679da1dbfff47ed9e0b9e55cac198fac8482a0f6c4",
+    "SpeechBrain-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "archive": {
+    "url": "https://github.com/KHUCHAN/sayday/releases/download/models-commonaccent-v1/commonaccent-ecapa-onnx-v1.tar.gz",
+    "sha256": "b9810399e294be79657a7af14f8f3a427e33e46f50620a94efbc01404033503c",
+    "bytes": 77674169
+  }
+}

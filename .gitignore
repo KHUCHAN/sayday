@@ -6,6 +6,7 @@ benchmarks/cache/
 model-runtime/
 model-cache/
 benchmarks/private/
+benchmarks/runs/
 *.spec
 __pycache__/
 *.pyc

@@ -1,4 +1,19 @@
-export type Page = "today" | "practice" | "sounds" | "progress" | "settings";
+import type { AccentLabel } from "./accents";
+export type Page =
+  "today" | "practice" | "sounds" | "accent" | "progress" | "settings";
+export interface AccentResult {
+  provider: "local";
+  modelVersion: string;
+  durationSeconds: number;
+  runtimeMs: number;
+  candidates: { label: AccentLabel; score: number }[];
+  segments: {
+    startSeconds: number;
+    durationSeconds: number;
+    label: AccentLabel;
+  }[];
+  segmentCheck: "not-run" | "consistent" | "varied" | "insufficient";
+}
 export interface PhoneScore {
   phoneme: string;
   accuracy: number | null;
@@ -59,6 +74,7 @@ export interface DesktopApi {
   speak: (text: string, rate: number) => Promise<void>;
   stopSpeaking: () => Promise<void>;
   assess: (input: AssessInput) => Promise<Assessment>;
+  detectAccent: (input: { audio: number[] }) => Promise<AccentResult>;
   microphoneStatus: () => Promise<string>;
   openMicrophoneSettings: () => Promise<void>;
 }

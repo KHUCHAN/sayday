@@ -1,4 +1,35 @@
 import { z } from "zod";
+import { accentLabels } from "./accents";
+export const accentResultSchema = z.object({
+  provider: z.literal("local"),
+  modelVersion: z.string().min(1).max(80),
+  durationSeconds: z.number().finite().min(10).max(30),
+  runtimeMs: z.number().finite().nonnegative(),
+  candidates: z
+    .array(
+      z.object({
+        label: z.enum(accentLabels),
+        score: z.number().finite().min(-1).max(1),
+      }),
+    )
+    .length(3)
+    .refine(
+      (c) =>
+        new Set(c.map((v) => v.label)).size === 3 &&
+        c[0].score >= c[1].score &&
+        c[1].score >= c[2].score,
+    ),
+  segments: z
+    .array(
+      z.object({
+        startSeconds: z.number().finite().nonnegative().max(20),
+        durationSeconds: z.literal(10),
+        label: z.enum(accentLabels),
+      }),
+    )
+    .max(2),
+  segmentCheck: z.enum(["not-run", "consistent", "varied", "insufficient"]),
+});
 const score = z.number().finite().min(0).max(100);
 export const assessmentSchema = z.object({
   provider: z.enum(["local", "azure"]),

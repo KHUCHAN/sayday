@@ -7,6 +7,11 @@ flowchart LR
     C --> D[Validated Electron IPC]
     D --> E[Bundled worker: stdin and stdout]
     E --> F[ZIPA acoustic model and Pronunciada]
+    D --> J[Optional accent request: 10–30 sec]
+    J --> E
+    E --> K[CommonAccent ONNX and exact frontend]
+    K --> L[Ranked supported accent families]
+    L --> H
     F --> G[Word and phoneme feedback]
     G --> H[Replay and retry]
     G --> I[Save scores and note locally]
@@ -15,6 +20,13 @@ flowchart LR
 The sandboxed renderer handles lessons, capture, decoding and playback. Main checks sender/frame and bounds, invokes macOS speech without a shell, and owns the worker and journal. There is no remote frontend, paid API, credential store or audio upload.
 
 The standalone runtime ships outside ASAR. First use copies its model cache into writable user data; requests reuse one initialized scorer and at most one cached clip. Python network calls are blocked. Initialization and inference have timeout limits; worker exit rejects outstanding requests and permits retry. Overlapping assessments are rejected and the worker stops on app quit.
+
+The optional accent model is initialized lazily and shares the global assessment
+guard with pronunciation. Strict input/output schemas bound WAV bytes, duration,
+candidate labels, finite cosine scores and segment results. Accent assets and
+licenses are checked against a trusted bundled manifest. Separate cache versioning
+avoids reusing an older app's incomplete model cache. Accent audio and results are
+transient; they are not added to the pronunciation journal or progress averages.
 
 Storage version 2 retains up to 1,000 journal entries, never audio. Version 1 journals migrate without loss, while old endpoint/key/consent fields are removed. Historical provider labels remain readable. Atomic writes, a single-instance lock and recovery copies protect records.
 

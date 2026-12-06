@@ -1,4 +1,5 @@
 @import url("./styles-studio.css");
+@import url("./styles-accent.css");
 :root {
   font-family: "DM Sans Variable", "Noto Sans KR", sans-serif;
   color: #30351e;

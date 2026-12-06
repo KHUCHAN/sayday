@@ -1,0 +1,1630 @@
+{
+  "passed": true,
+  "speakers": 90,
+  "views": 270,
+  "matchingTopLabels": 270,
+  "maximumAbsoluteCosineDifference": 5.602836608886719e-06,
+  "tolerance": 0.0001,
+  "records": [
+    {
+      "id": "english173",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english173",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english173",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 2.384185791015625e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english460",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.109476089477539e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english460",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.21540641784668e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english460",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.189810276031494e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english374",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.109476089477539e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english374",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.289912223815918e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english374",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.3527612686157227e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english114",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english114",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.427267074584961e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english114",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 2.086162567138672e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean61",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.954636096954346e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean61",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.3213367462158203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean61",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.8743019104003906e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean54",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.60770320892334e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean54",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean54",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english487",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.1324882507324219e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english487",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.854534149169922e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english487",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 1.3113021850585938e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean53",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.2516975402832031e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean53",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.195638656616211e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean53",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english417",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.258487701416016e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english417",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.1013041734695435e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english417",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.917383193969727e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean95",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.5331974029541016e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean95",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.854534149169922e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean95",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english213",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english213",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 2.682209014892578e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english213",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english456",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 9.685754776000977e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english456",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.313225746154785e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english456",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.501772880554199e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english66",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english66",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english66",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean29",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.513429641723633e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean29",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.2782554626464844e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean29",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english643",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.0132789611816406e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english643",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.140900611877441e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english643",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english9",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.2649765014648438e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english9",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.430511474609375e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english9",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.513429641723633e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english363",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.284083843231201e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english363",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.0174851417541504e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english363",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.811452865600586e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean69",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.513429641723633e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean69",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.295740604400635e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean69",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 1.0654330253601074e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english284",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english284",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english284",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english433",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english433",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english433",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english493",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.519918441772461e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english493",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.21540641784668e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english493",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean1",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.130866050720215e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean1",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean1",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.109476089477539e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english393",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.4570693969726562e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english393",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.642673492431641e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english393",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.003545761108398e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english413",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 7.82310962677002e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english413",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.3527612686157227e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english413",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.289912223815918e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english191",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.344650268554688e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english191",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english191",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean89",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.86102294921875e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean89",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean89",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english367",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english367",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.8743019104003906e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english367",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english11",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english11",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.4458935260772705e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english11",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.21540641784668e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english145",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.407499313354492e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english145",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.9371509552001953e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english145",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english529",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english529",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english529",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean11",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.07222318649292e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean11",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean11",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.3213367462158203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean92",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.344650268554688e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean92",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean92",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english182",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.8312206268310547e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english182",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english182",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english589",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.1324882507324219e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english589",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.934868335723877e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english589",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.3958425521850586e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english164",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.1026859283447266e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english164",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.314367055892944e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english164",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.166496753692627e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean12",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.898756742477417e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean12",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.344650268554688e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean12",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean65",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.1026859283447266e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean65",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.2654573917388916e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean65",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.599592208862305e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean18",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.5385448932647705e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean18",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.854534149169922e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean18",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.152557373046875e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean7",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.947185516357422e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean7",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.385807991027832e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean7",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean45",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.791685104370117e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean45",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.791685104370117e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean45",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.407499313354492e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english473",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.991888999938965e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english473",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.525086402893066e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english473",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 8.344650268554688e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english341",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.602836608886719e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english341",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.791685104370117e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english341",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 1.2218952178955078e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english98",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english98",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.258487701416016e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english98",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.811452865600586e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english365",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.562999725341797e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english365",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.2782554626464844e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english365",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.034970283508301e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english366",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.751817762851715e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english366",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.553026080131531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english366",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.748603820800781e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english575",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.046627044677734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english575",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.4831464290618896e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english575",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.917383193969727e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english618",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.195638656616211e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english618",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english618",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 1.1324882507324219e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english76",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english76",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.2782554626464844e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english76",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.258487701416016e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english656",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english656",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english656",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 1.6391277313232422e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean24",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.3527612686157227e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean24",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.513429641723633e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean24",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english252",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english252",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.238719940185547e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english252",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english134",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 9.98377799987793e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english134",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.3213367462158203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english134",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.258487701416016e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean57",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.3113021850585938e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean57",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.238719940185547e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean57",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.6193599700927734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english110",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.430992364883423e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english110",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.8477439880371094e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english110",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean51",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.6540288925170898e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean51",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.003545761108398e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean51",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 8.046627044677734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english465",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.041939973831177e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english465",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english465",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.129243850708008e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean21",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 7.040798664093018e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean21",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.880130290985107e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean21",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.532056093215942e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english376",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.885958671569824e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english376",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.6193599700927734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english376",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english612",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.2584499674849212e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english612",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.407499313354492e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english612",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.1350722312927246e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english396",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.296401023864746e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english396",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.92903995513916e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english396",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean10",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.424022674560547e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean10",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.55416738986969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean10",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english40",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 7.450580596923828e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english40",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 6.258487701416016e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english40",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.8743019104003906e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english237",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english237",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.344650268554688e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english237",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english653",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.4901161193847656e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english653",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.043081283569336e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english653",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.649643182754517e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english194",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english194",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.1920928955078125e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english194",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 8.195638656616211e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english38",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.407499313354492e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english38",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.834766387939453e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english38",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.897615432739258e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean55",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.4421682357788086e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean55",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean55",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean60",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.9669532775878906e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean60",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.642673492431641e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean60",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.5762786865234375e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean86",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.9669532775878906e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean86",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.046627044677734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean86",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english2",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.530914783477783e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english2",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.948807716369629e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english2",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean83",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.5720725059509277e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean83",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.748603820800781e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean83",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.010515451431274e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english350",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 7.413327693939209e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english350",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.2782554626464844e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english350",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.183981895446777e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english104",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.6391277313232422e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english104",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 3.725290298461914e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english104",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.6193599700927734e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean32",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 9.909272193908691e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean32",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.450580596923828e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean32",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.301568984985352e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english628",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 2.980232238769531e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english628",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english628",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.8743019104003906e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean84",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 3.5017728805541992e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean84",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.98377799987793e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean84",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean17",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 7.599592208862305e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean17",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean17",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english496",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english496",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 8.121132850646973e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english496",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.544854164123535e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english236",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english236",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english236",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.129243850708008e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english290",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english290",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.9371509552001953e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english290",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.854534149169922e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english450",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.4007091522216797e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english450",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.897615432739258e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english450",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english582",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english582",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 9.98377799987793e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english582",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english142",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 4.470348358154297e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english142",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.023313522338867e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english142",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean27",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 8.493661880493164e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean27",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 7.748603820800781e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean27",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.427267074584961e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english334",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english334",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.885958671569824e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english334",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 5.979090929031372e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean87",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 6.109476089477539e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean87",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 1.0728836059570312e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean87",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 6.556510925292969e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english459",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.6093254089355469e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english459",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.172325134277344e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english459",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 7.152557373046875e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean66",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 1.5348196029663086e-06,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean66",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.960464477539062e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "korean66",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.76837158203125e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english62",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.364418029785156e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english62",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 5.066394805908203e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english62",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 4.544854164123535e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english188",
+      "view": "full",
+      "maxAbsoluteCosineDifference": 5.662441253662109e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english188",
+      "view": "first10",
+      "maxAbsoluteCosineDifference": 4.023313522338867e-07,
+      "sameTopLabel": true
+    },
+    {
+      "id": "english188",
+      "view": "prefix",
+      "maxAbsoluteCosineDifference": 3.7997961044311523e-07,
+      "sameTopLabel": true
+    }
+  ]
+}

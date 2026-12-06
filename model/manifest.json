@@ -6,6 +6,5 @@
   "downloadSha256": "17156f4e9342140d795fc24f65637a51109a0c5f4958771801f5fbfa4dc042d5",
   "device": "cpu",
   "threads": 4,
-  "nativenessAdjustment": false,
-  "loadSeconds": 0.347
+  "nativenessAdjustment": false
 }

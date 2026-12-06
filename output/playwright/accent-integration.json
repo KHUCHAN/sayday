@@ -1,0 +1,11 @@
+{
+  "actualModel": true,
+  "firstClickToResultMs": 1537,
+  "usTopLabel": "us",
+  "ukTopLabel": "england",
+  "shortInputRejected": true,
+  "noiseRejectedWithoutCandidates": true,
+  "recoveredAfterNoise": true,
+  "httpRequests": 0,
+  "physicalMicrophoneTested": false
+}

@@ -1,0 +1,416 @@
+.accent-page {
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.accent-heading {
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+.accent-heading h1 {
+  font-family: var(--display);
+  font-size: clamp(35px, 3.6vw, 51px);
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  margin: 17px 0 12px;
+}
+.accent-heading h1 em {
+  font-style: normal;
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 9px;
+  text-underline-offset: -3px;
+  text-decoration-skip-ink: none;
+}
+.accent-heading p {
+  font-size: 14px;
+}
+.accent-stamp {
+  width: 150px;
+  height: 150px;
+  background: var(--yellow);
+  color: var(--green);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(8deg);
+  gap: 3px;
+  flex-shrink: 0;
+}
+.accent-stamp > span {
+  text-align: center;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+.accent-intro {
+  max-width: 700px;
+  color: #62694e;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 0 0 26px;
+}
+.accent-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+  gap: 30px;
+  align-items: start;
+}
+.accent-input,
+.accent-output {
+  min-width: 0;
+}
+.accent-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.accent-step > span {
+  color: #485332;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.accent-step h2 {
+  font-family: var(--display);
+  font-size: 17px;
+  margin: 0;
+}
+.accent-step small {
+  color: #666d56;
+  margin-inline-start: auto;
+  font-size: 11px;
+}
+.accent-reading {
+  border-block: 1px solid var(--line);
+  padding: 15px 0;
+}
+.accent-reading summary,
+.accent-supported summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 650;
+  padding-block: 2px;
+}
+.accent-reading p {
+  font-family: var(--display);
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 14px 0 9px;
+}
+.accent-reading .button {
+  padding: 6px 0;
+  font-size: 12px;
+  min-height: 34px;
+}
+.accent-recorder {
+  padding: 21px 0 17px;
+}
+.accent-clip-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 53px;
+}
+.accent-clip-status > svg {
+  color: var(--green);
+  flex-shrink: 0;
+}
+.accent-clip-status div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.accent-clip-status strong {
+  font-size: 13px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.accent-clip-status span {
+  color: #646d53;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.accent-wave {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+.accent-wave i {
+  display: block;
+  flex: 1;
+  min-width: 1px;
+  background: #a7b893;
+  border-radius: 2px;
+}
+.accent-recorder audio {
+  width: 100%;
+  height: 36px;
+  margin-bottom: 10px;
+}
+.accent-record-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.accent-record-actions .button {
+  min-height: 42px;
+  padding-inline: 14px;
+  font-size: 12px;
+}
+.accent-import {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.accent-import input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.accent-import:focus-within {
+  outline: 3px solid #6d803e;
+  outline-offset: 3px;
+}
+.accent-import.disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.accent-analyse {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 3px;
+}
+.accent-page .spin {
+  animation: accent-spin 0.9s linear infinite;
+}
+@keyframes accent-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .accent-page .spin {
+    animation: none;
+  }
+}
+.accent-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fae8dd;
+  color: #82462a;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+.accent-error > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.accent-error button {
+  display: block;
+  text-decoration: underline;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 5px 0;
+  cursor: pointer;
+}
+.accent-record-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+  min-height: 53px;
+}
+.accent-record-status strong {
+  font-family: var(--display);
+  font-size: 25px;
+}
+.accent-record-status > span:last-child {
+  font-size: 12px;
+  color: #687052;
+}
+.accent-record-status .record-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #c95136;
+}
+.accent-output {
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 29px;
+}
+.accent-empty {
+  padding: 35px 10px 28px;
+  text-align: center;
+  color: #567044;
+}
+.accent-empty h3 {
+  font-family: var(--display);
+  font-size: 18px;
+  margin: 18px 0 10px;
+}
+.accent-empty p {
+  color: #646e54;
+  font-size: 12px;
+  line-height: 1.85;
+  max-width: 250px;
+  margin: 0 auto;
+}
+.accent-candidates {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.accent-candidates li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 4px;
+  border-bottom: 1px solid var(--line);
+}
+.accent-candidates li.first {
+  background: var(--mint);
+  padding: 21px 17px;
+  border-radius: 17px;
+  border: 0;
+  margin-bottom: 6px;
+}
+.accent-candidates li.first > svg {
+  margin-inline-start: auto;
+  flex-shrink: 0;
+  color: #547443;
+}
+.accent-rank {
+  font-size: 10px;
+  font-weight: 800;
+  color: #576e46;
+}
+.accent-candidates small {
+  color: #5e6b50;
+  font-size: 10px;
+}
+.accent-candidates h3 {
+  font-family: var(--display);
+  font-size: 17px;
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+.accent-candidates .first h3 {
+  font-size: 21px;
+}
+.accent-consistency {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #5a6c45;
+  margin-top: 18px;
+}
+.accent-consistency svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.accent-consistency.varied {
+  color: #85572e;
+}
+.accent-meaning,
+.accent-footnote {
+  font-size: 11px;
+  line-height: 1.85;
+  color: #646b56;
+}
+.accent-scope {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding-top: 19px;
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.accent-scope > svg {
+  color: #7d7759;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.accent-scope p {
+  font-size: 11px;
+  line-height: 1.85;
+  color: #686b56;
+  margin: 0;
+}
+.accent-supported {
+  margin-top: 20px;
+}
+.accent-supported > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 13px;
+}
+.accent-supported span {
+  font-size: 10px;
+  color: #60694d;
+  background: #eeefe5;
+  padding: 6px 9px;
+  border-radius: 6px;
+}
+@media (max-width: 1100px) {
+  .accent-layout {
+    gap: 22px;
+  }
+  .accent-output {
+    padding-inline-start: 21px;
+  }
+  .accent-stamp {
+    width: 120px;
+    height: 120px;
+  }
+  .accent-reading p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 900px) {
+  .accent-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+  .accent-output {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 25px;
+  }
+  .accent-empty {
+    padding-block: 24px;
+  }
+}
+@media (max-width: 540px) {
+  .accent-stamp {
+    display: none;
+  }
+  .accent-heading h1 {
+    font-size: 36px;
+  }
+  .accent-record-actions .button {
+    flex: 1;
+  }
+}

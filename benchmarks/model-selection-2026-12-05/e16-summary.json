@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "us": {
+      "n": 30,
+      "mean": 82.59333637699937,
+      "median": 83.36694008653814,
+      "min": 70.85438466072083,
+      "max": 86.97897538271818
+    },
+    "uk": {
+      "n": 30,
+      "mean": 77.00609194654406,
+      "median": 78.24112638560209,
+      "min": 52.978975068439134,
+      "max": 84.17477941513062
+    },
+    "ko": {
+      "n": 30,
+      "mean": 73.17963998398997,
+      "median": 71.86179346929897,
+      "min": 59.76574808901007,
+      "max": 84.130070512945
+    }
+  },
+  "pairwise": {
+    "us_vs_uk": {
+      "auc": 0.8444444444444444,
+      "speakerBootstrap95CI": [
+        0.74,
+        0.9355555555555556
+      ],
+      "positiveSpeakers": 30,
+      "negativeSpeakers": 30,
+      "higherScoreIsPositive": true
+    },
+    "us_vs_ko": {
+      "auc": 0.8877777777777778,
+      "speakerBootstrap95CI": [
+        0.7944444444444444,
+        0.9555555555555556
+      ],
+      "positiveSpeakers": 30,
+      "negativeSpeakers": 30,
+      "higherScoreIsPositive": true
+    },
+    "uk_vs_ko": {
+      "auc": 0.6755555555555556,
+      "speakerBootstrap95CI": [
+        0.5255277777777778,
+        0.8200277777777776
+      ],
+      "positiveSpeakers": 30,
+      "negativeSpeakers": 30,
+      "higherScoreIsPositive": true
+    }
+  }
+}

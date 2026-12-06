@@ -1,10 +1,10 @@
-# Validation evidence — free offline v1.1.0
+# Validation evidence — free offline v1.2.0
 
 ## Unit checks — 13 passed
 
 Canonical PCM encoding and bounds, model-response normalization, missing/invalid probability rejection, quality-warning retention, local provider/session consistency, rejection of former cloud credential inputs, absent-runtime recovery, atomic Unicode journal persistence, corruption backups, version-1 migration without retaining credentials, local calendar activity/streaks, and honest score averages.
 
-## Actual Electron UI integration — 7 passed
+## Actual Electron UI integration — 11 passed
 
 The tests launch and operate the real app, not component mocks:
 
@@ -15,16 +15,33 @@ The tests launch and operate the real app, not component mocks:
 5. Sound lab, responsive widths 390/768/1280, and axe WCAG A/AA checks on each primary page.
 6. Cancel deletion safely, then confirm deletion and inspect durable empty storage.
 7. **Real local model inference:** import speech, press free assessment, inspect seven word results and phonemes, save a local model result, then change coffee to tea in the expected text and verify its low acceptability. HTTP is blocked in the app and network connections are blocked in the model worker. No scoring responses or models are mocked.
+8. **Real offline accent inference:** public US and UK human recordings → expected top family; three ranked candidates without percentages; short/noisy input rejection, result clearing and recovery; compact layout and axe checks. Zero HTTP requests.
+9. **Actual MediaRecorder auto-stop:** a real human recording injected as a Web Audio stream → actual encoding/decoding → 29-second capture → bundled-model-compatible accent output with section comparison. This tests the digital capture pipeline, not the physical microphone.
+10. Accent-specific permission denial → real speech-file import → successful UK result.
+11. Accent IPC rejects malformed, short and silent WAV, then recovers on actual US speech.
 
 The export dialog's file selection and one permission-denial scenario are replaced at the OS boundary. These do not replace the inference engine. Physical microphone acoustics remain unverified: this environment's synthetic device produced silence and the app recovered through actual speech-file import. See [capture-mode.txt](../output/playwright/capture-mode.txt).
+
+Accent evidence: [import/quality/recovery](../output/playwright/accent-integration.json),
+[capture source and duration](../output/playwright/accent-recording.json),
+[US result](../output/playwright/20-accent-us.png), [UK result](../output/playwright/21-accent-uk.png).
+All classification/assessment outputs come from actual local weights.
 
 The real-inference flow and word mismatch are recorded in [real-model-integration.json](../output/playwright/real-model-integration.json), [correct reference screenshot](../output/playwright/10-real-local-feedback.png), and [wrong-word screenshot](../output/playwright/11-real-mismatched-word.png). The correct target coffee scored about 97% acceptability; the unspoken target tea about 26%.
 
 ## Packaged app — passed
 
-`pnpm test:packaged` starts the actual `release/mac-arm64/Sayday.app`, without Vite or system Python. It verifies sandbox/context isolation, native example speech, actual speech import and playback, **bundled model inference, word/phoneme rendering**, save, complete process restart and restored journal.
+`pnpm test:packaged` starts the actual `release/mac-arm64/Sayday.app`, without Vite or system Python. It verifies sandbox/context isolation, native example speech, actual speech import and playback, **bundled pronunciation and accent inference, word/phoneme rendering, actual US/UK accent results**, accent accessibility, zero HTTP requests, save, complete process restart and restored journal.
 
 Evidence: [packaged-smoke.json](../output/playwright/packaged-smoke.json), `09-packaged-app.png`. The standalone runtime also passes [direct stdio model verification](../benchmarks/local-1.1.7/standalone-worker.json).
+
+Both [source](../benchmarks/model-selection-2026-12-05/source-accent-runtime.json)
+and [frozen runtime](../benchmarks/model-selection-2026-12-05/frozen-accent-runtime.json)
+pass seven actual accent requests (US, UK, short, silence, noise, clipping, recovery).
+The frozen check starts with an interrupted model-cache copy and verifies repair
+from the checksum-verified bundle. The portable model matches all 270 original top
+labels; the [frozen benchmark](model-selection.md) retains all 250/90 production
+rerun records and coverage, separately from functional UI tests.
 
 ## Human-rated evaluation — 250 actual recordings
 
@@ -43,6 +60,7 @@ pnpm install --frozen-lockfile
 pnpm setup:desktop
 pnpm setup:model
 pnpm build:model
+.venv-model/bin/python scripts/prepare-accent-test-data.py
 pnpm test
 pnpm test:integration
 pnpm dist:mac

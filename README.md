@@ -8,11 +8,15 @@ Sayday helps Korean-speaking learners practice everyday American English: listen
 
 ## Install and practice
 
-[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.1.0 is the free offline version**, replacing 1.0.0's optional cloud approach. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.2.0 adds offline Accent explorer** to the free pronunciation studio. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
 Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
 
 Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
+
+**Accent explorer:** record or import 10–30 seconds of English to see the three closest supported accent families. Record at least 20 seconds to compare labels in the front/back sections. This does not identify nationality or measure an American percentage. The model has 16 classes, **no Korean or unknown class**; an unsupported accent can be assigned an existing label. Results and audio remain transient on your Mac.
+
+![Actual offline Accent explorer result](output/playwright/20-accent-us.png)
 
 ## Measured performance
 
@@ -39,8 +43,12 @@ do not change the engine shipped in v1.1.0.
 
 A separate [US / UK / Korean-L1 check on 90 human recordings](docs/american-accent-check.md)
 tests actual accent classification. Pronunciation scores, regional accent labels
-and native-like quality have different meanings; the additional classifier remains
-a research experiment and is not bundled in v1.1.0.
+and native-like quality have different meanings. Version 1.2.0 bundles a verified
+ONNX port of CommonAccent: all 270 export checks matched the original top label.
+On the small fixed cohort, first-10-second US/UK family accuracy was 55/60 (91.7%);
+the remaining categories and Korean accents do not have established accuracy.
+See the [reselected models and frozen reference benchmark](docs/model-selection.md),
+including actual E16 research results and licensing exclusions.
 
 ## Build and test
 
@@ -51,6 +59,7 @@ pnpm install --frozen-lockfile
 pnpm setup:desktop
 pnpm setup:model          # build-time download, pinned and checksum verified
 pnpm build:model          # standalone engine with weights and Python
+.venv-model/bin/python scripts/prepare-accent-test-data.py # public evaluation fixtures, never bundled
 pnpm dev
 pnpm test
 pnpm test:integration     # real Electron app, including real model inference
@@ -72,4 +81,4 @@ Audio exists only in the current studio, never in the journal. Microphone tracks
 
 [Imagegen board](design/main-and-studio.png) · [Icon](public/assets/app-icon.png) · [Final prompts](design/prompts.md)
 
-Local engine: [Pronunciada 1.1.7](https://github.com/moglearn/pronunciada), with [ZIPA](https://github.com/lingjzhu/zipa) q4 weights. Sayday code is MIT; the engine, weights, data and fonts retain their own licenses. See [notices](THIRD_PARTY_NOTICES.md) and [model/licenses](model/licenses). Upstream performance claims are not assumed to be our measurements.
+Local engines: [Pronunciada 1.1.7](https://github.com/moglearn/pronunciada), with [ZIPA](https://github.com/lingjzhu/zipa) q4 weights, and [CommonAccent ECAPA](https://huggingface.co/Jzuluaga/accent-id-commonaccent_ecapa). Sayday code is MIT; engines, weights, data and fonts retain their own licenses. See [notices](THIRD_PARTY_NOTICES.md) and [model/licenses](model/licenses). Upstream performance claims are not assumed to be our measurements.
