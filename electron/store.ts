@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { sessionSchema } from "../src/lib/schema";
 import type { AppState, Settings } from "../src/lib/types";
 export const defaultSettings: Settings = {
+  uiLanguage: "ko",
   dailyGoal: 3,
   showKorean: true,
   rate: 0.9,
@@ -24,12 +25,14 @@ export class Store {
         .map((s: unknown) => sessionSchema.parse(s))
         .slice(-1000);
       const { settingsInputSchema } = await import("../src/lib/schema");
-      const { dailyGoal, showKorean, rate, voice } = data.settings ?? {};
+      const { dailyGoal, showKorean, rate, voice, uiLanguage } =
+        data.settings ?? {};
       const parsed = settingsInputSchema.parse({
         dailyGoal,
         showKorean,
         rate,
         voice,
+        uiLanguage: uiLanguage === "en" ? "en" : "ko",
       });
       this.state.settings = {
         ...defaultSettings,

@@ -1,3 +1,4 @@
+import { useLocale } from "../lib/i18n";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -43,6 +44,7 @@ export function Studio({
   setBusy,
   openSettings,
 }: Props) {
+  const { t } = useLocale();
   const [index, setIndex] = useState(0);
   const [clip, setClip] = useState<Clip | null>(null);
   const [recording, setRecording] = useState(false);
@@ -355,7 +357,7 @@ export function Studio({
         <div className="sentence-pager">
           <button
             className="icon-button"
-            aria-label="이전 문장"
+            aria-label={t("이전 문장")}
             disabled={index === 0 || locked}
             onClick={() => move(index - 1)}
           >
@@ -366,7 +368,7 @@ export function Studio({
           </span>
           <button
             className="icon-button"
-            aria-label="다음 문장"
+            aria-label={t("다음 문장")}
             disabled={index >= lesson.sentences.length - 1 || locked}
             onClick={() => move(index + 1)}
           >
@@ -376,18 +378,20 @@ export function Studio({
       </div>
       {needsReset && (
         <div className="notice reset-notice" role="alert">
-          현재 녹음을 저장하지 않았어요. 기록이 필요하면 먼저 저장해 주세요.
+          {t(
+            "현재 녹음을 저장하지 않았어요. 기록이 필요하면 먼저 저장해 주세요.",
+          )}
           <button
             className="text-button"
             onClick={() => {
               clearClip();
             }}
           >
-            녹음 지우고 계속
+            {t("녹음 지우고 계속")}
           </button>
           <button
             className="icon-button"
-            aria-label="안내 닫기"
+            aria-label={t("안내 닫기")}
             onClick={() => setNeedsReset(false)}
           >
             <X size={16} />
@@ -396,7 +400,7 @@ export function Studio({
       )}
       <div className="studio-grid">
         <section className="studio-main">
-          <ol className="studio-steps" aria-label="연습 단계">
+          <ol className="studio-steps" aria-label={t("연습 단계")}>
             {[
               { label: "Listen", korean: "귀로 익히기" },
               { label: "Speak", korean: "내 목소리로" },
@@ -412,7 +416,7 @@ export function Studio({
               >
                 <span>{i + 1}</span>
                 <strong>{step.label}</strong>
-                <small>{step.korean}</small>
+                <small>{t(step.korean)}</small>
                 {i < 2 && <ChevronRight size={14} />}
               </li>
             ))}
@@ -423,7 +427,9 @@ export function Studio({
             </div>
             <h2 lang="en">{sentence.text}</h2>
             {settings.showKorean && (
-              <p className="translation">{sentence.korean}</p>
+              <p className="translation" lang="ko">
+                {sentence.korean}
+              </p>
             )}
             <div className="listen-controls">
               <button
@@ -431,13 +437,14 @@ export function Studio({
                 onClick={() => void listen()}
               >
                 <Volume2 size={18} />
-                {playing ? "듣는 중…" : "예문 듣기"}
+                {playing ? t("듣는 중…") : t("예문 듣기")}
               </button>
               <button
                 disabled={locked || playing}
                 onClick={() => void listen(true)}
               >
-                <span className="slow-icon">½</span>천천히 듣기
+                <span className="slow-icon">½</span>
+                {t("천천히 듣기")}
               </button>
               {playing && (
                 <button
@@ -447,7 +454,7 @@ export function Studio({
                   }}
                 >
                   <Square size={14} />
-                  멈추기
+                  {t("멈추기")}
                 </button>
               )}
             </div>
@@ -476,15 +483,16 @@ export function Studio({
                   onClick={() => recorder.current?.stop()}
                 >
                   <Square size={16} fill="currentColor" />
-                  녹음 마치기
+                  {t("녹음 마치기")}
                 </button>
-                <p>Space 키로 마칠 수 있어요.</p>
+                <p>{t("Space 키로 마칠 수 있어요.")}</p>
               </div>
             ) : clip ? (
               <div className="clip-player">
                 <div className="clip-player-label">
                   <span>
-                    <Check size={16} />내 녹음
+                    <Check size={16} />
+                    {t("내 녹음")}
                   </span>
                   <span>{clip.duration.toFixed(1)} sec</span>
                 </div>
@@ -492,7 +500,7 @@ export function Studio({
                   ref={attachPlayer}
                   src={clip.url}
                   controls
-                  aria-label="내 녹음 재생"
+                  aria-label={t("내 녹음 재생")}
                   onPlay={() => {
                     void api.stopSpeaking();
                     setPlaying(false);
@@ -518,7 +526,7 @@ export function Studio({
                   onClick={clearClip}
                 >
                   <RotateCcw size={14} />
-                  다시 녹음하기
+                  {t("다시 녹음하기")}
                 </button>
               </div>
             ) : (
@@ -529,9 +537,11 @@ export function Studio({
                   onClick={() => void record()}
                 >
                   <Mic size={20} />
-                  {processing ? "음성을 준비하고 있어요…" : "녹음 시작하기"}
+                  {processing
+                    ? t("음성을 준비하고 있어요…")
+                    : t("녹음 시작하기")}
                 </button>
-                <p>최대 28초</p>
+                <p>{t("최대 28초")}</p>
               </div>
             )}
             <input
@@ -540,7 +550,7 @@ export function Studio({
               accept="audio/*,.wav,.mp3,.m4a,.webm"
               hidden
               tabIndex={-1}
-              aria-label="음성 파일 가져오기"
+              aria-label={t("음성 파일 가져오기")}
               onChange={(event) => {
                 const file = event.target.files?.[0];
                 if (file) void loadClip(file);
@@ -554,18 +564,20 @@ export function Studio({
                 onClick={() => input.current?.click()}
               >
                 <Upload size={15} />
-                음성 파일 가져오기 <span>WAV · MP3 · M4A / 30초 이내</span>
+                {t("음성 파일 가져오기 ")}
+                <span>{t("WAV · MP3 · M4A / 30초 이내")}</span>
               </button>
             )}
             {error && (
               <div className="error-message" role="alert">
-                {error}
+                {t(error)}
                 {denied && (
                   <button
                     className="text-button"
                     onClick={() => void api.openMicrophoneSettings()}
                   >
-                    마이크 설정 열기 <Settings2 size={14} />
+                    {t("마이크 설정 열기 ")}
+                    <Settings2 size={14} />
                   </button>
                 )}
               </div>
@@ -577,28 +589,29 @@ export function Studio({
                 <div>
                   <h2>
                     {assessment
-                      ? "내 발음 살펴보기"
-                      : "먼저, 내 목소리를 들어보세요."}
+                      ? t("내 발음 살펴보기")
+                      : t("먼저, 내 목소리를 들어보세요.")}
                   </h2>
                 </div>
                 <span className={`review-badge ${assessment ? "mint" : ""}`}>
-                  {assessment ? "무료 로컬 발음 평가" : "Self-review"}
+                  {assessment ? t("무료 로컬 발음 평가") : "Self-review"}
                 </span>
               </div>
               {assessment ? (
                 <>
                   {assessment.retryRecommended && (
                     <div className="notice" role="status">
-                      음성 품질이 불안정해 문장 점수를 숨겼어요. 짧고 조용한
-                      녹음으로 다시 시도해 주세요.
+                      {t(
+                        "음성 품질이 불안정해 문장 점수를 숨겼어요. 짧고 조용한 녹음으로 다시 시도해 주세요.",
+                      )}
                     </div>
                   )}
                   <div className="assessment-scores">
                     {[
-                      { label: "발음 종합", n: assessment.pronunciation },
-                      { label: "정확도", n: assessment.accuracy },
-                      { label: "유창성", n: assessment.fluency },
-                      { label: "완성도", n: assessment.completeness },
+                      { label: t("발음 종합"), n: assessment.pronunciation },
+                      { label: t("정확도"), n: assessment.accuracy },
+                      { label: t("유창성"), n: assessment.fluency },
+                      { label: t("완성도"), n: assessment.completeness },
                     ].map((metric) => (
                       <div key={metric.label}>
                         <strong>
@@ -613,8 +626,9 @@ export function Studio({
                   </div>
                   <div className="feedback-toolbar">
                     <p>
-                      색이 있는 단어를 눌러 다시 들어보세요. 확정 오류 표시는
-                      아니에요.
+                      {t(
+                        "색이 있는 단어를 눌러 다시 들어보세요. 확정 오류 표시는 아니에요.",
+                      )}
                     </p>
                     <button
                       className="text-button"
@@ -622,17 +636,20 @@ export function Studio({
                       onClick={() => setScoreGuide(true)}
                     >
                       <Info size={16} />
-                      점수 안내
+                      {t("점수 안내")}
                     </button>
                   </div>
                   {previous && (
                     <p className="previous-score">
-                      이 문장의 이전 발음 점수:{" "}
-                      {Math.round(previous.assessment!.pronunciation)} · 이번:{" "}
-                      {Math.round(assessment.pronunciation)}
+                      {t("이 문장의 이전 발음 점수:")}{" "}
+                      {Math.round(previous.assessment!.pronunciation)}
+                      {t(" · 이번:")} {Math.round(assessment.pronunciation)}
                     </p>
                   )}
-                  <div className="word-scores" aria-label="단어별 발음 수용도">
+                  <div
+                    className="word-scores"
+                    aria-label={t("단어별 발음 수용도")}
+                  >
                     {assessment.words.map((word, i) => (
                       <button
                         key={`${word.word}-${i}`}
@@ -650,11 +667,11 @@ export function Studio({
                         <span>{word.word}</span>
                         <small>
                           {word.error === "Omission"
-                            ? "빠진 단어"
+                            ? t("빠진 단어")
                             : word.error === "Insertion"
-                              ? "추가된 단어"
+                              ? t("추가된 단어")
                               : word.accuracy === null
-                                ? "점수 없음"
+                                ? t("점수 없음")
                                 : `${Math.round(word.accuracy)}%`}
                         </small>
                       </button>
@@ -663,13 +680,14 @@ export function Studio({
                   {detail && (
                     <div className="phoneme-detail">
                       <strong>{detail.word}</strong>
-                      <span>모델 음소 표기 · 소리별 수용도 (%)</span>
+                      <span>{t("모델 음소 표기 · 소리별 수용도 (%)")}</span>
                       <button
                         className="button secondary word-replay"
                         disabled={locked || detail.duration <= 0}
                         onClick={() => void replayWord()}
                       >
-                        <Play size={15} />이 단어 듣기
+                        <Play size={15} />
+                        {t("이 단어 듣기")}
                       </button>
                       <div>
                         {detail.phonemes.length ? (
@@ -682,7 +700,7 @@ export function Studio({
                             </span>
                           ))
                         ) : (
-                          <p>이 단어의 음소 정보가 없어요.</p>
+                          <p>{t("이 단어의 음소 정보가 없어요.")}</p>
                         )}
                       </div>
                     </div>
@@ -691,8 +709,9 @@ export function Studio({
               ) : (
                 <>
                   <p className="review-copy">
-                    예문과 번갈아 들어보세요. <strong>{sound.cue}</strong>{" "}
-                    오늘은 이 한 가지만 의식해도 충분해요.
+                    {t("예문과 번갈아 들어보세요. ")}
+                    <strong>{t(sound.cue)}</strong>{" "}
+                    {t("오늘은 이 한 가지만 의식해도 충분해요.")}
                   </p>
                   <div className="cloud-action">
                     <button
@@ -702,18 +721,20 @@ export function Studio({
                     >
                       <Sparkles size={17} />
                       {assessing
-                        ? "맥에서 발음을 분석하고 있어요…"
-                        : "무료 발음 평가하기"}
+                        ? t("맥에서 발음을 분석하고 있어요…")
+                        : t("무료 발음 평가하기")}
                     </button>
                   </div>
                 </>
               )}
               <details className="reflection reflection-disclosure">
                 <summary>
-                  메모 남기기 <span>선택</span>
+                  {t("메모 남기기 ")}
+                  <span>{t("선택")}</span>
                 </summary>
                 <label htmlFor="reflection">
-                  오늘의 작은 발견 <span>선택 사항</span>
+                  {t("오늘의 작은 발견 ")}
+                  <span>{t("선택 사항")}</span>
                 </label>
                 <textarea
                   id="reflection"
@@ -721,14 +742,16 @@ export function Studio({
                   disabled={saved || locked}
                   maxLength={2000}
                   onChange={(e) => setReflection(e.target.value)}
-                  placeholder="예: please의 L 소리를 조금 더 가볍게 말해봤어요."
+                  placeholder={t(
+                    "예: please의 L 소리를 조금 더 가볍게 말해봤어요.",
+                  )}
                   rows={2}
                 />
               </details>
               <div className="save-row">
                 <span>
                   <LockKeyhole size={13} />
-                  녹음은 저장하지 않아요.
+                  {t("녹음은 저장하지 않아요.")}
                 </span>
                 <button
                   className={`button ${saved ? "saved-button" : "primary"}`}
@@ -737,10 +760,10 @@ export function Studio({
                 >
                   {saved ? <Check size={17} /> : <Save size={17} />}
                   {saved
-                    ? "연습 저장 완료"
+                    ? t("연습 저장 완료")
                     : saving
-                      ? "저장 중…"
-                      : "연습 저장하기"}
+                      ? t("저장 중…")
+                      : t("연습 저장하기")}
                 </button>
               </div>
               {saved && (
@@ -750,13 +773,17 @@ export function Studio({
                       className="text-button"
                       onClick={() => move(index + 1)}
                     >
-                      좋아요, 다음 문장으로 <ArrowRight size={17} />
+                      {t("좋아요, 다음 문장으로 ")}
+                      <ArrowRight size={17} />
                     </button>
                   ) : (
                     <>
-                      <span>오늘도 한 걸음 더 나아갔어요. 잘했어요! ✦</span>
+                      <span>
+                        {t("오늘도 한 걸음 더 나아갔어요. 잘했어요! ✦")}
+                      </span>
                       <button className="text-button" onClick={back}>
-                        다른 상황도 연습하기 <ArrowRight size={17} />
+                        {t("다른 상황도 연습하기 ")}
+                        <ArrowRight size={17} />
                       </button>
                     </>
                   )}
@@ -768,17 +795,17 @@ export function Studio({
         <aside className="coaching-panel">
           <div className="coach-heading">
             <Lightbulb size={22} />
-            <span>발음 팁</span>
+            <span>{t("발음 팁")}</span>
           </div>
           <div className={`coach-symbol ${sound.color}`}>
             {sound.symbol}
             <span>✦</span>
           </div>
           <h2>{sound.title}</h2>
-          <p>{sound.instruction}</p>
+          <p>{t(sound.instruction)}</p>
           <div className="coach-focus">
-            <span>이번 문장에서는</span>
-            <p>{sentence.focus}</p>
+            <span>{t("이번 문장에서는")}</span>
+            <p>{t(sentence.focus)}</p>
           </div>
         </aside>
       </div>

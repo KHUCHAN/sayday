@@ -88,6 +88,8 @@ test("home → native example voice → MediaRecorder capture → replay → sav
   });
   await page.getByRole("button", { name: "녹음 시작하기" }).click();
   await expect(page.getByRole("button", { name: "녹음 마치기" })).toBeVisible();
+  await expect(page.locator(".language-switch button").first()).toBeDisabled();
+  await expect(page.locator(".language-switch button").last()).toBeDisabled();
   await page.waitForTimeout(3500); // Real MediaRecorder capture needs time to accumulate speech.
   await page.getByRole("button", { name: "녹음 마치기" }).click();
   await expect

@@ -131,6 +131,7 @@ export const sessionSchema = z
   });
 export const settingsInputSchema = z
   .object({
+    uiLanguage: z.enum(["ko", "en"]).optional(),
     dailyGoal: z.number().int().min(1).max(10).optional(),
     showKorean: z.boolean().optional(),
     rate: z.number().min(0.5).max(1.2).optional(),

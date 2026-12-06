@@ -36,8 +36,8 @@ async function launch() {
 let app = await launch();
 try {
   let page = await app.firstWindow();
-  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.5.0");
-  await expect(page.locator(".version")).toHaveText("v1.5");
+  expect(await app.evaluate(({ app }) => app.getVersion())).toBe("1.6.0");
+  await expect(page.locator(".version")).toHaveText("v1.6");
   await app.evaluate(({ session }) => {
     globalThis.__httpRequests = [];
     session.defaultSession.webRequest.onBeforeRequest(
@@ -247,10 +247,25 @@ try {
     fullPage: true,
     animations: "disabled",
   });
+  await page
+    .locator(".language-switch")
+    .getByRole("button", { name: "English", exact: true })
+    .click();
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await expect(
+    page.getByLabel("Interface language", { exact: true }),
+  ).toHaveValue("en");
+  await page.screenshot({
+    path: "output/playwright/44-packaged-english-settings.png",
+    fullPage: true,
+    animations: "disabled",
+  });
+  await page.evaluate(() => localStorage.removeItem("sayday-ui-language"));
   await app.close();
   app = await launch();
   page = await app.firstWindow();
-  await page.getByRole("button", { name: "My progress 나의 기록" }).click();
+  await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  await page.getByRole("button", { name: "My progress", exact: true }).click();
   await expect(
     page.getByRole("button", { name: /Could I get a small coffee/ }),
   ).toBeVisible();
@@ -269,7 +284,9 @@ try {
         passed: true,
         platform: process.platform,
         architecture: process.arch,
-        version: "1.5.0",
+        version: "1.6.0",
+        uiLanguage: "en",
+        languageRestartPersistence: true,
         actualL1Candidates: l1Results,
         defaultAccentModel: afterL1.modelVersion,
         l1ToVoxlectReloadVerified: true,
@@ -284,6 +301,7 @@ try {
           "bundled Kokoro Heart and Kitten Nano Serena",
           "cold voice initialization cancellation and cache recovery",
           "voice selection and restart persistence",
+          "Korean/English top switch and persisted English interface",
           "real speech import",
           "audio playback",
           "real bundled offline inference",

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "actualPronunciationAndVoxlectModels": true,
+  "sameRecordingAndScoresPreserved": true,
+  "notesPreserved": true,
+  "settingsAndRestartPersistence": true,
+  "koreanTranslationsIndependent": true,
+  "englishPageAccessibility": true,
+  "testedWidths": [
+    390,
+    900,
+    1280
+  ],
+  "physicalMicrophoneTested": false
+}

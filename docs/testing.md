@@ -1,4 +1,8 @@
-# Validation evidence — free offline v1.5.0
+# Validation evidence — free offline v1.6.0
+
+## Interface language (v1.6.0)
+
+The language change adds two actual Electron scenarios for top-bar/Settings synchronization, retained edits, durable language preference, independent Korean translations, all English primary pages, dialogs, compact layouts, translated import errors and unchanged real pronunciation/Voxlect results. The packaged test switches to English, restarts with its renderer cache cleared and verifies the saved language and journal. [Detailed language-flow evidence](language-v1.6.md). Numerical model benchmarks remain unchanged.
 
 ## UI / UX refresh (v1.5.0)
 

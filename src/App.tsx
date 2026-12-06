@@ -1,3 +1,4 @@
+import { useLocale, intlLocale, type UiLanguage } from "./lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import {
   AudioLines,
@@ -39,6 +40,10 @@ const nav = [
   },
 ] as const;
 export function App() {
+  const { t, language, setLanguage } = useLocale();
+  const [languageSaving, setLanguageSaving] = useState(false);
+  const [languageError, setLanguageError] = useState("");
+  const languagePending = useRef(false);
   const [state, setState] = useState<AppState | null>(null);
   const [page, setPage] = useState<Page>("today");
   const [lesson, setLesson] = useState<Lesson | null>(null);
@@ -52,7 +57,10 @@ export function App() {
     api
       .load()
       .then((data) => {
-        if (alive) setState(data);
+        if (alive) {
+          setState(data);
+          setLanguage(data.settings.uiLanguage);
+        }
       })
       .catch((e) => {
         if (alive) setError(cleanError(e));
@@ -86,9 +94,26 @@ export function App() {
   }
   function updateSettings(settings: Settings) {
     setState((old) => old && { ...old, settings });
+    setLanguage(settings.uiLanguage);
     setToast("설정을 저장했어요.");
   }
-  const date = new Intl.DateTimeFormat("en-US", {
+  async function changeLanguage(next: UiLanguage) {
+    if (next === language || busy || languagePending.current) return;
+    languagePending.current = true;
+    setLanguageSaving(true);
+    setLanguageError("");
+    try {
+      const settings = await api.saveSettings({ uiLanguage: next });
+      setState((old) => old && { ...old, settings });
+      setLanguage(settings.uiLanguage);
+    } catch {
+      setLanguageError("언어를 변경하지 못했어요. 다시 시도해 주세요.");
+    } finally {
+      languagePending.current = false;
+      setLanguageSaving(false);
+    }
+  }
+  const date = new Intl.DateTimeFormat(intlLocale(language), {
     month: "short",
     day: "numeric",
     weekday: "short",
@@ -97,10 +122,10 @@ export function App() {
     return (
       <main className="fatal">
         <Sun size={48} />
-        <h1>앱을 불러오지 못했어요</h1>
-        <p>{error}</p>
+        <h1>{t("앱을 불러오지 못했어요")}</h1>
+        <p>{t(error)}</p>
         <button className="button primary" onClick={() => location.reload()}>
-          다시 불러오기
+          {t("다시 불러오기")}
         </button>
       </main>
     );
@@ -108,15 +133,15 @@ export function App() {
     return (
       <main className="fatal" aria-busy="true">
         <Sun className="loading-sun" size={44} />
-        <p>연습실을 준비하고 있어요…</p>
+        <p>{t("연습실을 준비하고 있어요…")}</p>
       </main>
     );
   return (
     <div className="app-shell">
       <a href="#main-content" className="skip-link">
-        본문으로 건너뛰기
+        {t("본문으로 건너뛰기")}
       </a>
-      <aside className="sidebar" aria-label="메인 메뉴">
+      <aside className="sidebar" aria-label={t("메인 메뉴")}>
         <div className="titlebar-space" />
         <a
           className="brand"
@@ -125,7 +150,7 @@ export function App() {
             e.preventDefault();
             navigate("today");
           }}
-          aria-label="Sayday 홈"
+          aria-label={t("Sayday 홈")}
         >
           <span className="brand-mark">
             <span />
@@ -144,14 +169,14 @@ export function App() {
               aria-current={page === item.id ? "page" : undefined}
               title={
                 busy
-                  ? "녹음 또는 평가를 마친 후 이동할 수 있어요."
-                  : item.korean
+                  ? t("녹음 또는 평가를 마친 후 이동할 수 있어요.")
+                  : t(item.korean)
               }
             >
               <item.icon size={21} strokeWidth={1.8} />
               <span>
                 {item.label}
-                <small>{item.korean}</small>
+                {language === "ko" && <small>{item.korean}</small>}
               </span>
               {page === item.id && <span className="nav-dot" />}
             </button>
@@ -166,13 +191,13 @@ export function App() {
           >
             <Settings2 size={21} />
             <span>
-              Settings<small>연습 환경</small>
+              Settings{language === "ko" && <small>{t("연습 환경")}</small>}
             </span>
           </button>
           <div className="local-status">
             <span className="status-dot" />
-            {isDesktop ? "기기 안에서 분석" : "Browser preview"}
-            <span className="version">v1.5</span>
+            {isDesktop ? t("기기 안에서 분석") : "Browser preview"}
+            <span className="version">v1.6</span>
           </div>
         </div>
       </aside>
@@ -185,11 +210,35 @@ export function App() {
         <header className="topbar">
           <span className="eyebrow">YOUR EVERYDAY SPEAKING STUDIO</span>
           <div className="topbar-right">
-            <span>{date}</span>
+            <div
+              className="language-switch"
+              role="group"
+              aria-label={t("화면 언어 선택")}
+              aria-busy={languageSaving}
+            >
+              {(["ko", "en"] as const).map((value) => (
+                <button
+                  key={value}
+                  type="button"
+                  lang={value}
+                  aria-pressed={language === value}
+                  disabled={busy || languageSaving}
+                  title={
+                    busy
+                      ? t("녹음 또는 평가를 마친 후 이동할 수 있어요.")
+                      : undefined
+                  }
+                  onClick={() => void changeLanguage(value)}
+                >
+                  {value === "ko" ? "한국어" : "English"}
+                </button>
+              ))}
+            </div>
+            <span className="topbar-date">{date}</span>
             <span className="topbar-divider" />
             <button
               className="icon-button"
-              aria-label="연습 방법 보기"
+              aria-label={t("연습 방법 보기")}
               aria-haspopup="dialog"
               aria-expanded={help}
               disabled={busy}
@@ -199,15 +248,21 @@ export function App() {
             </button>
           </div>
         </header>
+        {languageError && (
+          <p className="error-message language-error" role="alert">
+            {t(languageError)}
+          </p>
+        )}
         {!isDesktop && (
           <div className="preview-banner">
-            웹 미리보기 · 모델 연결과 macOS 음성은 데스크톱 앱에서 사용할 수
-            있어요.
+            {t(
+              "웹 미리보기 · 모델 연결과 macOS 음성은 데스크톱 앱에서 사용할 수 있어요.",
+            )}
           </div>
         )}
         {state.storageWarning && (
           <div role="status" className="notice">
-            {state.storageWarning}
+            {t(state.storageWarning)}
           </div>
         )}
         <div
@@ -253,6 +308,8 @@ export function App() {
             <SettingsPage
               settings={state.settings}
               onSave={updateSettings}
+              onLanguageChange={changeLanguage}
+              languageSaving={languageSaving}
               onDelete={() => {
                 setState((old) => old && { ...old, sessions: [] });
                 setToast("연습 기록을 삭제했어요.");
@@ -265,10 +322,10 @@ export function App() {
       {toast && (
         <div className="toast" role="status">
           <Sparkles size={18} />
-          {toast}
+          {t(toast)}
           <button
             className="icon-button"
-            aria-label="알림 닫기"
+            aria-label={t("알림 닫기")}
             onClick={() => setToast("")}
           >
             <X size={16} />

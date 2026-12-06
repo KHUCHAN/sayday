@@ -1,3 +1,4 @@
+import { useLocale } from "../lib/i18n";
 import { useEffect, useId, useRef, type ReactNode } from "react";
 import { X } from "lucide-react";
 
@@ -23,6 +24,7 @@ export function Dialog({
   initialFocus?: string;
   dismissible?: boolean;
 }) {
+  const { t } = useLocale();
   const element = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const descriptionId = useId();
@@ -67,7 +69,7 @@ export function Dialog({
         <h2 id={titleId}>{title}</h2>
         <button
           className="icon-button"
-          aria-label={closeLabel}
+          aria-label={t(closeLabel)}
           disabled={!dismissible}
           onClick={onClose}
         >

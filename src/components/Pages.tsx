@@ -1,3 +1,4 @@
+import { useLocale, intlLocale } from "../lib/i18n";
 import { useState } from "react";
 import {
   ArrowRight,
@@ -40,6 +41,7 @@ export function LessonRow({
   start: (l: Lesson) => void;
   index?: number;
 }) {
+  const { t, language } = useLocale();
   const Icon = lessonIcons[lesson.icon];
   return (
     <button className="lesson-row" onClick={() => start(lesson)}>
@@ -48,7 +50,7 @@ export function LessonRow({
       </span>
       <span className="lesson-row-copy">
         <strong>{lesson.title}</strong>
-        <span>{lesson.description}</span>
+        <span>{t(lesson.description)}</span>
       </span>
       <span className="topic-tag">{lesson.category}</span>
       <span className="lesson-duration">3 sentences</span>
@@ -63,19 +65,26 @@ function Week({
   sessions: PracticeSession[];
   goal: number;
 }) {
+  const { t, language } = useLocale();
   const stats = practiceStats(sessions);
   return (
-    <div className="week-days" aria-label="이번 주 연습 기록">
+    <div className="week-days" aria-label={t("이번 주 연습 기록")}>
       {stats.week.map(({ date, count }) => (
         <div key={dayKey(date)} className="week-day">
           <span>
-            {new Intl.DateTimeFormat("en-US", { weekday: "narrow" }).format(
-              date,
-            )}
+            {new Intl.DateTimeFormat(intlLocale(language), {
+              weekday: "narrow",
+            }).format(date)}
           </span>
           <span
             className={`day-circle ${count >= goal ? "complete" : count ? "partial" : ""} ${dayKey(date) === dayKey(new Date()) ? "is-today" : ""}`}
-            title={`${new Intl.DateTimeFormat("ko-KR", { month: "long", day: "numeric" }).format(date)}: ${count}회`}
+            title={t(count === 1 ? "{date}: 한 번 연습" : "{date}: {count}회", {
+              date: new Intl.DateTimeFormat(intlLocale(language), {
+                month: "long",
+                day: "numeric",
+              }).format(date),
+              count,
+            })}
           >
             {count >= goal ? <Check size={15} /> : count || <span />}
           </span>
@@ -95,6 +104,7 @@ export function Today({
   start: (l?: Lesson) => void;
   navigate: (p: Page) => void;
 }) {
+  const { t, language } = useLocale();
   const stats = practiceStats(sessions);
   const next =
     lessons.find((l) => !sessions.some((s) => s.lessonId === l.id)) ??
@@ -115,20 +125,25 @@ export function Today({
       <div className="today-grid">
         <section className="hero">
           <div className="hero-copy">
-            <span className="hero-label">오늘의 추천</span>
+            <span className="hero-label">{t("오늘의 추천")}</span>
             <h2>{next.title}</h2>
             <p lang="en">{next.sentences[0].text}</p>
             <button className="button primary" onClick={() => start(next)}>
-              오늘의 연습 시작하기 <ArrowRight size={18} />
+              {t("오늘의 연습 시작하기 ")}
+              <ArrowRight size={18} />
             </button>
             <span className="hero-meta">
-              3문장 <span>·</span> 약 3분
+              {t("3문장 ")}
+              <span>·</span>
+              {t(" 약 3분")}
             </span>
             <button
               className="hero-accent-link"
               onClick={() => navigate("accent")}
             >
-              <Globe2 size={16} /> 내 악센트 살펴보기 <ArrowRight size={15} />
+              <Globe2 size={16} />
+              {t(" 내 악센트 살펴보기 ")}
+              <ArrowRight size={15} />
             </button>
           </div>
           <div className="hero-art" aria-hidden="true">
@@ -143,23 +158,28 @@ export function Today({
         <section className="week-panel">
           <div className="section-label">
             <CalendarDays size={18} />
-            <h2>이번 주 연습</h2>
+            <h2>{t("이번 주 연습")}</h2>
           </div>
           <Week sessions={sessions} goal={settings.dailyGoal} />
           <div className="week-message">
             <h3>
               {stats.streak
-                ? `${stats.streak}일째 연습 중`
-                : "오늘, 첫 문장부터."}
+                ? t("{count}일째 연습 중", { count: stats.streak })
+                : t("오늘, 첫 문장부터.")}
             </h3>
             <p>
               {stats.todayCount
-                ? `오늘 ${stats.todayCount}문장 완료`
-                : "아직 연습 기록이 없어요."}
+                ? t(
+                    stats.todayCount === 1
+                      ? "오늘 한 문장 완료"
+                      : "오늘 {count}문장 완료",
+                    { count: stats.todayCount },
+                  )
+                : t("아직 연습 기록이 없어요.")}
             </p>
           </div>
           <div className="goal-line">
-            <span>오늘의 목표</span>
+            <span>{t("오늘의 목표")}</span>
             <strong>
               {Math.min(stats.todayCount, settings.dailyGoal)}{" "}
               <span>/ {settings.dailyGoal} sentences</span>
@@ -177,10 +197,11 @@ export function Today({
       <section className="topics-section">
         <div className="section-heading">
           <div>
-            <h2>다른 상황도 연습해 볼까요?</h2>
+            <h2>{t("다른 상황도 연습해 볼까요?")}</h2>
           </div>
           <button className="text-button" onClick={() => navigate("practice")}>
-            모든 연습 보기 <ArrowRight size={16} />
+            {t("모든 연습 보기 ")}
+            <ArrowRight size={16} />
           </button>
         </div>
         <div className="topic-list">
@@ -194,7 +215,7 @@ export function Today({
         <span>
           <strong>A tiny sound. A big difference.</strong>
           <span>
-            think와 sink, 어떻게 다를까요? 소리 연습실에서 알아보세요.
+            {t("think와 sink, 어떻게 다를까요? 소리 연습실에서 알아보세요.")}
           </span>
         </span>
         <span className="teaser-link">
@@ -205,6 +226,7 @@ export function Today({
   );
 }
 export function Library({ start }: { start: (l: Lesson) => void }) {
+  const { t, language } = useLocale();
   const [filter, setFilter] = useState("All");
   const [query, setQuery] = useState("");
   const [custom, setCustom] = useState("");
@@ -212,7 +234,7 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
   const filtered = lessons.filter(
     (l) =>
       (filter === "All" || l.category === filter) &&
-      `${l.title} ${l.description} ${l.sentences.map((s) => s.text).join(" ")}`
+      `${l.title} ${t(l.description)} ${l.sentences.map((s) => s.text).join(" ")}`
         .toLowerCase()
         .includes(query.toLowerCase()),
   );
@@ -223,12 +245,12 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
           <h1>
             Life happens in English<span className="text-sun">.</span>
           </h1>
-          <p>지금 나에게 필요한 상황부터 골라보세요.</p>
+          <p>{t("지금 나에게 필요한 상황부터 골라보세요.")}</p>
         </div>
         <span className="page-count">6 topics · 18 sentences</span>
       </div>
       <div className="library-tools">
-        <div className="filter-tabs" aria-label="상황별 필터">
+        <div className="filter-tabs" aria-label={t("상황별 필터")}>
           {["All", "Daily life", "Connection", "Campus", "Work"].map((f) => (
             <button
               key={f}
@@ -243,10 +265,10 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
         <label className="search">
           <Search size={18} />
           <input
-            aria-label="연습 검색"
+            aria-label={t("연습 검색")}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="어떤 순간을 연습할까요?"
+            placeholder={t("어떤 순간을 연습할까요?")}
           />
         </label>
       </div>
@@ -266,7 +288,7 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
               </div>
               <Icon className="lesson-card-art" size={54} strokeWidth={1.3} />
               <h2>{l.title}</h2>
-              <p>{l.description}</p>
+              <p>{t(l.description)}</p>
               <div className="lesson-card-bottom">
                 <span>
                   {sound.symbol} <span>· {sound.title}</span>
@@ -282,8 +304,8 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
       {!filtered.length && (
         <div className="empty-state">
           <Search size={34} />
-          <h2>아직 그런 연습은 없어요.</h2>
-          <p>다른 검색어를 쓰거나 직접 문장을 추가해 보세요.</p>
+          <h2>{t("아직 그런 연습은 없어요.")}</h2>
+          <p>{t("다른 검색어를 쓰거나 직접 문장을 추가해 보세요.")}</p>
           <button
             className="button secondary"
             onClick={() => {
@@ -291,27 +313,28 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
               setFilter("All");
             }}
           >
-            전체 연습 보기
+            {t("전체 연습 보기")}
           </button>
         </div>
       )}
       <section className="custom-practice">
         <div>
-          <h2>내가 하고 싶은 말로.</h2>
-          <p>영어 한 문장을 직접 입력해요.</p>
+          <h2>{t("내가 하고 싶은 말로.")}</h2>
+          <p>{t("영어 한 문장을 직접 입력해요.")}</p>
         </div>
         <button
           className="button secondary"
           onClick={() => setEditing((v) => !v)}
           aria-expanded={editing}
         >
-          내 문장 연습하기 <ArrowRight size={17} />
+          {t("내 문장 연습하기 ")}
+          <ArrowRight size={17} />
         </button>
         <Dialog
           open={editing}
           onClose={() => setEditing(false)}
-          title="내 문장 연습하기"
-          closeLabel="문장 입력 닫기"
+          title={t("내 문장 연습하기")}
+          closeLabel={t("문장 입력 닫기")}
           initialFocus="#custom-text"
         >
           <form
@@ -337,7 +360,7 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
               });
             }}
           >
-            <label htmlFor="custom-text">연습할 영어 문장</label>
+            <label htmlFor="custom-text">{t("연습할 영어 문장")}</label>
             <textarea
               id="custom-text"
               value={custom}
@@ -349,20 +372,22 @@ export function Library({ start }: { start: (l: Lesson) => void }) {
             />
             <div className="custom-editor-actions">
               <span>
-                {custom.length}/300 · 30초 이내로 말할 수 있는 영어 문장
+                {custom.length}
+                {t("/300 · 30초 이내로 말할 수 있는 영어 문장")}
               </span>
               <button
                 type="button"
                 className="button secondary"
                 onClick={() => setEditing(false)}
               >
-                취소
+                {t("취소")}
               </button>
               <button
                 className="button primary"
                 disabled={custom.trim().length < 3}
               >
-                이 문장으로 시작 <ArrowRight size={16} />
+                {t("이 문장으로 시작 ")}
+                <ArrowRight size={16} />
               </button>
             </div>
           </form>
@@ -378,6 +403,7 @@ export function Sounds({
   start: (l: Lesson) => void;
   settings: Settings;
 }) {
+  const { t, language } = useLocale();
   const [selected, setSelected] = useState(sounds[0]);
   const [error, setError] = useState("");
   const [playing, setPlaying] = useState(false);
@@ -399,11 +425,11 @@ export function Sounds({
           <h1>
             Little sounds. Big clarity<span className="text-sun">.</span>
           </h1>
-          <p>혀와 입술의 작은 차이부터, 한국어로 차근차근.</p>
+          <p>{t("혀와 입술의 작은 차이부터, 한국어로 차근차근.")}</p>
         </div>
       </div>
       <div className="sound-layout">
-        <div className="sound-selector" aria-label="발음 선택">
+        <div className="sound-selector" aria-label={t("발음 선택")}>
           {sounds.map((s) => (
             <button
               key={s.id}
@@ -429,10 +455,10 @@ export function Sounds({
             <span className="phoneme-star">✦</span>
           </div>
           <h2>{selected.title}</h2>
-          <p className="sound-instruction">{selected.instruction}</p>
+          <p className="sound-instruction">{t(selected.instruction)}</p>
           <div className="cue">
             <Sparkles size={19} />
-            <span>{selected.cue}</span>
+            <span>{t(selected.cue)}</span>
           </div>
           <h3>Listen for the difference</h3>
           <button
@@ -442,7 +468,7 @@ export function Sounds({
           >
             <Volume2 size={20} />
             {selected.contrast}
-            <span>{playing ? "듣는 중…" : "비교해서 듣기"}</span>
+            <span>{playing ? t("듣는 중…") : t("비교해서 듣기")}</span>
           </button>
           <div className="example-words">
             {selected.examples.map((word) => (
@@ -458,7 +484,7 @@ export function Sounds({
           </div>
           {error && (
             <p className="error-message" role="alert">
-              {error}
+              {t(error)}
             </p>
           )}
           <button
@@ -467,7 +493,8 @@ export function Sounds({
               start(lessons.find((l) => l.soundId === selected.id)!)
             }
           >
-            문장 속에서 연습하기 <ArrowRight size={18} />
+            {t("문장 속에서 연습하기 ")}
+            <ArrowRight size={18} />
           </button>
         </section>
       </div>
@@ -483,6 +510,7 @@ export function Progress({
   settings: Settings;
   start: (l?: Lesson) => void;
 }) {
+  const { t, language } = useLocale();
   const stats = practiceStats(sessions);
   const [filter, setFilter] = useState("all");
   const filtered = [...sessions]
@@ -500,40 +528,47 @@ export function Progress({
       </div>
       <div className="progress-summary">
         <div>
-          <span>연습한 문장</span>
+          <span>{t("연습한 문장")}</span>
           <strong>
             {sessions.length}
             <small>sentences</small>
           </strong>
         </div>
         <div>
-          <span>함께한 날</span>
+          <span>{t("함께한 날")}</span>
           <strong>
             {stats.days}
             <small>days</small>
           </strong>
         </div>
         <div>
-          <span>연속 연습</span>
+          <span>{t("연속 연습")}</span>
           <strong>
             {stats.streak}
             <small>day streak</small>
           </strong>
         </div>
         <div>
-          <span>모델 발음 점수 평균</span>
+          <span>{t("모델 발음 점수 평균")}</span>
           <strong>
             {stats.average ?? "—"}
             <small>
-              {stats.average === null ? "아직 모델 평가 없음" : "/ 100"}
+              {stats.average === null ? t("아직 모델 평가 없음") : "/ 100"}
             </small>
           </strong>
         </div>
       </div>
       <section className="progress-week">
         <div>
-          <h2>이번 주 연습</h2>
-          <p>하루 {settings.dailyGoal}문장, 내 속도에 맞춰서.</p>
+          <h2>{t("이번 주 연습")}</h2>
+          <p>
+            {t(
+              settings.dailyGoal === 1
+                ? "하루 한 문장, 내 속도에 맞춰서."
+                : "하루 {count}문장, 내 속도에 맞춰서.",
+              { count: settings.dailyGoal },
+            )}
+          </p>
         </div>
         <Week sessions={sessions} goal={settings.dailyGoal} />
       </section>
@@ -541,9 +576,9 @@ export function Progress({
         <h2>Your practice journal</h2>
         <div className="filter-tabs small-tabs">
           {[
-            { id: "all", name: "전체" },
-            { id: "self", name: "직접 비교" },
-            { id: "local", name: "무료 발음 평가" },
+            { id: "all", name: t("전체") },
+            { id: "self", name: t("직접 비교") },
+            { id: "local", name: t("무료 발음 평가") },
           ].map((f) => (
             <button
               key={f.id}
@@ -567,12 +602,13 @@ export function Progress({
           />
           <h2>
             {sessions.length
-              ? "아직 이 방식의 기록은 없어요."
-              : "아직 저장한 연습이 없어요."}
+              ? t("아직 이 방식의 기록은 없어요.")
+              : t("아직 저장한 연습이 없어요.")}
           </h2>
-          <p>연습 후 저장하면 여기에 모여요.</p>
+          <p>{t("연습 후 저장하면 여기에 모여요.")}</p>
           <button className="button primary" onClick={() => start()}>
-            첫 문장 연습하기 <ArrowRight size={17} />
+            {t("첫 문장 연습하기 ")}
+            <ArrowRight size={17} />
           </button>
         </div>
       ) : (
@@ -596,20 +632,23 @@ export function Progress({
                 <span className="journal-copy">
                   <strong>{s.text}</strong>
                   <small>
-                    {new Intl.DateTimeFormat("ko-KR", {
+                    {new Intl.DateTimeFormat(intlLocale(language), {
                       month: "long",
                       day: "numeric",
                       hour: "numeric",
                       minute: "2-digit",
                     }).format(new Date(s.createdAt))}{" "}
-                    · {s.duration.toFixed(1)}초 ·{" "}
-                    {s.mode !== "self" ? "로컬 모델 피드백" : "직접 듣고 비교"}
+                    · {s.duration.toFixed(1)}
+                    {t("초 ·")}{" "}
+                    {s.mode !== "self"
+                      ? t("로컬 모델 피드백")
+                      : t("직접 듣고 비교")}
                   </small>
                 </span>
                 <span className="journal-score">
                   {s.assessment
                     ? s.assessment.retryRecommended
-                      ? "재녹음 권장"
+                      ? t("재녹음 권장")
                       : `${Math.round(s.assessment.pronunciation)}/100`
                     : "Self-review"}
                 </span>
@@ -618,17 +657,21 @@ export function Progress({
               {expanded === s.id && (
                 <div className="journal-details">
                   <p>
-                    {s.reflection || "한 번 더 말하며 조금씩 익숙해져 보세요."}
+                    {s.reflection ||
+                      t("한 번 더 말하며 조금씩 익숙해져 보세요.")}
                   </p>
                   {s.assessment && (
                     <p>
-                      정확도 {s.assessment.accuracy} · 유창성{" "}
-                      {s.assessment.fluency} · 완성도{" "}
-                      {s.assessment.completeness}
+                      {t("정확도 ")}
+                      {s.assessment.accuracy}
+                      {t(" · 유창성")} {s.assessment.fluency}
+                      {t(" · 완성도")} {s.assessment.completeness}
                     </p>
                   )}
                   <span className="muted small">
-                    개인정보 보호를 위해 녹음 파일은 기록에 저장하지 않아요.
+                    {t(
+                      "개인정보 보호를 위해 녹음 파일은 기록에 저장하지 않아요.",
+                    )}
                   </span>
                 </div>
               )}

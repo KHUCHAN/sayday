@@ -1,3 +1,4 @@
+import { useLocale } from "../lib/i18n";
 import { useEffect, useRef, useState } from "react";
 import {
   AudioLines,
@@ -26,6 +27,7 @@ export function AccentExplorer({
   settings: Settings;
   setBusy: (busy: boolean) => void;
 }) {
+  const { t } = useLocale();
   const [clip, setClip] = useState<Clip | null>(null);
   const [source, setSource] = useState("");
   const [result, setResult] = useState<AccentResult | null>(null);
@@ -86,7 +88,7 @@ export function AccentExplorer({
     }, 200);
     return () => clearInterval(interval);
   }, [recording]);
-  async function loadClip(blob: Blob, name: string) {
+  async function loadClip(blob: Blob, name?: string) {
     setProcessing(true);
     setError("");
     setResult(null);
@@ -107,7 +109,7 @@ export function AccentExplorer({
       if (currentClip.current) URL.revokeObjectURL(currentClip.current.url);
       currentClip.current = next;
       setClip(next);
-      setSource(name);
+      setSource(name ?? "");
       setResult(null);
     } catch (e) {
       if (mounted.current) setError(cleanError(e));
@@ -160,11 +162,7 @@ export function AccentExplorer({
         stream.current = null;
         if (mounted.current) {
           setRecording(false);
-          if (!failed)
-            void loadClip(
-              new Blob(chunks, { type: rec.mimeType }),
-              "방금 녹음한 영어",
-            );
+          if (!failed) void loadClip(new Blob(chunks, { type: rec.mimeType }));
         }
       };
       rec.onerror = () => {
@@ -269,24 +267,24 @@ export function AccentExplorer({
               <br />
               <em>English lean?</em>
             </h1>
-            <p>내 영어와 가까운 악센트 계열을 찾아보세요.</p>
+            <p>{t("내 영어와 가까운 악센트 계열을 찾아보세요.")}</p>
           </div>
           <span className="accent-stamp" aria-hidden="true">
             <Globe2 size={68} strokeWidth={1.1} />
           </span>
         </div>
         <p className="accent-intro">
-          국적이 아닌, 가까운 소리 계열을 살펴봐요.
+          {t("국적이 아닌, 가까운 소리 계열을 살펴봐요.")}
         </p>
         <div className="accent-layout">
           <div className="accent-input">
             <div className="accent-step">
               <span>01</span>
-              <h2>평소처럼 이야기해 주세요.</h2>
-              <small>10–30초 · 영어</small>
+              <h2>{t("평소처럼 이야기해 주세요.")}</h2>
+              <small>{t("10–30초 · 영어")}</small>
             </div>
             <details className="accent-reading" open>
-              <summary>읽을 문장이 필요하다면</summary>
+              <summary>{t("읽을 문장이 필요하다면")}</summary>
               <p lang="en">{accentPrompt}</p>
               <button
                 className="button ghost"
@@ -294,7 +292,7 @@ export function AccentExplorer({
                 onClick={() => void listen()}
               >
                 <Play size={15} />
-                {speaking ? "예문을 듣고 있어요…" : "미국식 예문 듣기"}
+                {speaking ? t("예문을 듣고 있어요…") : t("미국식 예문 듣기")}
               </button>
             </details>
             <div
@@ -303,11 +301,14 @@ export function AccentExplorer({
               {recording ? (
                 <div className="accent-record-status" role="status">
                   <span className="record-dot" />
-                  <strong>{Math.floor(seconds)}초</strong>
+                  <strong>
+                    {Math.floor(seconds)}
+                    {t("초")}
+                  </strong>
                   <span>
                     {seconds < 10
-                      ? "10초 이상 편하게 말해 주세요."
-                      : "좋아요. 원하는 때에 마쳐 주세요."}
+                      ? t("10초 이상 편하게 말해 주세요.")
+                      : t("좋아요. 원하는 때에 마쳐 주세요.")}
                   </span>
                 </div>
               ) : (
@@ -315,12 +316,16 @@ export function AccentExplorer({
                   <AudioLines size={26} />
                   <div>
                     <strong>
-                      {clip ? source : "평소의 목소리가 가장 좋아요."}
+                      {clip
+                        ? source || t("방금 녹음한 영어")
+                        : t("평소의 목소리가 가장 좋아요.")}
                     </strong>
                     <span>
                       {clip
-                        ? `${clip.duration.toFixed(1)}초 · 분석할 준비가 됐어요`
-                        : "조용한 곳에서 10초 이상 또렷하게 말해 주세요."}
+                        ? t("{seconds}초 · 분석할 준비가 됐어요", {
+                            seconds: clip.duration.toFixed(1),
+                          })
+                        : t("조용한 곳에서 10초 이상 또렷하게 말해 주세요.")}
                     </span>
                   </div>
                 </div>
@@ -339,7 +344,7 @@ export function AccentExplorer({
                     ref={audio}
                     controls
                     src={clip.url}
-                    aria-label="악센트 녹음 재생"
+                    aria-label={t("악센트 녹음 재생")}
                   />
                 </>
               )}
@@ -350,7 +355,7 @@ export function AccentExplorer({
                     onClick={() => recorder.current?.stop()}
                   >
                     <Square size={16} />
-                    녹음 마치기
+                    {t("녹음 마치기")}
                   </button>
                 ) : (
                   <button
@@ -359,18 +364,18 @@ export function AccentExplorer({
                     onClick={() => void record()}
                   >
                     <Mic size={17} />
-                    {clip ? "다시 녹음하기" : "영어 녹음하기"}
+                    {clip ? t("다시 녹음하기") : t("영어 녹음하기")}
                   </button>
                 )}
                 <label
                   className={`button ghost accent-import ${locked ? "disabled" : ""}`}
                 >
                   <Upload size={16} />
-                  파일 가져오기
+                  {t("파일 가져오기")}
                   <input
                     type="file"
                     accept="audio/*,.wav,.mp3,.m4a,.flac"
-                    aria-label="악센트 음성 파일 가져오기"
+                    aria-label={t("악센트 음성 파일 가져오기")}
                     disabled={locked}
                     onChange={(event) => {
                       const file = event.target.files?.[0];
@@ -383,7 +388,7 @@ export function AccentExplorer({
                   <button
                     className="icon-button"
                     disabled={locked}
-                    aria-label="악센트 녹음 지우기"
+                    aria-label={t("악센트 녹음 지우기")}
                     onClick={() => {
                       URL.revokeObjectURL(clip.url);
                       currentClip.current = null;
@@ -403,7 +408,7 @@ export function AccentExplorer({
               <div className="accent-error" role="alert">
                 <Info size={18} />
                 <span>
-                  {error}
+                  {t(error)}
                   {denied && (
                     <button
                       onClick={() =>
@@ -412,7 +417,7 @@ export function AccentExplorer({
                           .catch((e) => setError(cleanError(e)))
                       }
                     >
-                      마이크 설정 열기
+                      {t("마이크 설정 열기")}
                     </button>
                   )}
                 </span>
@@ -429,14 +434,14 @@ export function AccentExplorer({
                 <Globe2 size={18} />
               )}
               {analysing
-                ? "가까운 소리를 찾고 있어요…"
+                ? t("가까운 소리를 찾고 있어요…")
                 : processing
-                  ? "음성을 준비하고 있어요…"
-                  : "악센트 살펴보기"}
+                  ? t("음성을 준비하고 있어요…")
+                  : t("악센트 살펴보기")}
             </button>
             {!isDesktop && (
               <p className="accent-footnote">
-                무료 로컬 분석은 맥 앱에서 사용할 수 있어요.
+                {t("무료 로컬 분석은 맥 앱에서 사용할 수 있어요.")}
               </p>
             )}
             <button
@@ -444,18 +449,19 @@ export function AccentExplorer({
               disabled={!clip || locked}
               onClick={() => switchView(true)}
             >
-              다른 모델과 비교 <ArrowRight size={16} />
+              {t("다른 모델과 비교 ")}
+              <ArrowRight size={16} />
             </button>
           </div>
           <aside
             className="accent-output"
-            aria-label="악센트 탐색 결과"
+            aria-label={t("악센트 탐색 결과")}
             aria-live="polite"
             aria-busy={analysing}
           >
             <div className="accent-step">
               <span>02</span>
-              <h2>가까운 소리의 후보</h2>
+              <h2>{t("가까운 소리의 후보")}</h2>
               <button
                 className="text-button result-guide-link"
                 aria-haspopup="dialog"
@@ -463,7 +469,7 @@ export function AccentExplorer({
                 onClick={() => setGuide(true)}
               >
                 <Info size={15} />
-                결과 안내
+                {t("결과 안내")}
               </button>
             </div>
             {result ? (
@@ -477,9 +483,11 @@ export function AccentExplorer({
                       <span className="accent-rank">0{i + 1}</span>
                       <div>
                         <small>
-                          {i === 0 ? "가장 가까운 후보" : "함께 살펴볼 후보"}
+                          {i === 0
+                            ? t("가장 가까운 후보")
+                            : t("함께 살펴볼 후보")}
                         </small>
-                        <h3>{accentNames[candidate.label]}</h3>
+                        <h3>{t(accentNames[candidate.label])}</h3>
                       </div>
                       {i === 0 && <Globe2 size={28} strokeWidth={1.3} />}
                     </li>
@@ -490,15 +498,21 @@ export function AccentExplorer({
                 >
                   <Info size={16} />
                   {result.segmentCheck === "consistent"
-                    ? "앞뒤 구간도 같은 후보로 나왔어요."
+                    ? t("앞뒤 구간도 같은 후보로 나왔어요.")
                     : result.segmentCheck === "varied"
-                      ? "구간에 따라 후보가 달라요. 다른 녹음과도 비교해 보세요."
+                      ? t(
+                          "구간에 따라 후보가 달라요. 다른 녹음과도 비교해 보세요.",
+                        )
                       : result.segmentCheck === "insufficient"
-                        ? "일부 구간의 소리가 부족해 잘 들리는 구간의 후보만 보여드려요."
-                        : "15초를 넘기면 앞뒤 15초 구간도 비교해요."}
+                        ? t(
+                            "일부 구간의 소리가 부족해 잘 들리는 구간의 후보만 보여드려요.",
+                          )
+                        : t("15초를 넘기면 앞뒤 15초 구간도 비교해요.")}
                 </p>
                 <p className="accent-meaning">
-                  소리 계열의 후보예요. 국적이나 발음 완성도를 뜻하지 않아요.
+                  {t(
+                    "소리 계열의 후보예요. 국적이나 발음 완성도를 뜻하지 않아요.",
+                  )}
                 </p>
               </>
             ) : (
@@ -506,17 +520,19 @@ export function AccentExplorer({
                 <Globe2 size={60} strokeWidth={1} />
                 <h3>
                   {analysing
-                    ? "목소리에 귀 기울이는 중…"
-                    : "분석 결과가 여기에 보여요."}
+                    ? t("목소리에 귀 기울이는 중…")
+                    : t("분석 결과가 여기에 보여요.")}
                 </h3>
                 <p>
                   {analysing
-                    ? "맥에서 음성을 분석하고 있어요."
-                    : "영어를 녹음하거나 파일을 가져오세요."}
+                    ? t("맥에서 음성을 분석하고 있어요.")
+                    : t("영어를 녹음하거나 파일을 가져오세요.")}
                 </p>
               </div>
             )}
-            <p className="accent-footnote">Voxlect Small · 기기 안에서 분석</p>
+            <p className="accent-footnote">
+              {t("Voxlect Small · 기기 안에서 분석")}
+            </p>
           </aside>
         </div>
       </div>
@@ -531,29 +547,34 @@ export function AccentExplorer({
           onClick={() => switchView(false)}
         >
           <ArrowLeft size={16} />
-          악센트 탐색으로 돌아가기
+          {t("악센트 탐색으로 돌아가기")}
         </button>
         <div className="l1-intro">
-          <span className="pill yellow">실험 기능</span>
+          <span className="pill yellow">{t("실험 기능")}</span>
           <h1 id="l1-heading" ref={comparisonHeading} tabIndex={-1}>
-            모어 영향 비교
+            {t("모어 영향 비교")}
           </h1>
           <p>
-            같은 녹음, 두 가지 모델. 국적·모국어를 확정하는 검사는 아니에요.
+            {t(
+              "같은 녹음, 두 가지 모델. 국적·모국어를 확정하는 검사는 아니에요.",
+            )}
           </p>
         </div>
         {clip && (
           <div className="comparison-clip">
             <div>
               <AudioLines size={20} />
-              <strong>{source}</strong>
-              <span>{clip.duration.toFixed(1)}초</span>
+              <strong>{source || t("방금 녹음한 영어")}</strong>
+              <span>
+                {clip.duration.toFixed(1)}
+                {t("초")}
+              </span>
             </div>
             <audio
               ref={comparisonAudio}
               controls
               src={clip.url}
-              aria-label="모델 비교 녹음 재생"
+              aria-label={t("모델 비교 녹음 재생")}
               onPlay={() => {
                 void api.stopSpeaking();
                 setSpeaking(false);
@@ -564,7 +585,7 @@ export function AccentExplorer({
         )}
         <div className="l1-workspace">
           <div className="l1-controls">
-            <label htmlFor="l1-model">비교할 모델</label>
+            <label htmlFor="l1-model">{t("비교할 모델")}</label>
             <select
               id="l1-model"
               value={l1Model}
@@ -577,17 +598,17 @@ export function AccentExplorer({
             >
               {l1Models.map((model) => (
                 <option key={model} value={model}>
-                  {l1Specs[model].name}
+                  {t(l1Specs[model].name)}
                 </option>
               ))}
             </select>
             <p className="l1-limit" id="l1-limit">
               <Info size={17} />
-              {l1Specs[l1Model].limitation}
+              {t(l1Specs[l1Model].limitation)}
             </p>
             <details className="comparison-validation">
-              <summary>검증 결과</summary>
-              <p className="l1-validation">{l1Specs[l1Model].validation}</p>
+              <summary>{t("검증 결과")}</summary>
+              <p className="l1-validation">{t(l1Specs[l1Model].validation)}</p>
             </details>
             <button
               className="button secondary"
@@ -601,50 +622,53 @@ export function AccentExplorer({
                 <AudioLines size={17} />
               )}
               {l1Analysing
-                ? "모어의 소리를 비교하고 있어요…"
-                : "모어 영향 분석하기"}
+                ? t("모어의 소리를 비교하고 있어요…")
+                : t("모어 영향 분석하기")}
             </button>
             {!clip && (
               <p className="accent-footnote">
-                악센트 탐색에서 먼저 음성을 준비해 주세요.
+                {t("악센트 탐색에서 먼저 음성을 준비해 주세요.")}
               </p>
             )}
             {l1Error && (
               <p className="accent-error" role="alert">
-                {l1Error}
+                {t(l1Error)}
               </p>
             )}
             <details className="accent-supported">
-              <summary>이 모델이 지원하는 계열</summary>
+              <summary>{t("이 모델이 지원하는 계열")}</summary>
               <div>
                 {l1Specs[l1Model].labels.map((label) => (
-                  <span key={label}>{l1Names[label]}</span>
+                  <span key={label}>{t(l1Names[label])}</span>
                 ))}
               </div>
             </details>
           </div>
           <div
             className="l1-output"
-            aria-label="모어 영향 탐색 결과"
+            aria-label={t("모어 영향 탐색 결과")}
             aria-live="polite"
             aria-busy={l1Analysing}
           >
             {l1Result ? (
               <>
                 <p className="l1-result-label">
-                  {l1Specs[l1Result.model].name}의 후보 순서
+                  {t("{model}의 후보 순서", {
+                    model: t(l1Specs[l1Result.model].name),
+                  })}
                 </p>
                 <ol className="l1-candidates">
                   {l1Result.candidates.map((candidate, i) => (
                     <li key={candidate.label}>
                       <span className="accent-rank">0{i + 1}</span>
-                      <strong>{l1Names[candidate.label]}</strong>
+                      <strong>{t(l1Names[candidate.label])}</strong>
                     </li>
                   ))}
                 </ol>
                 <p className="accent-meaning">
-                  모델마다 후보가 달라질 수 있어요. 국적 확률·발음 점수는
-                  아니에요.
+                  {t(
+                    "모델마다 후보가 달라질 수 있어요. 국적 확률·발음 점수는 아니에요.",
+                  )}
                 </p>
               </>
             ) : (
@@ -652,13 +676,13 @@ export function AccentExplorer({
                 <AudioLines size={32} strokeWidth={1.2} />
                 <h3>
                   {l1Analysing
-                    ? "분석 중이에요…"
-                    : "모델을 골라 비교해 보세요."}
+                    ? t("분석 중이에요…")
+                    : t("모델을 골라 비교해 보세요.")}
                 </h3>
                 <p>
                   {l1Analysing
-                    ? "맥에서 분석하고 있어요."
-                    : "분류 성능이 제한적인 실험 모델이에요."}
+                    ? t("맥에서 분석하고 있어요.")
+                    : t("분류 성능이 제한적인 실험 모델이에요.")}
                 </p>
               </div>
             )}

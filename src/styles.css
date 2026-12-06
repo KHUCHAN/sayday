@@ -271,6 +271,53 @@ button:active:not(:disabled) {
   width: 1px;
   background: var(--line);
 }
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #f1f0e7;
+}
+.language-switch button {
+  min-width: 62px;
+  min-height: 36px;
+  padding: 5px 10px;
+  border-radius: 9px;
+  font-size: 11px;
+  font-weight: 650;
+  color: #505b42;
+}
+.language-switch button[aria-pressed="true"] {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 1px 4px #28331e14;
+}
+.language-switch button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+.language-error {
+  margin: 12px 28px;
+}
+@media (max-width: 1000px) {
+  .topbar .eyebrow {
+    display: none;
+  }
+  .topbar {
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 760px) {
+  .topbar:has(.language-switch) {
+    min-height: 56px;
+    height: auto;
+    padding-block: 5px;
+  }
+  .topbar-date {
+    display: none;
+  }
+}
 .icon-button {
   display: inline-flex;
   align-items: center;
@@ -994,7 +1041,7 @@ textarea {
 }
 .empty-state p {
   font-size: 12px;
-  color: var(--muted);
+  color: #606b50;
 }
 .sound-layout {
   display: grid;

@@ -8,7 +8,7 @@ Sayday helps Korean-speaking learners practice everyday American English: listen
 
 ## Install and practice
 
-[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.5.0 adds a clearer illustrated interface, focused dialogs and a separate model-comparison screen**, alongside offline word feedback, regional Accent explorer and two neural example voices. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
+[Download the latest Mac release](https://github.com/KHUCHAN/sayday/releases/latest). **Version 1.6.0 adds a persistent 한국어 / English switch in the top bar**, alongside offline word feedback, regional Accent explorer and two neural example voices. Requires Apple Silicon and macOS 14+. This community build is not Developer ID signed or Apple notarized; macOS may require Privacy & Security → Open Anyway after your first attempt. Intel builds are unverified.
 
 Choose Today or a topic, listen at normal/slow speed, record up to 28 seconds, then press **무료 발음 평가하기**. Inspect the words and sounds, replay, save a note, and try again. Six topics include 18 sentences; custom sentences are supported. File import works when the microphone is denied or silent: 0.5–30 seconds, up to 20 MB, in WAV/MP3/M4A or browser-supported audio.
 
@@ -18,13 +18,21 @@ Samantha is no longer the app's example voice. The selected weights are 92.4 MB
 and 17.4 MB, with a shared English frontend; model size excludes the rest of the
 installer. [Actual 115-output TTS comparison, listening samples and limits](docs/tts-comparison.md).
 
-Sound lab gives Korean articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
+Sound lab gives Korean or English articulation guidance for /l/, /ɹ/, /θ/, /v/, /ɪ/–/i/ and stress. My progress records genuine activity, notes and model results. Settings controls goals, speaking speed, Korean text, JSON export and confirmed deletion. There are no cloud keys or upload settings.
 
 **Accent explorer:** record or import 10–30 seconds of English to see the three closest supported accent families. At more than 15 seconds it analyzes the first and last 15 seconds, combines their logits and reports agreement; these windows cover the whole recording. This does not identify nationality or measure an American percentage. Its 16 broad classes include **East Asia** and **North America**. East Asia cannot separate Korean/Mandarin/Japanese, and North America cannot separate US/Canada. Other is a learned category, not a reliable unknown detector. **Voxlect is for noncommercial use only**, under its original model card and source terms. Results and audio remain transient on your Mac.
 
 ![Actual offline Accent explorer result](output/playwright/20-accent-us.png)
 
 **Experimental L1 comparison:** choose **다른 모델과 비교** in Accent explorer; the same recording can also be analyzed with Wav2Vec2 (11 families, including Korean and English) or DistilHuBERT (6 L2 families, including Korean; no English/unknown). These do **not** reliably identify nationality or L1. Real tests on 215 speakers found Korean top-1 recall of **15/30 and 0/30**, and external Mandarin recall of **23/125 and 6/125**, respectively. Wav2Vec2's Korean test may overlap its SAA training. The app shows the limitations and measured counts, with ranked labels rather than confidence percentages. [Saved-audio experiments, fidelity and test evidence](docs/l1-accent-check.md).
+
+## Korean / English interface — v1.6
+
+Use **한국어 / English** in the top bar, or Settings → Interface language. The choice saves immediately and survives restart. Menus, coaching, feedback explanations, dialogs, errors and dates follow your selection. The current recording, scores and notes stay in place. Korean sentence translations are independently controlled by Settings → Show Korean translations.
+
+![English interface with the top language switch](output/playwright/40-english-home.png)
+
+[Language-flow validation](docs/language-v1.6.md).
 
 ## Clearer practice flow — v1.5
 

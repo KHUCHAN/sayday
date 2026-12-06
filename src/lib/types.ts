@@ -61,6 +61,7 @@ export interface PracticeSession {
   reflection: string;
 }
 export interface Settings {
+  uiLanguage: "ko" | "en";
   dailyGoal: number;
   showKorean: boolean;
   rate: number;

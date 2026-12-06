@@ -2,6 +2,7 @@ import type { DesktopApi, AppState } from "./types";
 // Web preview has no access to desktop storage, credentials or cloud assessment.
 let preview: AppState = {
   settings: {
+    uiLanguage: "ko",
     dailyGoal: 3,
     showKorean: true,
     rate: 0.9,

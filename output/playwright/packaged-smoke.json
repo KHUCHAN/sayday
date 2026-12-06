@@ -2,7 +2,9 @@
   "passed": true,
   "platform": "darwin",
   "architecture": "arm64",
-  "version": "1.5.0",
+  "version": "1.6.0",
+  "uiLanguage": "en",
+  "languageRestartPersistence": true,
   "actualL1Candidates": {
     "wav2vec2": [
       "스페인어 영향",
@@ -17,7 +19,7 @@
   },
   "defaultAccentModel": "voxlect-small-onnx-v1",
   "l1ToVoxlectReloadVerified": true,
-  "accentFixturesElapsedMs": 1776,
+  "accentFixturesElapsedMs": 1798,
   "httpRequests": 0,
   "physicalMicrophoneTested": false,
   "checks": [
@@ -28,6 +30,7 @@
     "bundled Kokoro Heart and Kitten Nano Serena",
     "cold voice initialization cancellation and cache recovery",
     "voice selection and restart persistence",
+    "Korean/English top switch and persisted English interface",
     "real speech import",
     "audio playback",
     "real bundled offline inference",

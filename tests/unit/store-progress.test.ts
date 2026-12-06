@@ -34,6 +34,7 @@ describe("local persistence", () => {
     await store.load();
     expect(store.state.sessions).toHaveLength(1);
     expect(store.state.settings.dailyGoal).toBe(3);
+    expect(store.state.settings.uiLanguage).toBe("ko");
     const disk = JSON.parse(
       await readFile(join(directory, "practice.json"), "utf8"),
     );
@@ -55,6 +56,28 @@ describe("local persistence", () => {
     expect(reloaded.state.sessions).toHaveLength(2);
     expect(reloaded.state.sessions[1].reflection).toBe("조금씩.");
     expect(await readdir(directory)).toEqual(["practice.json"]);
+  });
+  it("restores English and safely defaults unsupported saved locales without losing the journal", async () => {
+    const directory = await mkdtemp(join(tmpdir(), "sayday-locale-"));
+    const store = new Store(directory);
+    await store.load();
+    store.state.settings.uiLanguage = "en";
+    store.state.settings.showKorean = false;
+    store.state.sessions.push(session("2026-12-05T18:00:00Z"));
+    await store.persist();
+    const restored = new Store(directory);
+    await restored.load();
+    expect(restored.state.settings.uiLanguage).toBe("en");
+    const path = join(directory, "practice.json");
+    const disk = JSON.parse(await readFile(path, "utf8"));
+    disk.settings.uiLanguage = "unsupported";
+    await writeFile(path, JSON.stringify(disk));
+    const fallback = new Store(directory);
+    await fallback.load();
+    expect(fallback.state.settings.uiLanguage).toBe("ko");
+    expect(fallback.state.settings.showKorean).toBe(false);
+    expect(fallback.state.sessions).toHaveLength(1);
+    expect(fallback.state.storageWarning).toBeUndefined();
   });
   it("preserves corrupt data before starting a recoverable empty store", async () => {
     const directory = await mkdtemp(join(tmpdir(), "sayday-recovery-"));
